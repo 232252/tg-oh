@@ -1,0 +1,11 @@
+{
+  "name": "@tgoh/utils",
+  "version": "1.0.0",
+  "description": "tg-oh commons: 纯工具函数",
+  "main": "Index.ets",
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@tgoh/core": "file:../core"
+  }
+}

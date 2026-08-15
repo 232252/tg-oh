@@ -1,0 +1,28 @@
+{
+  "color": [
+    {
+      "name": "pc_accent",
+      "value": "#5EB5F7"
+    },
+    {
+      "name": "pc_text",
+      "value": "#F0F2F5"
+    },
+    {
+      "name": "pc_bg",
+      "value": "#0E1114"
+    },
+    {
+      "name": "pc_text_secondary",
+      "value": "#A9B0B8"
+    },
+    {
+      "name": "pc_text_hint",
+      "value": "#6E757D"
+    },
+    {
+      "name": "pc_red",
+      "value": "#FF5C5C"
+    }
+  ]
+}

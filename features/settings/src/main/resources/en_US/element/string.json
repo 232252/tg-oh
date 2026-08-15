@@ -1,0 +1,5140 @@
+{
+  "string": [
+    {
+      "name": "a11y_close",
+      "value": "Close"
+    },
+    {
+      "name": "advanced_settings",
+      "value": "Advanced"
+    },
+    {
+      "name": "appearance",
+      "value": "Appearance"
+    },
+    {
+      "name": "badge_off",
+      "value": "Badge off"
+    },
+    {
+      "name": "badge_on",
+      "value": "Badge on"
+    },
+    {
+      "name": "banner_off",
+      "value": "Banners off"
+    },
+    {
+      "name": "banner_on",
+      "value": "Banners on"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "clear",
+      "value": "Clear"
+    },
+    {
+      "name": "clear_btn",
+      "value": "Clear"
+    },
+    {
+      "name": "clear_data_confirm",
+      "value": "This removes the login authorization and all local cache on this device (server-side account data is not affected) and returns to the login page. Continue?"
+    },
+    {
+      "name": "clear_local_data",
+      "value": "Clear local data"
+    },
+    {
+      "name": "clear_recent_searches",
+      "value": "Clear recent searches"
+    },
+    {
+      "name": "clear_search_history",
+      "value": "Clear search history"
+    },
+    {
+      "name": "clear_search_history_confirm",
+      "value": "Clear all recent search history?"
+    },
+    {
+      "name": "close",
+      "value": "Close"
+    },
+    {
+      "name": "confirm_ok",
+      "value": "OK"
+    },
+    {
+      "name": "content_label",
+      "value": "Content"
+    },
+    {
+      "name": "content_name_only",
+      "value": "Name only"
+    },
+    {
+      "name": "content_off",
+      "value": "Off"
+    },
+    {
+      "name": "content_preview",
+      "value": "Preview"
+    },
+    {
+      "name": "copy_failed",
+      "value": "Copy failed"
+    },
+    {
+      "name": "custom",
+      "value": "Custom"
+    },
+    {
+      "name": "custom_mute_hint",
+      "value": "Enter hours (1-720)"
+    },
+    {
+      "name": "custom_mute_title",
+      "value": "Custom mute duration"
+    },
+    {
+      "name": "downloads",
+      "value": "Downloads"
+    },
+    {
+      "name": "downloads_hint",
+      "value": "Downloads stay in app cache until you tap Save. Saved files go to Download/org.tgoh.app/"
+    },
+    {
+      "name": "download_cached",
+      "value": "Cached · "
+    },
+    {
+      "name": "storage_file_where_title",
+      "value": "Where are files?"
+    },
+    {
+      "name": "storage_file_where_note",
+      "value": "• Playback cache: private app folder (deleted on uninstall), invisible to the file manager.\n• Saving photos/videos: system gallery first (system dialog, no gallery permission).\n• Saving documents / videos that fail to save to gallery: Download/org.tgoh.app/\n• Save As: opens the system file picker, you choose the location.\nThis app doesn't request the restricted storage permission, so it can't write to Download/TG automatically."
+    },
+    {
+      "name": "edit_profile",
+      "value": "Edit profile"
+    },
+    {
+      "name": "exception_count",
+      "value": "%1$d exception chats"
+    },
+    {
+      "name": "exception_more",
+      "value": "and %1$d more"
+    },
+    {
+      "name": "exception_saved",
+      "value": "Exception settings saved"
+    },
+    {
+      "name": "exceptions_loading",
+      "value": "Loading exceptions…"
+    },
+    {
+      "name": "help_section",
+      "value": "Help"
+    },
+    {
+      "name": "hours_ph",
+      "value": "Hours"
+    },
+    {
+      "name": "lang_zh_hans",
+      "value": "Simplified Chinese"
+    },
+    {
+      "name": "last_crash",
+      "value": "Last crash"
+    },
+    {
+      "name": "local_override",
+      "value": "Local override"
+    },
+    {
+      "name": "local_override_off",
+      "value": "Muted locally for this scope"
+    },
+    {
+      "name": "local_override_on",
+      "value": "Notifications on for this scope"
+    },
+    {
+      "name": "lockscreen_hide",
+      "value": "Hide on lock screen"
+    },
+    {
+      "name": "lockscreen_show",
+      "value": "Show on lock screen"
+    },
+    {
+      "name": "logout",
+      "value": "Log out"
+    },
+    {
+      "name": "logout_confirm",
+      "value": "Log out"
+    },
+    {
+      "name": "logout_confirm_multi",
+      "value": "You will be switched to another account after logging out. Log out of the current account?"
+    },
+    {
+      "name": "logout_confirm_single",
+      "value": "Log out of the current account?"
+    },
+    {
+      "name": "mute_1h",
+      "value": "Mute for 1 hour"
+    },
+    {
+      "name": "mute_2d",
+      "value": "Mute for 2 days"
+    },
+    {
+      "name": "mute_8h",
+      "value": "Mute for 8 hours"
+    },
+    {
+      "name": "mute_duration_title",
+      "value": "Mute for"
+    },
+    {
+      "name": "mute_forever",
+      "value": "Muted forever"
+    },
+    {
+      "name": "mute_forever_btn",
+      "value": "Mute forever"
+    },
+    {
+      "name": "mute_hours_invalid",
+      "value": "Enter a number of hours between 1 and 720"
+    },
+    {
+      "name": "mute_left_days",
+      "value": "%1$d days left"
+    },
+    {
+      "name": "mute_left_hours",
+      "value": "%1$d hours left"
+    },
+    {
+      "name": "mute_left_hours_min",
+      "value": "%1$d hr %2$d min left"
+    },
+    {
+      "name": "mute_left_min",
+      "value": "%1$d min left"
+    },
+    {
+      "name": "no_settings_found",
+      "value": "No settings found"
+    },
+    {
+      "name": "notif_badge",
+      "value": "Unread badge"
+    },
+    {
+      "name": "notif_badge_include_muted",
+      "value": "Include muted chats in archive badge"
+    },
+    {
+      "name": "notif_badge_include_muted_desc",
+      "value": "Affects only the archive unread badge, not the app icon badge"
+    },
+    {
+      "name": "notif_badge_desc",
+      "value": "Show the unread message count on the app icon"
+    },
+    {
+      "name": "notif_calls",
+      "value": "Call notifications"
+    },
+    {
+      "name": "notif_calls_desc",
+      "value": "Notify about incoming voice/video calls in the background"
+    },
+    {
+      "name": "notif_chat_mute",
+      "value": "Mute chats"
+    },
+    {
+      "name": "notif_chat_mute_desc",
+      "value": "Use the \"Notifications\" toggle in the right details pane to mute a chat"
+    },
+    {
+      "name": "notif_enable",
+      "value": "Enable notifications"
+    },
+    {
+      "name": "notif_events",
+      "value": "Event notifications"
+    },
+    {
+      "name": "notif_events_desc",
+      "value": "Notify about system events such as joining groups"
+    },
+    {
+      "name": "notif_exceptions",
+      "value": "Exceptions"
+    },
+    {
+      "name": "notif_from_all",
+      "value": "Notify from all accounts"
+    },
+    {
+      "name": "notif_from_all_desc",
+      "value": "Multi-account background notifications are under development; currently only the active account is notified"
+    },
+    {
+      "name": "notif_lock_hide",
+      "value": "Hide content on lock screen"
+    },
+    {
+      "name": "notif_lock_hide_desc",
+      "value": "Do not show message content in notifications on the lock screen"
+    },
+    {
+      "name": "notif_messages",
+      "value": "Message notifications"
+    },
+    {
+      "name": "notif_messages_desc",
+      "value": "Show a system notification when new messages arrive"
+    },
+    {
+      "name": "notif_scopes_loading",
+      "value": "Syncing notification settings…"
+    },
+    {
+      "name": "notif_sound",
+      "value": "Sound"
+    },
+    {
+      "name": "notif_sound_desc",
+      "value": "Play a sound when notifications arrive"
+    },
+    {
+      "name": "notif_detail_stories",
+      "value": "Story notifications"
+    },
+    {
+      "name": "notif_detail_mention",
+      "value": "Mention notifications"
+    },
+    {
+      "name": "notif_detail_pinned",
+      "value": "Pinned message notifications"
+    },
+    {
+      "name": "notif_sys_settings",
+      "value": "System notification settings"
+    },
+    {
+      "name": "notif_sys_settings_desc",
+      "value": "Open system settings to manage banners, lock screen and badges"
+    },
+    {
+      "name": "notif_sys_open_failed",
+      "value": "Failed to open system notification settings"
+    },
+    {
+      "name": "notify_label",
+      "value": "Notifications"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "os_unsupported",
+      "value": "Not supported on this system version"
+    },
+    {
+      "name": "passcode",
+      "value": "Passcode"
+    },
+    {
+      "name": "passcode_any_hint",
+      "value": "Any passcode (at least 4 digits)"
+    },
+    {
+      "name": "passcode_auto_lock",
+      "value": "Auto-lock"
+    },
+    {
+      "name": "passcode_bio_unlock",
+      "value": "Unlock with biometrics"
+    },
+    {
+      "name": "passcode_bio_unlock_desc",
+      "value": "Use fingerprint or face recognition"
+    },
+    {
+      "name": "passcode_change",
+      "value": "Change passcode"
+    },
+    {
+      "name": "passcode_confirm_new",
+      "value": "Re-enter the new passcode"
+    },
+    {
+      "name": "passcode_current",
+      "value": "Current passcode"
+    },
+    {
+      "name": "passcode_disable",
+      "value": "Turn off passcode"
+    },
+    {
+      "name": "passcode_disable_confirm",
+      "value": "Turn off the passcode? You will no longer need one to enter the app."
+    },
+    {
+      "name": "passcode_disabled",
+      "value": "Passcode turned off"
+    },
+    {
+      "name": "passcode_enable",
+      "value": "Turn on passcode"
+    },
+    {
+      "name": "passcode_enabled",
+      "value": "Enabled"
+    },
+    {
+      "name": "passcode_enabled_toast",
+      "value": "Passcode enabled"
+    },
+    {
+      "name": "passcode_is_same",
+      "value": "New passcode is the same as the current one"
+    },
+    {
+      "name": "passcode_label",
+      "value": "Passcode"
+    },
+    {
+      "name": "passcode_min_4",
+      "value": "Passcode must be at least 4 characters"
+    },
+    {
+      "name": "passcode_mismatch",
+      "value": "The two entries do not match"
+    },
+    {
+      "name": "passcode_new_again",
+      "value": "Please re-enter the new passcode"
+    },
+    {
+      "name": "passcode_new_hint",
+      "value": "Enter a new passcode (at least 4 characters)"
+    },
+    {
+      "name": "passcode_no_lock",
+      "value": "Never auto-lock"
+    },
+    {
+      "name": "passcode_set_new",
+      "value": "Set a new passcode"
+    },
+    {
+      "name": "passcode_wrong",
+      "value": "Wrong passcode"
+    },
+    {
+      "name": "premfeat_premiumFeatureAccentColor_desc",
+      "value": "Exclusive color for your profile"
+    },
+    {
+      "name": "premfeat_premiumFeatureAccentColor_title",
+      "value": "Account Color"
+    },
+    {
+      "name": "premfeat_premiumFeatureAdvancedChatManagement_desc",
+      "value": "Longer bio, custom ringtones, comments off on public channel posts"
+    },
+    {
+      "name": "premfeat_premiumFeatureAdvancedChatManagement_title",
+      "value": "Advanced Chat Management"
+    },
+    {
+      "name": "premfeat_premiumFeatureAnimatedProfilePhoto_desc",
+      "value": "Make your profile photo a live video"
+    },
+    {
+      "name": "premfeat_premiumFeatureAnimatedProfilePhoto_title",
+      "value": "Animated Profile Photo"
+    },
+    {
+      "name": "premfeat_premiumFeatureAppIcons_desc",
+      "value": "Change the Telegram app icon"
+    },
+    {
+      "name": "premfeat_premiumFeatureAppIcons_title",
+      "value": "App Icons"
+    },
+    {
+      "name": "premfeat_premiumFeatureBackgroundForBoth_desc",
+      "value": "Set two-color chat backgrounds for both sides"
+    },
+    {
+      "name": "premfeat_premiumFeatureBackgroundForBoth_title",
+      "value": "Background for Both"
+    },
+    {
+      "name": "premfeat_premiumFeatureBusiness_desc",
+      "value": "Unlock Business features"
+    },
+    {
+      "name": "premfeat_premiumFeatureBusiness_title",
+      "value": "Telegram Business"
+    },
+    {
+      "name": "premfeat_premiumFeatureChatBoost_desc",
+      "value": "More boost effects for channels"
+    },
+    {
+      "name": "premfeat_premiumFeatureChatBoost_title",
+      "value": "Channel Boosts"
+    },
+    {
+      "name": "premfeat_premiumFeatureChecklists_desc",
+      "value": "Checklist messages"
+    },
+    {
+      "name": "premfeat_premiumFeatureChecklists_title",
+      "value": "Checklists"
+    },
+    {
+      "name": "premfeat_premiumFeatureCustomEmoji_desc",
+      "value": "Send custom emoji and mix them into messages and stickers"
+    },
+    {
+      "name": "premfeat_premiumFeatureCustomEmoji_title",
+      "value": "Custom Emoji"
+    },
+    {
+      "name": "premfeat_premiumFeatureDisabledAds_desc",
+      "value": "No more sponsored message ads"
+    },
+    {
+      "name": "premfeat_premiumFeatureDisabledAds_title",
+      "value": "Channel Ads Removed"
+    },
+    {
+      "name": "premfeat_premiumFeatureEmojiStatus_desc",
+      "value": "Show an emoji status next to your name"
+    },
+    {
+      "name": "premfeat_premiumFeatureEmojiStatus_title",
+      "value": "Emoji Status"
+    },
+    {
+      "name": "premfeat_premiumFeatureForumTopicIcon_desc",
+      "value": "Custom icons for your topics"
+    },
+    {
+      "name": "premfeat_premiumFeatureForumTopicIcon_title",
+      "value": "Forum Topic Icons"
+    },
+    {
+      "name": "premfeat_premiumFeatureImprovedDownloadSpeed_desc",
+      "value": "Download media files faster"
+    },
+    {
+      "name": "premfeat_premiumFeatureImprovedDownloadSpeed_title",
+      "value": "Improved Download Speed"
+    },
+    {
+      "name": "premfeat_premiumFeatureIncreasedLimits_desc",
+      "value": "Double your limits for channels, pinned chats, folders and bio"
+    },
+    {
+      "name": "premfeat_premiumFeatureIncreasedLimits_title",
+      "value": "Double Limits"
+    },
+    {
+      "name": "premfeat_premiumFeatureIncreasedUploadFileSize_desc",
+      "value": "Upload files up to 4 GB"
+    },
+    {
+      "name": "premfeat_premiumFeatureIncreasedUploadFileSize_title",
+      "value": "Increased Upload Size"
+    },
+    {
+      "name": "premfeat_premiumFeatureLastSeenTimes_desc",
+      "value": "See more precise last seen times"
+    },
+    {
+      "name": "premfeat_premiumFeatureLastSeenTimes_title",
+      "value": "Last Seen Times"
+    },
+    {
+      "name": "premfeat_premiumFeatureMessageEffects_desc",
+      "value": "Full-screen message effects"
+    },
+    {
+      "name": "premfeat_premiumFeatureMessageEffects_title",
+      "value": "Message Effects"
+    },
+    {
+      "name": "premfeat_premiumFeatureMessagePrivacy_desc",
+      "value": "Prevent others from forwarding your messages"
+    },
+    {
+      "name": "premfeat_premiumFeatureMessagePrivacy_title",
+      "value": "Message Privacy"
+    },
+    {
+      "name": "premfeat_premiumFeaturePaidMessages_desc",
+      "value": "Sell paid messages"
+    },
+    {
+      "name": "premfeat_premiumFeaturePaidMessages_title",
+      "value": "Paid Messages"
+    },
+    {
+      "name": "premfeat_premiumFeatureProfileBadge_desc",
+      "value": "Show a Premium badge next to your name"
+    },
+    {
+      "name": "premfeat_premiumFeatureProfileBadge_title",
+      "value": "Profile Badge"
+    },
+    {
+      "name": "premfeat_premiumFeatureProtectPrivateChatContent_desc",
+      "value": "Prevent screenshots and forwards in private chats"
+    },
+    {
+      "name": "premfeat_premiumFeatureProtectPrivateChatContent_title",
+      "value": "Protect Private Chats"
+    },
+    {
+      "name": "premfeat_premiumFeatureRealTimeChatTranslation_desc",
+      "value": "Translate other people's messages in real time"
+    },
+    {
+      "name": "premfeat_premiumFeatureRealTimeChatTranslation_title",
+      "value": "Real-Time Translation"
+    },
+    {
+      "name": "premfeat_premiumFeatureRichMessages_desc",
+      "value": "More text formatting options"
+    },
+    {
+      "name": "premfeat_premiumFeatureRichMessages_title",
+      "value": "Rich Message Formatting"
+    },
+    {
+      "name": "premfeat_premiumFeatureSavedMessagesTags_desc",
+      "value": "Organize saved messages with tags"
+    },
+    {
+      "name": "premfeat_premiumFeatureSavedMessagesTags_title",
+      "value": "Saved Messages Tags"
+    },
+    {
+      "name": "premfeat_premiumFeatureTextComposition_desc",
+      "value": "Compose messages with AI assistance"
+    },
+    {
+      "name": "premfeat_premiumFeatureTextComposition_title",
+      "value": "AI Writing"
+    },
+    {
+      "name": "premfeat_premiumFeatureUniqueReactions_desc",
+      "value": "React with any emoji and add multiple reactions"
+    },
+    {
+      "name": "premfeat_premiumFeatureUniqueReactions_title",
+      "value": "Infinite Reactions"
+    },
+    {
+      "name": "premfeat_premiumFeatureUniqueStickers_desc",
+      "value": "Use all animated and moving stickers"
+    },
+    {
+      "name": "premfeat_premiumFeatureUniqueStickers_title",
+      "value": "Premium Stickers"
+    },
+    {
+      "name": "premfeat_premiumFeatureUpgradedStories_desc",
+      "value": "Longer stories, higher quality, more pins and saves"
+    },
+    {
+      "name": "premfeat_premiumFeatureUpgradedStories_title",
+      "value": "More Stories"
+    },
+    {
+      "name": "premfeat_premiumFeatureVoiceRecognition_desc",
+      "value": "Convert voice messages to text with one tap"
+    },
+    {
+      "name": "premfeat_premiumFeatureVoiceRecognition_title",
+      "value": "Voice-to-Text"
+    },
+    {
+      "name": "premfeat_unknown_title",
+      "value": "Premium Feature"
+    },
+    {
+      "name": "premium_active_suffix",
+      "value": "/mo · Active"
+    },
+    {
+      "name": "premium_confirm_tpl",
+      "value": "You will be redirected to the official Telegram page to complete the subscription (%1$s/mo). Continue?"
+    },
+    {
+      "name": "premium_current_account",
+      "value": "Current account"
+    },
+    {
+      "name": "premium_current_account_tpl",
+      "value": "Current account · %1$s"
+    },
+    {
+      "name": "premium_discount_tpl",
+      "value": " · Save %1$s%"
+    },
+    {
+      "name": "premium_features",
+      "value": "Premium Features"
+    },
+    {
+      "name": "premium_load_failed",
+      "value": "Failed to load. Check your network and try again"
+    },
+    {
+      "name": "premium_months",
+      "value": "%1$d months"
+    },
+    {
+      "name": "premium_months_sub",
+      "value": "%1$d-month subscription"
+    },
+    {
+      "name": "premium_no_features",
+      "value": "No feature data"
+    },
+    {
+      "name": "premium_no_link",
+      "value": "No payment link available for this plan"
+    },
+    {
+      "name": "premium_pay_note",
+      "value": "Subscriptions are completed on Telegram's official invoice page; this app does not process payments directly."
+    },
+    {
+      "name": "premium_per_account_renew",
+      "value": "Premium applies per account: the subscription for “%1$s” renews via Telegram's official page; other accounts need their own subscription."
+    },
+    {
+      "name": "premium_per_account_show",
+      "value": "Premium applies per account: this page shows the plan for “%1$s” and refreshes automatically when you switch accounts."
+    },
+    {
+      "name": "premium_per_month_suffix",
+      "value": "/mo"
+    },
+    {
+      "name": "premium_pick_duration",
+      "value": "Choose subscription duration"
+    },
+    {
+      "name": "premium_save_tpl",
+      "value": "Save %1$s%"
+    },
+    {
+      "name": "premium_subscribe",
+      "value": "Subscribe to Telegram Premium"
+    },
+    {
+      "name": "premium_subscribe_tpl",
+      "value": "Subscribe to Telegram Premium · %1$s"
+    },
+    {
+      "name": "premium_unlock",
+      "value": "Unlock Telegram Premium"
+    },
+    {
+      "name": "premium_unlock_desc",
+      "value": "Unlock Telegram Premium exclusive features"
+    },
+    {
+      "name": "premium_unlock_desc2",
+      "value": "Enjoy all Telegram premium features"
+    },
+    {
+      "name": "premium_upgrade",
+      "value": "Upgrade"
+    },
+    {
+      "name": "privacy_1y",
+      "value": "1 year"
+    },
+    {
+      "name": "privacy_3m",
+      "value": "3 months"
+    },
+    {
+      "name": "privacy_6m",
+      "value": "6 months"
+    },
+    {
+      "name": "privacy_auto_delete",
+      "value": "Auto-delete account"
+    },
+    {
+      "name": "privacy_bio",
+      "value": "Bio"
+    },
+    {
+      "name": "privacy_contacts",
+      "value": "My contacts"
+    },
+    {
+      "name": "privacy_everyone",
+      "value": "Everyone"
+    },
+    {
+      "name": "privacy_exceptions_suffix",
+      "value": " exceptions"
+    },
+    {
+      "name": "privacy_forwards",
+      "value": "Forwarded messages"
+    },
+    {
+      "name": "privacy_last_seen",
+      "value": "Last seen & online"
+    },
+    {
+      "name": "privacy_load_failed",
+      "value": "Failed to load privacy rules"
+    },
+    {
+      "name": "privacy_load_failed_note",
+      "value": "Check your network and try again to avoid overwriting server settings with defaults"
+    },
+    {
+      "name": "privacy_month_suffix",
+      "value": " month(s)"
+    },
+    {
+      "name": "privacy_nobody",
+      "value": "Nobody"
+    },
+    {
+      "name": "privacy_exceptions",
+      "value": "Exceptions"
+    },
+    {
+      "name": "privacy_no_exceptions",
+      "value": "No exceptions"
+    },
+    {
+      "name": "privacy_exc_allow",
+      "value": "Exceptions: always share with"
+    },
+    {
+      "name": "privacy_exc_restrict",
+      "value": "Exceptions: never share with"
+    },
+    {
+      "name": "privacy_exc_list_title",
+      "value": "Exception users"
+    },
+    {
+      "name": "privacy_exc_remove",
+      "value": "Remove"
+    },
+    {
+      "name": "privacy_exc_empty",
+      "value": "No exception users"
+    },
+    {
+      "name": "privacy_exc_already",
+      "value": "This user is already in the exception list"
+    },
+    {
+      "name": "privacy_exc_load_failed",
+      "value": "Failed to load exceptions, tap to retry"
+    },
+    {
+      "name": "privacy_off",
+      "value": "Off"
+    },
+    {
+      "name": "privacy_p2p_calls",
+      "value": "Peer-to-peer calls"
+    },
+    {
+      "name": "privacy_profile_photo",
+      "value": "Profile photo"
+    },
+    {
+      "name": "privacy_read_time",
+      "value": "Show read time"
+    },
+    {
+      "name": "privacy_read_time_desc",
+      "value": "When off, others won't see when you read their messages"
+    },
+    {
+      "name": "privacy_reset_pending",
+      "value": "Reset pending"
+    },
+    {
+      "name": "privacy_year_suffix",
+      "value": " year(s)"
+    },
+    {
+      "name": "profile_bio_hint",
+      "value": "Tell people about yourself…"
+    },
+    {
+      "name": "profile_change_photo",
+      "value": "Change photo"
+    },
+    {
+      "name": "profile_check",
+      "value": "Check"
+    },
+    {
+      "name": "profile_hide_phone",
+      "value": "Hide phone number"
+    },
+    {
+      "name": "profile_hide_phone_desc",
+      "value": "When on, others won't see your phone number"
+    },
+    {
+      "name": "profile_phone_unbound",
+      "value": "Not bound"
+    },
+    {
+      "name": "profile_save_failed_prefix",
+      "value": "Failed to save: "
+    },
+    {
+      "name": "profile_updated",
+      "value": "Profile updated"
+    },
+    {
+      "name": "profile_username",
+      "value": "Username"
+    },
+    {
+      "name": "profile_username_hint",
+      "value": "5-32 characters: letters, digits, underscore"
+    },
+    {
+      "name": "profile_username_ok",
+      "value": "✓ Username available"
+    },
+    {
+      "name": "profile_username_taken",
+      "value": "✗ Username is already taken"
+    },
+    {
+      "name": "proxy_auto_active",
+      "value": "Auto-switching · adjust in the proxy settings panel"
+    },
+    {
+      "name": "proxy_auto_need_2",
+      "value": "Auto-switching requires at least 2 proxies"
+    },
+    {
+      "name": "proxy_auto_stopped",
+      "value": "Auto-switching stopped after repeated failures"
+    },
+    {
+      "name": "proxy_delete",
+      "value": "Delete proxy"
+    },
+    {
+      "name": "proxy_delete_all_suffix",
+      "value": " proxies and deactivate the current one. Continue?"
+    },
+    {
+      "name": "proxy_delete_all_tpl",
+      "value": "This will delete all "
+    },
+    {
+      "name": "proxy_disabled",
+      "value": "Proxy disabled"
+    },
+    {
+      "name": "proxy_edit",
+      "value": "Edit proxy"
+    },
+    {
+      "name": "proxy_enabled",
+      "value": "Proxy enabled"
+    },
+    {
+      "name": "proxy_enabled_prefix",
+      "value": "Proxy enabled: "
+    },
+    {
+      "name": "proxy_failed_prefix",
+      "value": "Failed to set proxy: "
+    },
+    {
+      "name": "proxy_in_use",
+      "value": " · In use"
+    },
+    {
+      "name": "proxy_invalid_addr",
+      "value": "Enter a valid proxy address and port"
+    },
+    {
+      "name": "proxy_invalid_secret",
+      "value": "Enter a valid MTProto secret"
+    },
+    {
+      "name": "proxy_label",
+      "value": "Proxy"
+    },
+    {
+      "name": "proxy_label_2",
+      "value": " proxies"
+    },
+    {
+      "name": "proxy_password_opt",
+      "value": "Password (optional)"
+    },
+    {
+      "name": "proxy_port",
+      "value": "Port"
+    },
+    {
+      "name": "proxy_secret_hint",
+      "value": "16 bytes, or 17 bytes starting with dd/ee (dd=TCP, ee=TCP+randomization)"
+    },
+    {
+      "name": "proxy_server",
+      "value": "Server address"
+    },
+    {
+      "name": "proxy_set_failed",
+      "value": "Failed to set proxy"
+    },
+    {
+      "name": "proxy_system",
+      "value": "System proxy"
+    },
+    {
+      "name": "proxy_system_none",
+      "value": "No proxy configured on the system"
+    },
+    {
+      "name": "proxy_system_read_failed",
+      "value": "Failed to read system proxy"
+    },
+    {
+      "name": "proxy_system_read_prefix",
+      "value": "Read system proxy: "
+    },
+    {
+      "name": "proxy_type_http",
+      "value": "HTTP proxy"
+    },
+    {
+      "name": "proxy_type_mtproto",
+      "value": "MTProto proxy"
+    },
+    {
+      "name": "proxy_type_socks5",
+      "value": "SOCKS5 proxy"
+    },
+    {
+      "name": "proxy_username_opt",
+      "value": "Username (optional)"
+    },
+    {
+      "name": "quiet_active_note",
+      "value": "You are in a quiet period · notifications are muted (end before start means next day)"
+    },
+    {
+      "name": "quiet_active_toast",
+      "value": "You are in a quiet period; notifications will stay muted"
+    },
+    {
+      "name": "quiet_enable",
+      "value": "Enable quiet hours"
+    },
+    {
+      "name": "quiet_enable_desc",
+      "value": "Suppress notifications during a set time period"
+    },
+    {
+      "name": "quiet_end",
+      "value": "End time"
+    },
+    {
+      "name": "quiet_lunch",
+      "value": "Lunch break 12:00-14:00"
+    },
+    {
+      "name": "quiet_night",
+      "value": "Night hours 22:00-07:00"
+    },
+    {
+      "name": "quiet_presets",
+      "value": "Quick presets"
+    },
+    {
+      "name": "quiet_start",
+      "value": "Start time"
+    },
+    {
+      "name": "quiet_title",
+      "value": "Quiet Hours"
+    },
+    {
+      "name": "recovery_cancel",
+      "value": "Cancel confirmation"
+    },
+    {
+      "name": "recovery_change",
+      "value": "Change"
+    },
+    {
+      "name": "recovery_code_hint",
+      "value": "Enter the email verification code"
+    },
+    {
+      "name": "recovery_code_sent",
+      "value": "Code sent to your recovery email"
+    },
+    {
+      "name": "recovery_confirm",
+      "value": "Confirm code"
+    },
+    {
+      "name": "recovery_confirming",
+      "value": "Confirming…"
+    },
+    {
+      "name": "recovery_hint",
+      "value": "Email used to recover your password (optional)"
+    },
+    {
+      "name": "recovery_not_set",
+      "value": "No recovery email set"
+    },
+    {
+      "name": "recovery_reading",
+      "value": "Reading recovery email status…"
+    },
+    {
+      "name": "recovery_save",
+      "value": "Save recovery email"
+    },
+    {
+      "name": "recovery_set_done",
+      "value": "Recovery email set"
+    },
+    {
+      "name": "recovery_set_prefix",
+      "value": "Set to "
+    },
+    {
+      "name": "recovery_title",
+      "value": "Recovery Email (optional)"
+    },
+    {
+      "name": "report_copyright",
+      "value": "Copyright"
+    },
+    {
+      "name": "report_detail",
+      "value": "Details"
+    },
+    {
+      "name": "report_got_it",
+      "value": "Got it"
+    },
+    {
+      "name": "report_porn",
+      "value": "Pornography"
+    },
+    {
+      "name": "report_spam",
+      "value": "Spam"
+    },
+    {
+      "name": "report_violence",
+      "value": "Violence"
+    },
+    {
+      "name": "restrict_duration",
+      "value": "Restrict for"
+    },
+    {
+      "name": "restrict_lift",
+      "value": "Remove restriction"
+    },
+    {
+      "name": "restrict_lifted",
+      "value": "Restriction removed"
+    },
+    {
+      "name": "restrict_link_previews",
+      "value": "Link previews in messages"
+    },
+    {
+      "name": "restrict_reactions",
+      "value": "Reactions"
+    },
+    {
+      "name": "restrict_reactions_desc",
+      "value": "React to messages"
+    },
+    {
+      "name": "restrict_save",
+      "value": "Save restrictions"
+    },
+    {
+      "name": "restrict_saved",
+      "value": "Restrictions saved"
+    },
+    {
+      "name": "restrict_send_media",
+      "value": "Send media"
+    },
+    {
+      "name": "restrict_send_media_desc",
+      "value": "Photos / videos / audio / files / voice messages / video messages / polls"
+    },
+    {
+      "name": "restrict_send_messages",
+      "value": "Send messages"
+    },
+    {
+      "name": "restrict_send_messages_desc",
+      "value": "When unchecked, this member cannot send any messages"
+    },
+    {
+      "name": "restrict_stickers",
+      "value": "Stickers and GIFs"
+    },
+    {
+      "name": "restrict_stickers_desc",
+      "value": "Stickers / GIFs / other messages"
+    },
+    {
+      "name": "restrict_title",
+      "value": "Restrict “%1$s”"
+    },
+    {
+      "name": "ring_custom",
+      "value": "Custom"
+    },
+    {
+      "name": "ring_custom_desc",
+      "value": "Enter an audio file name in rawfile (e.g. notify.mp3)"
+    },
+    {
+      "name": "ring_custom_placeholder",
+      "value": "Audio file name"
+    },
+    {
+      "name": "ring_custom_title",
+      "value": "Custom ringtone"
+    },
+    {
+      "name": "ring_default",
+      "value": "Default ringtone"
+    },
+    {
+      "name": "ring_gentle",
+      "value": "Gentle"
+    },
+    {
+      "name": "ring_label",
+      "value": "Ringtone"
+    },
+    {
+      "name": "ring_name_hint",
+      "value": "Enter an audio file name in rawfile"
+    },
+    {
+      "name": "ring_off",
+      "value": "Mute"
+    },
+    {
+      "name": "ring_saved",
+      "value": "Ringtone settings saved"
+    },
+    {
+      "name": "ring_title",
+      "value": "Ringtone"
+    },
+    {
+      "name": "save_failed",
+      "value": "Failed to save. Check your network"
+    },
+    {
+      "name": "saved_toast",
+      "value": "Settings saved"
+    },
+    {
+      "name": "scope_channel",
+      "value": "Channels"
+    },
+    {
+      "name": "scope_group",
+      "value": "Groups"
+    },
+    {
+      "name": "scope_private",
+      "value": "Private chats"
+    },
+    {
+      "name": "scope_show_preview",
+      "value": "Show message preview"
+    },
+    {
+      "name": "scope_show_preview_desc",
+      "value": "When off, notifications only show “New message”"
+    },
+    {
+      "name": "search_settings_ph",
+      "value": "Search settings"
+    },
+    {
+      "name": "setpwd_cancel_failed",
+      "value": "Failed to cancel confirmation"
+    },
+    {
+      "name": "setpwd_code_invalid",
+      "value": "The code is wrong or expired. Try again"
+    },
+    {
+      "name": "setpwd_code_required",
+      "value": "Enter the email verification code"
+    },
+    {
+      "name": "setpwd_code_sent_new",
+      "value": "Code sent to your new email. Enter it to confirm"
+    },
+    {
+      "name": "setpwd_code_sent_old",
+      "value": "Code sent to your recovery email. Enter it to confirm"
+    },
+    {
+      "name": "setpwd_confirm_failed",
+      "value": "Confirmation failed"
+    },
+    {
+      "name": "setpwd_confirm_pwd",
+      "value": "Confirm new password"
+    },
+    {
+      "name": "setpwd_current_pwd",
+      "value": "Current password (required if set)"
+    },
+    {
+      "name": "setpwd_current_pwd_note",
+      "value": "Two-step verification is on; enter the current password to change or turn it off."
+    },
+    {
+      "name": "setpwd_disable",
+      "value": "Turn off two-step verification"
+    },
+    {
+      "name": "setpwd_disable_confirm",
+      "value": "Turn it off? You will no longer need a password to log in."
+    },
+    {
+      "name": "setpwd_disabled",
+      "value": "Two-step verification turned off"
+    },
+    {
+      "name": "setpwd_email_clear_failed",
+      "value": "Failed to clear"
+    },
+    {
+      "name": "setpwd_email_cleared",
+      "value": "Recovery email cleared"
+    },
+    {
+      "name": "setpwd_email_confirmed",
+      "value": "Recovery email confirmed"
+    },
+    {
+      "name": "setpwd_email_format",
+      "value": "Enter a valid email address"
+    },
+    {
+      "name": "setpwd_email_invalid",
+      "value": "Enter a valid recovery email address"
+    },
+    {
+      "name": "setpwd_email_required",
+      "value": "Enter your recovery email"
+    },
+    {
+      "name": "setpwd_email_saved",
+      "value": "Recovery email saved"
+    },
+    {
+      "name": "setpwd_email_set_failed",
+      "value": "Failed to set recovery email"
+    },
+    {
+      "name": "setpwd_empty_first_time",
+      "value": "Leave empty if setting up for the first time"
+    },
+    {
+      "name": "setpwd_enable_note",
+      "value": "When on, a password is required to log in on new devices."
+    },
+    {
+      "name": "setpwd_enabled",
+      "value": "Two-step verification enabled"
+    },
+    {
+      "name": "setpwd_hint_desc",
+      "value": "A hint in case you forget your password"
+    },
+    {
+      "name": "setpwd_hint_label",
+      "value": "Password hint (optional)"
+    },
+    {
+      "name": "setpwd_min_1",
+      "value": "At least 1 character"
+    },
+    {
+      "name": "setpwd_new_pwd",
+      "value": "New password"
+    },
+    {
+      "name": "setpwd_new_pwd_required",
+      "value": "Enter a new password"
+    },
+    {
+      "name": "setpwd_pwd_mismatch",
+      "value": "The two passwords do not match"
+    },
+    {
+      "name": "setpwd_pwd_saved_email_pending",
+      "value": "Password saved, recovery email not active: "
+    },
+    {
+      "name": "setpwd_reenter",
+      "value": "Re-enter"
+    },
+    {
+      "name": "settings_about",
+      "value": "About"
+    },
+    {
+      "name": "settings_chat",
+      "value": "Chat Settings"
+    },
+    {
+      "name": "settings_data",
+      "value": "Data and Storage"
+    },
+    {
+      "name": "settings_devices",
+      "value": "Devices"
+    },
+    {
+      "name": "settings_kw_about",
+      "value": "About Version Update Info"
+    },
+    {
+      "name": "settings_kw_chat",
+      "value": "Chat Messages Keyboard Paste"
+    },
+    {
+      "name": "settings_kw_data",
+      "value": "Data Storage Cache Clear Space"
+    },
+    {
+      "name": "settings_kw_devices",
+      "value": "Devices Online Sessions Active"
+    },
+    {
+      "name": "settings_kw_language",
+      "value": "Language English Chinese"
+    },
+    {
+      "name": "settings_kw_notifications",
+      "value": "Notifications Sound Alerts Mute Ringtone"
+    },
+    {
+      "name": "settings_kw_privacy",
+      "value": "Privacy Security Permissions Blacklist Two-step Verification"
+    },
+    {
+      "name": "settings_language",
+      "value": "Language"
+    },
+    {
+      "name": "settings_notifications",
+      "value": "Notifications and Sounds"
+    },
+    {
+      "name": "settings_privacy",
+      "value": "Privacy and Security"
+    },
+    {
+      "name": "settings_search_advanced",
+      "value": "Advanced Settings Proxy Experimental Optimization"
+    },
+    {
+      "name": "settings_search_appearance",
+      "value": "Appearance Theme Dark Light Follow System"
+    },
+    {
+      "name": "settings_search_clear_recent",
+      "value": "Clear Recent Searches Search History Privacy Cleanup"
+    },
+    {
+      "name": "settings_search_downloads",
+      "value": "Downloads Download Path Tasks"
+    },
+    {
+      "name": "settings_search_edit_profile",
+      "value": "Edit Profile Name Avatar Username Bio"
+    },
+    {
+      "name": "settings_search_last_crash",
+      "value": "Last Crash Crash Exception Recovery Log"
+    },
+    {
+      "name": "settings_search_faq",
+      "value": "Telegram FAQ Help Common Questions"
+    },
+    {
+      "name": "settings_search_passcode",
+      "value": "Passcode Local Password Lock Unlock"
+    },
+    {
+      "name": "settings_search_premium",
+      "value": "Telegram Premium Subscribe Upgrade Advanced Features Member Perks Star"
+    },
+    {
+      "name": "settings_search_scale",
+      "value": "Interface Scale Zoom Display Font Size Follow System 0.85x 1.3x"
+    },
+    {
+      "name": "settings_search_stickers",
+      "value": "Stickers Sticker Packs"
+    },
+    {
+      "name": "settings_search_wallpapers",
+      "value": "Wallpapers Chat Backgrounds"
+    },
+    {
+      "name": "settings_title",
+      "value": "Settings"
+    },
+    {
+      "name": "stats_actions_suffix",
+      "value": " actions"
+    },
+    {
+      "name": "stats_admin_only",
+      "value": "Only group owners/admins can view statistics"
+    },
+    {
+      "name": "stats_avg_reactions",
+      "value": "Average reactions"
+    },
+    {
+      "name": "stats_avg_shares",
+      "value": "Average shares"
+    },
+    {
+      "name": "stats_avg_views",
+      "value": "Average views"
+    },
+    {
+      "name": "stats_boost_count_suffix",
+      "value": " boosts"
+    },
+    {
+      "name": "stats_boost_earned_prefix",
+      "value": "Earned "
+    },
+    {
+      "name": "stats_boost_level_prefix",
+      "value": "Boost level "
+    },
+    {
+      "name": "stats_boost_maxed",
+      "value": " · Max level"
+    },
+    {
+      "name": "stats_boost_next_prefix",
+      "value": " · Needs "
+    },
+    {
+      "name": "stats_content_dist",
+      "value": "Content distribution"
+    },
+    {
+      "name": "stats_flat",
+      "value": "Flat"
+    },
+    {
+      "name": "stats_language_dist",
+      "value": "Language distribution"
+    },
+    {
+      "name": "stats_load_failed",
+      "value": "Failed to load statistics"
+    },
+    {
+      "name": "stats_location",
+      "value": "Location"
+    },
+    {
+      "name": "stats_member_growth",
+      "value": "Member growth"
+    },
+    {
+      "name": "stats_message_growth",
+      "value": "Message growth"
+    },
+    {
+      "name": "stats_message_interactions",
+      "value": "Message interactions"
+    },
+    {
+      "name": "stats_new_member_sources",
+      "value": "New member sources"
+    },
+    {
+      "name": "stats_no_chart",
+      "value": "No chart data"
+    },
+    {
+      "name": "stats_no_ranking",
+      "value": "No member ranking data"
+    },
+    {
+      "name": "stats_none",
+      "value": "No statistics yet"
+    },
+    {
+      "name": "stats_other",
+      "value": "Other"
+    },
+    {
+      "name": "stats_period_none",
+      "value": "Period: —"
+    },
+    {
+      "name": "stats_period_prefix",
+      "value": "Period: "
+    },
+    {
+      "name": "stats_photo_video",
+      "value": "Photos/Videos"
+    },
+    {
+      "name": "stats_premium_ratio_prefix",
+      "value": "Premium member share "
+    },
+    {
+      "name": "stats_recent_prefix",
+      "value": "Last "
+    },
+    {
+      "name": "stats_speakers",
+      "value": "Speakers"
+    },
+    {
+      "name": "stats_text",
+      "value": "Text"
+    },
+    {
+      "name": "stats_title",
+      "value": "Group Statistics"
+    },
+    {
+      "name": "stats_top_admins",
+      "value": "🏆 Top Admins"
+    },
+    {
+      "name": "stats_top_inviters",
+      "value": "👥 Top Inviters"
+    },
+    {
+      "name": "stats_top_senders",
+      "value": "💬 Top Senders"
+    },
+    {
+      "name": "stats_views",
+      "value": "Views"
+    },
+    {
+      "name": "sticker_install_failed",
+      "value": "Failed to install"
+    },
+    {
+      "name": "sticker_installed_tpl",
+      "value": "Installed “"
+    },
+    {
+      "name": "sticker_load_failed",
+      "value": "Failed to load sticker sets"
+    },
+    {
+      "name": "sticker_manager",
+      "value": "Stickers"
+    },
+    {
+      "name": "sticker_search_hint",
+      "value": "Search sticker sets…"
+    },
+    {
+      "name": "sticker_set_load_failed",
+      "value": "Failed to load sticker set"
+    },
+    {
+      "name": "sticker_uninstall_failed",
+      "value": "Failed to uninstall"
+    },
+    {
+      "name": "sticker_uninstalled_tpl",
+      "value": "Uninstalled “"
+    },
+    {
+      "name": "stickerset_count_suffix",
+      "value": " stickers"
+    },
+    {
+      "name": "stickerset_uninstall",
+      "value": "Uninstall"
+    },
+    {
+      "name": "storage_animation",
+      "value": "Animations"
+    },
+    {
+      "name": "storage_auto_download",
+      "value": "Auto-download"
+    },
+    {
+      "name": "storage_auto_play",
+      "value": "Auto-play"
+    },
+    {
+      "name": "storage_autodel_1m",
+      "value": "1 month"
+    },
+    {
+      "name": "storage_autodel_1w",
+      "value": "1 week"
+    },
+    {
+      "name": "storage_autodel_3d",
+      "value": "3 days"
+    },
+    {
+      "name": "storage_autodel_never",
+      "value": "Forever"
+    },
+    {
+      "name": "storage_autodelete_desc",
+      "value": "Messages in new chats will be deleted automatically after this period"
+    },
+    {
+      "name": "storage_autodl_channel",
+      "value": "Auto-download media in channels"
+    },
+    {
+      "name": "storage_autodl_file",
+      "value": "Auto-download received files"
+    },
+    {
+      "name": "storage_autodl_group",
+      "value": "Auto-download media in group chats"
+    },
+    {
+      "name": "storage_autodl_logic",
+      "value": "Media is auto-downloaded only when both the chat type and media type toggles are on (with “Wi-Fi only” on, nothing downloads on mobile data)."
+    },
+    {
+      "name": "storage_autodl_photo",
+      "value": "Auto-download received photos"
+    },
+    {
+      "name": "storage_autodl_private",
+      "value": "Auto-download media in private chats"
+    },
+    {
+      "name": "storage_autodl_video",
+      "value": "Auto-download received videos"
+    },
+    {
+      "name": "storage_autoplay_video",
+      "value": "Auto-play videos"
+    },
+    {
+      "name": "storage_autoplay_video_desc",
+      "value": "Auto-play videos silently when they enter view"
+    },
+    {
+      "name": "storage_cache_cleared",
+      "value": "Cache cleared"
+    },
+    {
+      "name": "storage_cache_note",
+      "value": "Media files are stored in the app sandbox and managed by TDLib. Clearing the cache does not delete chat history."
+    },
+    {
+      "name": "storage_cache_size",
+      "value": "Cache size"
+    },
+    {
+      "name": "storage_calculating",
+      "value": "Calculating…"
+    },
+    {
+      "name": "storage_clear_cache",
+      "value": "Clear cache"
+    },
+    {
+      "name": "storage_clear_db",
+      "value": "Clear local database"
+    },
+    {
+      "name": "storage_clear_db_confirm",
+      "value": "This deletes the database and login state on this device (your account and chat history on the server are unaffected). You will need to log in again. Continue?"
+    },
+    {
+      "name": "storage_clear_db_note",
+      "value": "Clearing the local database deletes it along with your login state (chat history is unaffected on the server). You will need to log in again."
+    },
+    {
+      "name": "storage_chat_clear",
+      "value": "Clear selected"
+    },
+    {
+      "name": "storage_chat_clear_confirm",
+      "value": "This will clear cached media of %1$d selected chats (media within the retention period is kept). Deleted files cannot be recovered. Continue?"
+    },
+    {
+      "name": "storage_chat_empty_pick",
+      "value": "Select chats first"
+    },
+    {
+      "name": "storage_chat_none",
+      "value": "No chats with cache to clear"
+    },
+    {
+      "name": "storage_chat_pick_limit",
+      "value": "You can select up to 10 chats"
+    },
+    {
+      "name": "storage_chat_picked",
+      "value": "%1$d chats selected"
+    },
+    {
+      "name": "storage_chat_unknown_prefix",
+      "value": "Chat #"
+    },
+    {
+      "name": "storage_clean_by_chat",
+      "value": "Clear by chat"
+    },
+    {
+      "name": "storage_clean_by_chat_desc",
+      "value": "Clear cached media of selected chats only"
+    },
+    {
+      "name": "storage_clearing",
+      "value": "Clearing…"
+    },
+    {
+      "name": "storage_db_size",
+      "value": "Database size"
+    },
+    {
+      "name": "storage_disk_usage",
+      "value": "Local disk usage"
+    },
+    {
+      "name": "storage_freed_prefix",
+      "value": "Freed "
+    },
+    {
+      "name": "storage_keep_media",
+      "value": "Keep media"
+    },
+    {
+      "name": "storage_keep_media_desc",
+      "value": "Keep media downloaded within this period when clearing the cache"
+    },
+    {
+      "name": "storage_log_size",
+      "value": "Log size"
+    },
+    {
+      "name": "storage_max_file_size",
+      "value": "File size limit"
+    },
+    {
+      "name": "storage_max_file_size_desc",
+      "value": "Don't auto-download files larger than this"
+    },
+    {
+      "name": "storage_max_photo_size",
+      "value": "Photo size limit"
+    },
+    {
+      "name": "storage_max_photo_size_desc",
+      "value": "Don't auto-download photos larger than this"
+    },
+    {
+      "name": "storage_max_video_size",
+      "value": "Video size limit"
+    },
+    {
+      "name": "storage_max_video_size_desc",
+      "value": "Don't auto-download videos larger than this"
+    },
+    {
+      "name": "storage_maxmb_1",
+      "value": "1MB"
+    },
+    {
+      "name": "storage_maxmb_10",
+      "value": "10MB"
+    },
+    {
+      "name": "storage_maxmb_5",
+      "value": "5MB"
+    },
+    {
+      "name": "storage_maxmb_50",
+      "value": "50MB"
+    },
+    {
+      "name": "storage_maxmb_unlimited",
+      "value": "Unlimited"
+    },
+    {
+      "name": "storage_pick_category",
+      "value": "Select at least one category"
+    },
+    {
+      "name": "storage_stats_loading",
+      "value": "Loading category statistics…"
+    },
+    {
+      "name": "storage_title",
+      "value": "Storage"
+    },
+    {
+      "name": "storage_wifi_only",
+      "value": "Wi-Fi only"
+    },
+    {
+      "name": "storage_wifi_only_desc",
+      "value": "Auto-download only on Wi-Fi (no media downloads on mobile data)"
+    },
+    {
+      "name": "storage_will_free_prefix",
+      "value": "Will free approx. "
+    },
+    {
+      "name": "theme_dark",
+      "value": "Dark"
+    },
+    {
+      "name": "theme_follow_system",
+      "value": "Follow system"
+    },
+    {
+      "name": "theme_light",
+      "value": "Light"
+    },
+    {
+      "name": "time_day_ago",
+      "value": "%1$d days ago"
+    },
+    {
+      "name": "time_hour_ago",
+      "value": "%1$d hr ago"
+    },
+    {
+      "name": "time_just_now",
+      "value": "Just now"
+    },
+    {
+      "name": "time_min_ago",
+      "value": "%1$d min ago"
+    },
+    {
+      "name": "transfer_confirm_suffix",
+      "value": "?\nThis cannot be undone."
+    },
+    {
+      "name": "transfer_confirm_tpl",
+      "value": "Transfer ownership of this group to "
+    },
+    {
+      "name": "transfer_none",
+      "value": "No members to transfer to"
+    },
+    {
+      "name": "transfer_pick_hint",
+      "value": "Choose a member to transfer to (owners only; bots cannot receive ownership)"
+    },
+    {
+      "name": "unmute_btn",
+      "value": "Unmute"
+    },
+    {
+      "name": "wallpaper_apply",
+      "value": "Apply wallpaper"
+    },
+    {
+      "name": "wallpaper_blur",
+      "value": "Blur"
+    },
+    {
+      "name": "wallpaper_blur_desc",
+      "value": "Apply a blur effect to custom wallpapers"
+    },
+    {
+      "name": "wallpaper_cloud",
+      "value": "Cloud Wallpapers"
+    },
+    {
+      "name": "wallpaper_cloud_none",
+      "value": "No cloud wallpapers"
+    },
+    {
+      "name": "wallpaper_cloud_none_hint",
+      "value": "Try searching for popular wallpaper names"
+    },
+    {
+      "name": "wallpaper_current",
+      "value": "Current Wallpaper"
+    },
+    {
+      "name": "wallpaper_custom",
+      "value": "Custom Wallpaper"
+    },
+    {
+      "name": "wallpaper_custom_applied",
+      "value": "Custom wallpaper applied"
+    },
+    {
+      "name": "wallpaper_delete",
+      "value": "Delete wallpaper"
+    },
+    {
+      "name": "wallpaper_delete_confirm_suffix",
+      "value": "\"? It can only be restored by searching or downloading it again."
+    },
+    {
+      "name": "wallpaper_delete_confirm_tpl",
+      "value": "Delete the wallpaper “"
+    },
+    {
+      "name": "wallpaper_dim",
+      "value": "Dim in dark mode"
+    },
+    {
+      "name": "wallpaper_dim_failed",
+      "value": "Failed to set dark dimming"
+    },
+    {
+      "name": "wallpaper_open_chat_first",
+      "value": "Open a chat first"
+    },
+    {
+      "name": "wallpaper_pick_album",
+      "value": "Choose from album"
+    },
+    {
+      "name": "wallpaper_pick_file",
+      "value": "Choose from files"
+    },
+    {
+      "name": "wallpaper_remove_failed",
+      "value": "Failed to remove wallpaper"
+    },
+    {
+      "name": "wallpaper_removed",
+      "value": "Wallpaper removed"
+    },
+    {
+      "name": "wallpaper_reset_all",
+      "value": "Reset all installed wallpapers"
+    },
+    {
+      "name": "wallpaper_reset_btn",
+      "value": "Reset"
+    },
+    {
+      "name": "wallpaper_reset_confirm",
+      "value": "This removes all installed wallpapers and restores the defaults. Continue?"
+    },
+    {
+      "name": "wallpaper_reset_done",
+      "value": "All installed wallpapers reset"
+    },
+    {
+      "name": "wallpaper_reset_failed",
+      "value": "Failed to reset installed wallpapers"
+    },
+    {
+      "name": "wallpaper_resetting",
+      "value": "Resetting…"
+    },
+    {
+      "name": "wallpaper_restore_btn",
+      "value": "Restore default"
+    },
+    {
+      "name": "wallpaper_restore_confirm",
+      "value": "This removes the current background and restores the default wallpaper. Continue?"
+    },
+    {
+      "name": "wallpaper_restore_default",
+      "value": "Restore default wallpaper"
+    },
+    {
+      "name": "wallpaper_restoring",
+      "value": "Restoring…"
+    },
+    {
+      "name": "wallpaper_search_hint",
+      "value": "Search wallpapers by name…"
+    },
+    {
+      "name": "wallpapers",
+      "value": "Wallpapers"
+    },
+    {
+      "name": "zoom_desc",
+      "value": "Follows system interface scaling (0.85x–1.3x)"
+    },
+    {
+      "name": "zoom_label",
+      "value": "Interface scale"
+    },
+    {
+      "name": "zoom_toast",
+      "value": "Adjusted in System Settings > Display"
+    },
+    {
+      "name": "about_app_icon",
+      "value": "App icon"
+    },
+    {
+      "name": "about_desc_gpl",
+      "value": "Open source under GPLv3, derived from Telegram Desktop and Telegram for Android."
+    },
+    {
+      "name": "about_desc_secure",
+      "value": "Messages and media travel through Telegram's official servers; your account data is protected by Telegram."
+    },
+    {
+      "name": "about_desc_tdlib",
+      "value": "Unofficial client built on TDLib, with the interface modeled after Telegram Desktop."
+    },
+    {
+      "name": "about_features",
+      "value": "Features: adaptive multi-column layout · multi-account · folders · album grouping · quick reply from notifications · biometric lock"
+    },
+    {
+      "name": "about_platform",
+      "value": "HarmonyOS version "
+    },
+    {
+      "name": "about_privacy",
+      "value": "Privacy Policy"
+    },
+    {
+      "name": "about_tos",
+      "value": "Terms of Service"
+    },
+    {
+      "name": "about_trademark",
+      "value": "Telegram FZ-LLC owns the Telegram brand and related rights"
+    },
+    {
+      "name": "account_add",
+      "value": "Add account"
+    },
+    {
+      "name": "account_add_failed",
+      "value": "Failed to add account"
+    },
+    {
+      "name": "account_back_settings",
+      "value": "Back to settings"
+    },
+    {
+      "name": "account_default_name",
+      "value": "Account"
+    },
+    {
+      "name": "account_remove",
+      "value": "Remove account"
+    },
+    {
+      "name": "account_remove_confirm",
+      "value": "Remove \"%1$s\"? This account's local session data will be cleared."
+    },
+    {
+      "name": "account_tgoh_name",
+      "value": "TGOH account"
+    },
+    {
+      "name": "account_use_logout",
+      "value": "Use \"Log out\" for the current account"
+    },
+    {
+      "name": "add",
+      "value": "Add"
+    },
+    {
+      "name": "adminr_2fa_pwd_hint",
+      "value": "Two-step verification password (leave empty if not enabled)"
+    },
+    {
+      "name": "adminr_2fa_required",
+      "value": "Two-step verification is on, enter your password"
+    },
+    {
+      "name": "adminr_can_change_info",
+      "value": "Edit group info"
+    },
+    {
+      "name": "adminr_can_delete_messages",
+      "value": "Delete messages"
+    },
+    {
+      "name": "adminr_can_delete_stories",
+      "value": "Delete stories"
+    },
+    {
+      "name": "adminr_can_edit_messages",
+      "value": "Edit messages"
+    },
+    {
+      "name": "adminr_can_edit_stories",
+      "value": "Edit stories"
+    },
+    {
+      "name": "adminr_can_invite_users",
+      "value": "Invite members"
+    },
+    {
+      "name": "adminr_can_manage_chat",
+      "value": "Manage chats"
+    },
+    {
+      "name": "adminr_can_manage_direct_messages",
+      "value": "Manage direct messages"
+    },
+    {
+      "name": "adminr_can_manage_tags",
+      "value": "Manage tags"
+    },
+    {
+      "name": "adminr_can_manage_topics",
+      "value": "Manage topics"
+    },
+    {
+      "name": "adminr_can_manage_video_chats",
+      "value": "Manage video chats"
+    },
+    {
+      "name": "adminr_can_pin_messages",
+      "value": "Pin messages"
+    },
+    {
+      "name": "adminr_can_post_messages",
+      "value": "Post messages"
+    },
+    {
+      "name": "adminr_can_post_stories",
+      "value": "Post stories"
+    },
+    {
+      "name": "adminr_can_promote_members",
+      "value": "Add administrators"
+    },
+    {
+      "name": "adminr_can_restrict_members",
+      "value": "Restrict/ban members"
+    },
+    {
+      "name": "adminr_demote",
+      "value": "Demote to member"
+    },
+    {
+      "name": "adminr_demote_btn",
+      "value": "Demote"
+    },
+    {
+      "name": "adminr_demote_confirm_suffix",
+      "value": "\" to a regular member?"
+    },
+    {
+      "name": "adminr_demote_confirm_tpl",
+      "value": "Demote \""
+    },
+    {
+      "name": "adminr_demoted",
+      "value": "Demoted to regular member"
+    },
+    {
+      "name": "adminr_edit_admin",
+      "value": "Edit administrator"
+    },
+    {
+      "name": "adminr_is_anonymous",
+      "value": "Post anonymously"
+    },
+    {
+      "name": "adminr_ownership_transferred",
+      "value": "Ownership transferred"
+    },
+    {
+      "name": "adminr_perms_for_suffix",
+      "value": "\""
+    },
+    {
+      "name": "adminr_perms_for_tpl",
+      "value": "Permissions for \""
+    },
+    {
+      "name": "adminr_set_ok",
+      "value": "Set as administrator"
+    },
+    {
+      "name": "adminr_title_hint",
+      "value": "Title (optional, up to 16 characters)"
+    },
+    {
+      "name": "adminr_title_pending",
+      "value": " (title not applied yet)"
+    },
+    {
+      "name": "adminr_transfer_failed_confirm",
+      "value": "Transfer failed, check your permissions and password"
+    },
+    {
+      "name": "adminr_transfer_failed_prefix",
+      "value": "Transfer failed: "
+    },
+    {
+      "name": "adminr_transferring",
+      "value": "Transferring…"
+    },
+    {
+      "name": "advanced_auto_optimize",
+      "value": "Automatic optimization"
+    },
+    {
+      "name": "advanced_auto_optimize_desc",
+      "value": "Image downsampling and animation rendering are managed automatically by the system."
+    },
+    {
+      "name": "advanced_connection",
+      "value": "Connection"
+    },
+    {
+      "name": "advanced_data_storage",
+      "value": "Data and storage"
+    },
+    {
+      "name": "advanced_enabled",
+      "value": "Enabled"
+    },
+    {
+      "name": "advanced_keep_folder_archived",
+      "value": "Keep archived chats that are in folders"
+    },
+    {
+      "name": "advanced_keep_folder_archived_desc",
+      "value": "Adding an archived chat to a folder keeps it in the archive"
+    },
+    {
+      "name": "advanced_keep_unmuted_archived",
+      "value": "Keep unmuted chats in archive"
+    },
+    {
+      "name": "advanced_keep_unmuted_archived_desc",
+      "value": "Unmuting an archived chat keeps it in the archive"
+    },
+    {
+      "name": "advanced_performance",
+      "value": "Performance"
+    },
+    {
+      "name": "advanced_unknown_archive_mute",
+      "value": "Archive and mute new chats from unknown users"
+    },
+    {
+      "name": "advanced_unknown_archive_mute_desc",
+      "value": "New chats from unknown users are automatically archived and muted"
+    },
+    {
+      "name": "blocked_loading_more",
+      "value": "Loading more…"
+    },
+    {
+      "name": "blocked_none",
+      "value": "No blocked users"
+    },
+    {
+      "name": "blocked_title",
+      "value": "Blocked users"
+    },
+    {
+      "name": "blocked_unblock",
+      "value": "Unblock"
+    },
+    {
+      "name": "blocked_unblocked",
+      "value": "Unblocked"
+    },
+    {
+      "name": "chatedit_address_optional",
+      "value": "Address text (optional)"
+    },
+    {
+      "name": "chatedit_avatar_updated",
+      "value": "Profile photo updated"
+    },
+    {
+      "name": "chatedit_coords_invalid",
+      "value": "Coordinates are in an invalid format"
+    },
+    {
+      "name": "chatedit_desc",
+      "value": "Group description"
+    },
+    {
+      "name": "chatedit_desc_optional",
+      "value": "Group description (optional)"
+    },
+    {
+      "name": "chatedit_history_all",
+      "value": "All members can see the full message history"
+    },
+    {
+      "name": "chatedit_history_new_only",
+      "value": "New members cannot see messages from before they joined"
+    },
+    {
+      "name": "chatedit_history_visibility",
+      "value": "History visibility"
+    },
+    {
+      "name": "chatedit_history_visible_off",
+      "value": "Full chat history is now hidden"
+    },
+    {
+      "name": "chatedit_history_visible_on",
+      "value": "Full chat history is now visible"
+    },
+    {
+      "name": "chatedit_link_check_failed",
+      "value": "Link check failed"
+    },
+    {
+      "name": "chatedit_link_format",
+      "value": "Invalid link format (letters, digits and underscores only)"
+    },
+    {
+      "name": "chatedit_link_invalid",
+      "value": "Link is invalid"
+    },
+    {
+      "name": "chatedit_link_ok",
+      "value": "Link available"
+    },
+    {
+      "name": "chatedit_link_taken",
+      "value": "Link already taken"
+    },
+    {
+      "name": "chatedit_link_taken_2",
+      "value": "This link is already taken"
+    },
+    {
+      "name": "chatedit_link_unavailable",
+      "value": "This link cannot be used right now"
+    },
+    {
+      "name": "chatedit_location_optional",
+      "value": "Location (group location, optional)"
+    },
+    {
+      "name": "chatedit_name_required",
+      "value": "Group name cannot be empty"
+    },
+    {
+      "name": "chatedit_private_desc",
+      "value": "Private group: only invited users can join"
+    },
+    {
+      "name": "chatedit_public",
+      "value": "Public group"
+    },
+    {
+      "name": "chatedit_public_hint",
+      "value": "Other users can then find or join this group via t.me/username"
+    },
+    {
+      "name": "chatedit_join_to_send",
+      "value": "Subscribers can send messages"
+    },
+    {
+      "name": "chatedit_join_to_send_hint_on",
+      "value": "All subscribers can post messages"
+    },
+    {
+      "name": "chatedit_join_to_send_hint_off",
+      "value": "Only admins can post messages"
+    },
+    {
+      "name": "chatedit_join_to_send_on",
+      "value": "Enabled: subscribers can send messages"
+    },
+    {
+      "name": "chatedit_join_to_send_off",
+      "value": "Disabled: only admins can post"
+    },
+    {
+      "name": "chatedit_public_link_required",
+      "value": "Enter a public link (username)"
+    },
+    {
+      "name": "chatedit_public_link_tpl2",
+      "value": "Public link: t.me/%1$s"
+    },
+    {
+      "name": "chatedit_remove_link_confirm",
+      "value": "Remove the public link? Other users will no longer find or join this group via its t.me link."
+    },
+    {
+      "name": "chatedit_title",
+      "value": "Edit group info"
+    },
+    {
+      "name": "chatedit_to_private",
+      "value": "Convert to private group"
+    },
+    {
+      "name": "chatedit_to_private_btn",
+      "value": "Convert to private"
+    },
+    {
+      "name": "chatedit_to_private_done",
+      "value": "Converted to private group"
+    },
+    {
+      "name": "chatperm_add_link_preview",
+      "value": "Embed links"
+    },
+    {
+      "name": "chatperm_basic_hint",
+      "value": "For basic groups, restrict members individually in the member list"
+    },
+    {
+      "name": "chatperm_change_info",
+      "value": "Edit group info"
+    },
+    {
+      "name": "chatperm_close_panel",
+      "value": "Close the panel and try again"
+    },
+    {
+      "name": "chatperm_create_topic",
+      "value": "Add topics"
+    },
+    {
+      "name": "chatperm_edit_topic_label",
+      "value": "Edit topic labels"
+    },
+    {
+      "name": "chatperm_invite",
+      "value": "Invite new members"
+    },
+    {
+      "name": "chatperm_load_failed",
+      "value": "Failed to load permissions, cannot save"
+    },
+    {
+      "name": "chatperm_member_manage",
+      "value": "Member management"
+    },
+    {
+      "name": "chatperm_member_perm_hint",
+      "value": "Member permissions (admins are not limited)"
+    },
+    {
+      "name": "chatperm_react",
+      "value": "React to messages"
+    },
+    {
+      "name": "chatperm_send_audio",
+      "value": "Send audio"
+    },
+    {
+      "name": "chatperm_send_photo",
+      "value": "Send photos"
+    },
+    {
+      "name": "chatperm_send_poll",
+      "value": "Start polls"
+    },
+    {
+      "name": "chatperm_send_sticker",
+      "value": "Send stickers/animation"
+    },
+    {
+      "name": "chatperm_send_text",
+      "value": "Send text messages"
+    },
+    {
+      "name": "chatperm_send_video",
+      "value": "Send videos"
+    },
+    {
+      "name": "chatperm_send_video_note",
+      "value": "Send video messages"
+    },
+    {
+      "name": "chatperm_send_voice_note",
+      "value": "Send voice messages"
+    },
+    {
+      "name": "chatperm_supergroup_only",
+      "value": "Only supergroups support member permission changes"
+    },
+    {
+      "name": "chatperm_title",
+      "value": "Group permissions"
+    },
+    {
+      "name": "chatsettings_purple",
+      "value": "Lilac"
+    },
+    {
+      "name": "chatsettings_teal",
+      "value": "Teal"
+    },
+    {
+      "name": "contact_save",
+      "value": "Save"
+    },
+    {
+      "name": "crash_clear",
+      "value": "Clear crash history"
+    },
+    {
+      "name": "crash_clear_btn",
+      "value": "Clear history"
+    },
+    {
+      "name": "crash_clear_confirm",
+      "value": "The settings page will no longer show the last crash after this. Clear it?"
+    },
+    {
+      "name": "crash_copied",
+      "value": "Copied to clipboard"
+    },
+    {
+      "name": "crash_copy",
+      "value": "Copy info"
+    },
+    {
+      "name": "crash_none",
+      "value": "No crash records"
+    },
+    {
+      "name": "crash_note",
+      "value": "Telegram Desktop can report crashes in one tap; this HarmonyOS version has no built-in channel yet — copy the info and report it yourself."
+    },
+    {
+      "name": "crash_report_title",
+      "value": "Telegram OH crash report\n"
+    },
+    {
+      "name": "crash_time_prefix",
+      "value": "Time: "
+    },
+    {
+      "name": "crash_type_app_crash",
+      "value": "App crash"
+    },
+    {
+      "name": "crash_type_app_freeze",
+      "value": "App freeze"
+    },
+    {
+      "name": "crash_type_app_hicoillie",
+      "value": "App not responding"
+    },
+    {
+      "name": "crash_type_app_killed",
+      "value": "Killed by system"
+    },
+    {
+      "name": "crash_type_js_error",
+      "value": "JS error"
+    },
+    {
+      "name": "crash_type_prefix",
+      "value": "Type: "
+    },
+    {
+      "name": "crash_type_unknown",
+      "value": "Unknown"
+    },
+    {
+      "name": "device_180d",
+      "value": "180 days"
+    },
+    {
+      "name": "device_365d",
+      "value": "365 days"
+    },
+    {
+      "name": "device_30d",
+      "value": "30 days"
+    },
+    {
+      "name": "device_90d",
+      "value": "90 days"
+    },
+    {
+      "name": "device_active_days_suffix",
+      "value": " days ago"
+    },
+    {
+      "name": "device_active_hours_suffix",
+      "value": " hours ago"
+    },
+    {
+      "name": "device_active_just_now",
+      "value": "Active just now"
+    },
+    {
+      "name": "device_active_mins_suffix",
+      "value": " minutes ago"
+    },
+    {
+      "name": "device_current",
+      "value": "This device"
+    },
+    {
+      "name": "device_current_badge",
+      "value": " (this device)"
+    },
+    {
+      "name": "device_inactive_expiry",
+      "value": "Inactive sessions are terminated automatically after this period"
+    },
+    {
+      "name": "device_ip",
+      "value": "IP address"
+    },
+    {
+      "name": "device_last_active_prefix",
+      "value": "Last active: "
+    },
+    {
+      "name": "device_login_time_prefix",
+      "value": "Logged in: "
+    },
+    {
+      "name": "device_never_active",
+      "value": "Never active"
+    },
+    {
+      "name": "device_none",
+      "value": "No device sessions"
+    },
+    {
+      "name": "device_official_badge",
+      "value": " (official)"
+    },
+    {
+      "name": "device_others_terminated",
+      "value": "Other devices terminated"
+    },
+    {
+      "name": "device_platform",
+      "value": "Platform"
+    },
+    {
+      "name": "device_session_expiry",
+      "value": "Session expiry"
+    },
+    {
+      "name": "device_system",
+      "value": "System"
+    },
+    {
+      "name": "device_terminate",
+      "value": "Terminate session"
+    },
+    {
+      "name": "device_terminate_all",
+      "value": "Terminate all other sessions"
+    },
+    {
+      "name": "device_terminate_all_btn",
+      "value": "Terminate all"
+    },
+    {
+      "name": "device_terminate_all_confirm",
+      "value": "This logs out every other device; this device is not affected."
+    },
+    {
+      "name": "device_terminate_btn",
+      "value": "Terminate"
+    },
+    {
+      "name": "device_terminate_confirm",
+      "value": "Log out \"%1$s\"?"
+    },
+    {
+      "name": "device_terminated",
+      "value": "Terminated"
+    },
+    {
+      "name": "device_unconfirmed",
+      "value": "Unconfirmed login"
+    },
+    {
+      "name": "device_unknown",
+      "value": "Unknown device"
+    },
+    {
+      "name": "download_cancel",
+      "value": "⛔ Cancel download"
+    },
+    {
+      "name": "download_clear_all",
+      "value": "Clear download history"
+    },
+    {
+      "name": "download_clear_all_confirm",
+      "value": "This clears the entire download history, including active tasks. Continue?"
+    },
+    {
+      "name": "download_continue",
+      "value": "Continue"
+    },
+    {
+      "name": "download_done_suffix",
+      "value": "Done · "
+    },
+    {
+      "name": "download_history_cleared",
+      "value": "History cleared"
+    },
+    {
+      "name": "download_name",
+      "value": "Name"
+    },
+    {
+      "name": "download_none",
+      "value": "No downloads"
+    },
+    {
+      "name": "download_pause",
+      "value": "⏸ Pause"
+    },
+    {
+      "name": "download_pause_failed",
+      "value": "Failed to pause"
+    },
+    {
+      "name": "download_paused",
+      "value": "Paused"
+    },
+    {
+      "name": "download_paused_suffix",
+      "value": "Paused · "
+    },
+    {
+      "name": "download_restarted",
+      "value": "Download restarted"
+    },
+    {
+      "name": "download_resume",
+      "value": "▶ Resume download"
+    },
+    {
+      "name": "download_resume_failed",
+      "value": "Failed to resume"
+    },
+    {
+      "name": "download_resumed",
+      "value": "Download resumed"
+    },
+    {
+      "name": "download_retry",
+      "value": "↻ Retry"
+    },
+    {
+      "name": "download_retry_failed",
+      "value": "Retry failed"
+    },
+    {
+      "name": "download_save",
+      "value": "💾 Save"
+    },
+    {
+      "name": "download_size",
+      "value": "Size"
+    },
+    {
+      "name": "eventlog_antispam_toggled",
+      "value": "toggled anti-spam messages"
+    },
+    {
+      "name": "eventlog_autodelete_changed",
+      "value": "changed the auto-delete timer"
+    },
+    {
+      "name": "eventlog_avatar_changed",
+      "value": "changed the group photo"
+    },
+    {
+      "name": "eventlog_call_ended",
+      "value": "ended a group call"
+    },
+    {
+      "name": "eventlog_call_mute_all",
+      "value": "toggled muting call participants"
+    },
+    {
+      "name": "eventlog_call_mute_new",
+      "value": "toggled muting new call participants"
+    },
+    {
+      "name": "eventlog_call_started",
+      "value": "started a group call"
+    },
+    {
+      "name": "eventlog_call_volume",
+      "value": "adjusted a call participant's volume"
+    },
+    {
+      "name": "eventlog_custom_emoji_changed",
+      "value": "changed the custom emoji sticker set"
+    },
+    {
+      "name": "eventlog_desc_changed",
+      "value": "changed the group description"
+    },
+    {
+      "name": "eventlog_emoji_status",
+      "value": "changed the emoji status"
+    },
+    {
+      "name": "eventlog_history_visibility",
+      "value": "changed new members' history visibility"
+    },
+    {
+      "name": "eventlog_invite_deleted",
+      "value": "deleted an invite link"
+    },
+    {
+      "name": "eventlog_invite_edited",
+      "value": "edited an invite link"
+    },
+    {
+      "name": "eventlog_invite_perms",
+      "value": "changed invite permissions"
+    },
+    {
+      "name": "eventlog_invite_revoked",
+      "value": "revoked an invite link"
+    },
+    {
+      "name": "eventlog_joined_invite",
+      "value": "joined via invite link"
+    },
+    {
+      "name": "eventlog_joined_request",
+      "value": "joined via join request"
+    },
+    {
+      "name": "eventlog_link_changed",
+      "value": "changed the group link"
+    },
+    {
+      "name": "eventlog_linked_channel",
+      "value": "changed the linked channel"
+    },
+    {
+      "name": "eventlog_links_changed",
+      "value": "changed the group link list"
+    },
+    {
+      "name": "eventlog_load_more_failed",
+      "value": "Failed to load more"
+    },
+    {
+      "name": "eventlog_location_changed",
+      "value": "changed the group location"
+    },
+    {
+      "name": "eventlog_member_invited",
+      "value": "invited a member"
+    },
+    {
+      "name": "eventlog_member_left",
+      "value": "left the group"
+    },
+    {
+      "name": "eventlog_member_promoted",
+      "value": "was made an administrator"
+    },
+    {
+      "name": "eventlog_member_restricted",
+      "value": "restricted member permissions"
+    },
+    {
+      "name": "eventlog_member_subscription",
+      "value": "renewed a member subscription"
+    },
+    {
+      "name": "eventlog_member_tag",
+      "value": "changed the member tag"
+    },
+    {
+      "name": "eventlog_member_tag_tpl",
+      "value": "changed the member tag to “"
+    },
+    {
+      "name": "eventlog_msg_deleted",
+      "value": "deleted a message"
+    },
+    {
+      "name": "eventlog_msg_edited",
+      "value": "edited a message"
+    },
+    {
+      "name": "eventlog_msg_pinned",
+      "value": "pinned a message"
+    },
+    {
+      "name": "eventlog_msg_unpinned",
+      "value": "unpinned a message"
+    },
+    {
+      "name": "eventlog_none",
+      "value": "No recent actions"
+    },
+    {
+      "name": "eventlog_permissions_changed",
+      "value": "changed group permissions"
+    },
+    {
+      "name": "eventlog_poll_ended",
+      "value": "ended a poll"
+    },
+    {
+      "name": "eventlog_profile_theme",
+      "value": "changed the profile accent color"
+    },
+    {
+      "name": "eventlog_protection_toggled",
+      "value": "toggled content protection"
+    },
+    {
+      "name": "eventlog_reactions_changed",
+      "value": "changed the available emoji reactions"
+    },
+    {
+      "name": "eventlog_search_hint",
+      "value": "Search events or members…"
+    },
+    {
+      "name": "eventlog_sender_toggled",
+      "value": "toggled sender display"
+    },
+    {
+      "name": "eventlog_signature_toggled",
+      "value": "toggled message signatures"
+    },
+    {
+      "name": "eventlog_slowmode_changed",
+      "value": "changed slow mode"
+    },
+    {
+      "name": "eventlog_sticker_set_changed",
+      "value": "changed the group sticker set"
+    },
+    {
+      "name": "eventlog_theme_changed",
+      "value": "changed the accent color"
+    },
+    {
+      "name": "eventlog_title",
+      "value": "Recent actions"
+    },
+    {
+      "name": "eventlog_title_change_tpl",
+      "value": "renamed the group to “"
+    },
+    {
+      "name": "eventlog_topic_closed",
+      "value": "closed or reopened a topic"
+    },
+    {
+      "name": "eventlog_topic_created",
+      "value": "created a topic"
+    },
+    {
+      "name": "eventlog_topic_deleted",
+      "value": "deleted a topic"
+    },
+    {
+      "name": "eventlog_topic_edited",
+      "value": "edited a topic"
+    },
+    {
+      "name": "eventlog_topic_hidden",
+      "value": "toggled topic hiding"
+    },
+    {
+      "name": "eventlog_topic_pinned",
+      "value": "pinned a topic"
+    },
+    {
+      "name": "eventlog_topics_toggled",
+      "value": "toggled topic mode"
+    },
+    {
+      "name": "eventlog_translate_toggled",
+      "value": "toggled auto-translation"
+    },
+    {
+      "name": "eventlog_unknown_action",
+      "value": "Unknown action"
+    },
+    {
+      "name": "eventlog_wallpaper_changed",
+      "value": "changed the chat wallpaper"
+    },
+    {
+      "name": "eventlogf_all",
+      "value": "All"
+    },
+    {
+      "name": "eventlogf_forum_changes",
+      "value": "Topics"
+    },
+    {
+      "name": "eventlogf_info_changes",
+      "value": "Info changes"
+    },
+    {
+      "name": "eventlogf_invite_link_changes",
+      "value": "Invite links"
+    },
+    {
+      "name": "eventlogf_member_invites",
+      "value": "Invites"
+    },
+    {
+      "name": "eventlogf_member_joins",
+      "value": "Member joins"
+    },
+    {
+      "name": "eventlogf_member_leaves",
+      "value": "Member leaves"
+    },
+    {
+      "name": "eventlogf_member_promotions",
+      "value": "Promotions"
+    },
+    {
+      "name": "eventlogf_member_restrictions",
+      "value": "Restrictions"
+    },
+    {
+      "name": "eventlogf_member_tag_changes",
+      "value": "Member tags"
+    },
+    {
+      "name": "eventlogf_message_deletions",
+      "value": "Deletions"
+    },
+    {
+      "name": "eventlogf_message_edits",
+      "value": "Text edits"
+    },
+    {
+      "name": "eventlogf_message_pins",
+      "value": "Pins"
+    },
+    {
+      "name": "eventlogf_setting_changes",
+      "value": "Settings changes"
+    },
+    {
+      "name": "eventlogf_subscription_extensions",
+      "value": "Subscription renewals"
+    },
+    {
+      "name": "eventlogf_video_chat_changes",
+      "value": "Group calls"
+    },
+    {
+      "name": "export_aborted_switch",
+      "value": "Export aborted, account switched"
+    },
+    {
+      "name": "export_busy",
+      "value": "An export is already in progress"
+    },
+    {
+      "name": "export_cancel_btn",
+      "value": "Cancel export"
+    },
+    {
+      "name": "export_cancelled",
+      "value": "Export cancelled"
+    },
+    {
+      "name": "export_chat_confirm_msg",
+      "value": "Export all messages and media metadata from \"%1$s\" as a JSON file. The file is stored in the app sandbox, accessible only on this device; you can share it when done."
+    },
+    {
+      "name": "export_chat_confirm_title",
+      "value": "Export chat"
+    },
+    {
+      "name": "export_chat_entry",
+      "value": "Export chat"
+    },
+    {
+      "name": "export_chat_not_found",
+      "value": "Chat not found, cannot export"
+    },
+    {
+      "name": "export_chat_progress_title",
+      "value": "Exporting chat…"
+    },
+    {
+      "name": "export_chat_share_msg",
+      "value": "Exported %1$d messages. The file is stored in the app sandbox; share it to save it elsewhere."
+    },
+    {
+      "name": "export_chat_failed_suffix",
+      "value": "\" failed to load: "
+    },
+    {
+      "name": "export_chat_failed_tpl",
+      "value": "Chat \""
+    },
+    {
+      "name": "export_chats_fetch_failed",
+      "value": "Failed to fetch chats"
+    },
+    {
+      "name": "export_chats_suffix",
+      "value": " chats · "
+    },
+    {
+      "name": "export_collecting",
+      "value": "Collecting chat list…"
+    },
+    {
+      "name": "export_desc_cancel",
+      "value": "Tap the button below to start. You can cancel anytime; the exported part is kept."
+    },
+    {
+      "name": "export_desc_json",
+      "value": "Exports all chat messages from the main chat list to a JSON file."
+    },
+    {
+      "name": "export_desc_media",
+      "value": "Media files are optional; output is saved in the app sandbox and can be shared via \"Share file\" when done."
+    },
+    {
+      "name": "export_exported_prefix",
+      "value": "Exported "
+    },
+    {
+      "name": "export_failed",
+      "value": "Export failed"
+    },
+    {
+      "name": "export_flood_suffix",
+      "value": " s), aborted"
+    },
+    {
+      "name": "export_flood_tpl",
+      "value": "Export rate-limited (wait "
+    },
+    {
+      "name": "export_label",
+      "value": "Export"
+    },
+    {
+      "name": "export_minutes_suffix",
+      "value": " min "
+    },
+    {
+      "name": "export_media_include",
+      "value": "Include media files"
+    },
+    {
+      "name": "export_media_include_desc",
+      "value": "Downloads media files (photos, videos, documents) into the export folder"
+    },
+    {
+      "name": "export_media_progress_tpl",
+      "value": "Media %1$d/%2$d"
+    },
+    {
+      "name": "export_media_stats_tpl",
+      "value": "Media files: %1$d"
+    },
+    {
+      "name": "export_media_skipped_tpl",
+      "value": "(%1$d skipped)"
+    },
+    {
+      "name": "export_msgs_suffix",
+      "value": " messages · in "
+    },
+    {
+      "name": "export_not_started",
+      "value": "Not started"
+    },
+    {
+      "name": "export_packing",
+      "value": "Packing export files…"
+    },
+    {
+      "name": "export_partial_kept",
+      "value": "Partial export kept"
+    },
+    {
+      "name": "export_progress_prefix",
+      "value": "Exporting: "
+    },
+    {
+      "name": "export_restart_btn",
+      "value": "Export again"
+    },
+    {
+      "name": "export_running",
+      "value": "Exporting…"
+    },
+    {
+      "name": "export_share_btn",
+      "value": "Share file"
+    },
+    {
+      "name": "export_start_btn",
+      "value": "Start export"
+    },
+    {
+      "name": "export_title",
+      "value": "Export data"
+    },
+    {
+      "name": "export_confirm_title",
+      "value": "Confirm export"
+    },
+    {
+      "name": "export_confirm_msg",
+      "value": "Export all chats from the main chat list (%1$d currently loaded), including messages and media metadata; media file contents are optional. The file is saved in the app sandbox, only accessible on this device, and can be shared manually when done."
+    },
+    {
+      "name": "export_done",
+      "value": "Export completed"
+    },
+    {
+      "name": "export_done_toast_tpl",
+      "value": "Export complete: %1$d messages"
+    },
+    {
+      "name": "export_unknown_error",
+      "value": "Unknown error"
+    },
+    {
+      "name": "forumtopic_change_icon",
+      "value": "Change icon"
+    },
+    {
+      "name": "forumtopic_closed",
+      "value": "Closed"
+    },
+    {
+      "name": "forumtopic_create_failed",
+      "value": "Failed to create, you may not have admin rights"
+    },
+    {
+      "name": "forumtopic_created",
+      "value": "Topic created"
+    },
+    {
+      "name": "forumtopic_default",
+      "value": "Default"
+    },
+    {
+      "name": "forumtopic_delete",
+      "value": "Delete topic"
+    },
+    {
+      "name": "forumtopic_delete_confirm",
+      "value": "Delete topic \"%1$s\"? Messages in it will be deleted too. This cannot be undone."
+    },
+    {
+      "name": "forumtopic_deleted",
+      "value": "Topic deleted"
+    },
+    {
+      "name": "forumtopic_edit",
+      "value": "Edit topic"
+    },
+    {
+      "name": "forumtopic_icon",
+      "value": "Icon"
+    },
+    {
+      "name": "forumtopic_icon_loading",
+      "value": "Loading icon…"
+    },
+    {
+      "name": "forumtopic_name",
+      "value": "Topic name"
+    },
+    {
+      "name": "forumtopic_name_max",
+      "value": "Topic name is limited to 128 characters"
+    },
+    {
+      "name": "forumtopic_name_required",
+      "value": "Enter a topic name"
+    },
+    {
+      "name": "forumtopic_new_name",
+      "value": "New topic name"
+    },
+    {
+      "name": "forumtopic_no_icon",
+      "value": "No icons available"
+    },
+    {
+      "name": "forumtopic_none",
+      "value": "No topics"
+    },
+    {
+      "name": "forumtopic_reopen",
+      "value": "Reopen"
+    },
+    {
+      "name": "forumtopic_save_failed",
+      "value": "Failed to save, you may not have admin rights"
+    },
+    {
+      "name": "forumtopic_title",
+      "value": "Topic management"
+    },
+    {
+      "name": "forumtopic_updated",
+      "value": "Topic updated"
+    },
+    {
+      "name": "gift_administrator",
+      "value": "Administrator (not participating)"
+    },
+    {
+      "name": "gift_already_member",
+      "value": "Already a member (not eligible)"
+    },
+    {
+      "name": "gift_check",
+      "value": "Check"
+    },
+    {
+      "name": "gift_checking",
+      "value": "Checking…"
+    },
+    {
+      "name": "gift_claim_btn",
+      "value": "Claim Premium"
+    },
+    {
+      "name": "gift_claimed",
+      "value": "Claimed"
+    },
+    {
+      "name": "gift_claimed_prefix",
+      "value": "🎉 Claimed "
+    },
+    {
+      "name": "gift_claiming",
+      "value": "Claiming…"
+    },
+    {
+      "name": "gift_code_expired",
+      "value": "Gift code has expired"
+    },
+    {
+      "name": "gift_code_hint",
+      "value": "Gift code (the part after t.me/giftcode/)"
+    },
+    {
+      "name": "gift_code_invalid",
+      "value": "Gift code is invalid"
+    },
+    {
+      "name": "gift_code_label",
+      "value": "Gift code"
+    },
+    {
+      "name": "gift_code_not_found",
+      "value": "Gift code not found"
+    },
+    {
+      "name": "gift_code_required",
+      "value": "Enter a gift code"
+    },
+    {
+      "name": "gift_code_used",
+      "value": "This gift code has already been used"
+    },
+    {
+      "name": "gift_country_blocked",
+      "value": "Not available in your region"
+    },
+    {
+      "name": "gift_created_prefix",
+      "value": "Created: "
+    },
+    {
+      "name": "gift_days_premium_suffix",
+      "value": " days of Premium"
+    },
+    {
+      "name": "gift_desc",
+      "value": "Enter a code or tap a gift message in chat to claim a Telegram Premium gift."
+    },
+    {
+      "name": "gift_eligible",
+      "value": "Eligible to participate"
+    },
+    {
+      "name": "gift_from_giveaway",
+      "value": "from a giveaway"
+    },
+    {
+      "name": "gift_from_suffix",
+      "value": " gifted"
+    },
+    {
+      "name": "gift_giveaway_ended",
+      "value": "Giveaway ended"
+    },
+    {
+      "name": "gift_giveaway_label",
+      "value": "Giveaway"
+    },
+    {
+      "name": "gift_giveaway_refunded",
+      "value": "Giveaway refunded"
+    },
+    {
+      "name": "gift_giveaway_running",
+      "value": "🎉 Giveaway in progress"
+    },
+    {
+      "name": "gift_months_premium_suffix_one",
+      "value": " month of Premium"
+    },
+    {
+      "name": "gift_months_premium_suffix_other",
+      "value": " months of Premium"
+    },
+    {
+      "name": "gift_months_sep",
+      "value": " months "
+    },
+    {
+      "name": "gift_msg_id_prefix",
+      "value": " (message #"
+    },
+    {
+      "name": "gift_no_info",
+      "value": "Giveaway info not available (must be a group member)"
+    },
+    {
+      "name": "gift_no_public_link",
+      "value": "This group has no public link"
+    },
+    {
+      "name": "gift_op_failed",
+      "value": "Operation failed, please try again later"
+    },
+    {
+      "name": "gift_open_group",
+      "value": "Open giveaway chat"
+    },
+    {
+      "name": "gift_participating",
+      "value": "Participating"
+    },
+    {
+      "name": "gift_start_time_prefix",
+      "value": "Start time: "
+    },
+    {
+      "name": "gift_state_unknown",
+      "value": "Unknown giveaway state"
+    },
+    {
+      "name": "gift_title",
+      "value": "Gifts and giveaways"
+    },
+    {
+      "name": "gift_winner",
+      "value": "🏆 You won!"
+    },
+    {
+      "name": "infoact_15m",
+      "value": "15 minutes"
+    },
+    {
+      "name": "infoact_1m",
+      "value": "1 minute"
+    },
+    {
+      "name": "infoact_1s",
+      "value": "1 second"
+    },
+    {
+      "name": "infoact_5s",
+      "value": "5 seconds"
+    },
+    {
+      "name": "infoact_1h",
+      "value": "1 hour"
+    },
+    {
+      "name": "infoact_1d",
+      "value": "1 day"
+    },
+    {
+      "name": "infoact_30s",
+      "value": "30 seconds"
+    },
+    {
+      "name": "infoact_5m",
+      "value": "5 minutes"
+    },
+    {
+      "name": "infoact_autodel_1d",
+      "value": "1 day"
+    },
+    {
+      "name": "infoact_autodel_1m",
+      "value": "1 month"
+    },
+    {
+      "name": "infoact_autodel_1w",
+      "value": "1 week"
+    },
+    {
+      "name": "infoact_autodelete_menu_title",
+      "value": "Auto-delete timer"
+    },
+    {
+      "name": "infoact_autodelete_on",
+      "value": "Auto-delete enabled"
+    },
+    {
+      "name": "infoact_channel",
+      "value": "Channel"
+    },
+    {
+      "name": "infoact_clear_history",
+      "value": "Clear history"
+    },
+    {
+      "name": "infoact_clear_history_confirm",
+      "value": "Clear the chat history of \"%1$s\"? This cannot be undone."
+    },
+    {
+      "name": "infoact_close",
+      "value": "Close"
+    },
+    {
+      "name": "infoact_collapse",
+      "value": "Collapse"
+    },
+    {
+      "name": "infoact_days_suffix",
+      "value": " days"
+    },
+    {
+      "name": "infoact_delete_chat",
+      "value": "Delete chat"
+    },
+    {
+      "name": "infoact_delete_secret_chat",
+      "value": "Delete secret chat"
+    },
+    {
+      "name": "infoact_delete_chat_confirm",
+      "value": "Delete \"%1$s\"?"
+    },
+    {
+      "name": "infoact_deleted",
+      "value": "Deleted"
+    },
+    {
+      "name": "infoact_dialog_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "infoact_dialog_clear",
+      "value": "Clear"
+    },
+    {
+      "name": "infoact_dialog_delete",
+      "value": "Delete"
+    },
+    {
+      "name": "infoact_done_prefix",
+      "value": "Done: "
+    },
+    {
+      "name": "infoact_group",
+      "value": "Group"
+    },
+    {
+      "name": "infoact_history_cleared",
+      "value": "History cleared"
+    },
+    {
+      "name": "infoact_hours_suffix",
+      "value": " hours"
+    },
+    {
+      "name": "infoact_leave_channel",
+      "value": "Unsubscribe from channel"
+    },
+    {
+      "name": "infoact_leave_confirm",
+      "value": "Are you sure you want to %1$s \"%2$s\"?"
+    },
+    {
+      "name": "infoact_leave_group",
+      "value": "Leave group"
+    },
+    {
+      "name": "infoact_leave_group_btn",
+      "value": "Leave"
+    },
+    {
+      "name": "infoact_member_online_sep",
+      "value": " members · "
+    },
+    {
+      "name": "infoact_members_suffix",
+      "value": " members"
+    },
+    {
+      "name": "infoact_minutes_suffix",
+      "value": " minutes"
+    },
+    {
+      "name": "infoact_mute_1h",
+      "value": "Mute for 1 hour"
+    },
+    {
+      "name": "infoact_mute_8h",
+      "value": "Mute for 8 hours"
+    },
+    {
+      "name": "infoact_mute_forever",
+      "value": "Mute forever"
+    },
+    {
+      "name": "infoact_muted",
+      "value": "Muted"
+    },
+    {
+      "name": "infoact_online",
+      "value": "Online"
+    },
+    {
+      "name": "infoact_online_suffix",
+      "value": " online"
+    },
+    {
+      "name": "infoact_op_failed",
+      "value": "Operation failed"
+    },
+    {
+      "name": "infoact_op_failed_perm",
+      "value": "Operation failed (possibly insufficient permissions)"
+    },
+    {
+      "name": "infoact_pinned",
+      "value": "Pinned"
+    },
+    {
+      "name": "infoact_private",
+      "value": "Private chat"
+    },
+    {
+      "name": "infoact_read_marked",
+      "value": "Marked as read"
+    },
+    {
+      "name": "infoact_saved_messages",
+      "value": "Saved Messages"
+    },
+    {
+      "name": "infoact_slowmode_menu_title",
+      "value": "Slow mode (interval between member messages)"
+    },
+    {
+      "name": "infoact_slowmode_off",
+      "value": "Slow mode disabled"
+    },
+    {
+      "name": "infoact_slowmode_on",
+      "value": "Slow mode enabled"
+    },
+    {
+      "name": "infoact_unmute",
+      "value": "Unmute"
+    },
+    {
+      "name": "infoact_unmuted",
+      "value": "Unmuted"
+    },
+    {
+      "name": "infoact_stories_muted",
+      "value": "Stories muted"
+    },
+    {
+      "name": "infoact_stories_unmuted",
+      "value": "Story notifications enabled"
+    },
+    {
+      "name": "infoact_notif_saved",
+      "value": "Notification settings updated"
+    },
+    {
+      "name": "infoact_unpinned",
+      "value": "Unpinned"
+    },
+    {
+      "name": "infoact_unread_marked",
+      "value": "Marked as unread"
+    },
+    {
+      "name": "infoact_unsubscribe",
+      "value": "Unsubscribe"
+    },
+    {
+      "name": "infopanel_admins_load_failed",
+      "value": "Failed to load administrators"
+    },
+    {
+      "name": "infopanel_auto_delete",
+      "value": "Auto-delete messages"
+    },
+    {
+      "name": "infopanel_secret_key_title",
+      "value": "Encryption key fingerprint"
+    },
+    {
+      "name": "infopanel_secret_key_hint",
+      "value": "Compare this fingerprint with the one on the other device to verify end-to-end encryption."
+    },
+    {
+      "name": "infopanel_secret_key_copy",
+      "value": "Copy fingerprint"
+    },
+    {
+      "name": "infopanel_secret_key_loading",
+      "value": "Loading encryption key fingerprint…"
+    },
+    {
+      "name": "infopanel_secret_state_pending",
+      "value": "Setting up secret chat, waiting for the other party…"
+    },
+    {
+      "name": "infopanel_secret_state_closed",
+      "value": "This secret chat is closed, fingerprint is unavailable"
+    },
+    {
+      "name": "infopanel_secret_key_copied",
+      "value": "Copied to clipboard"
+    },
+    {
+      "name": "infopanel_secret_ttl",
+      "value": "Self-destruct timer"
+    },
+    {
+      "name": "infopanel_secret_ttl_off",
+      "value": "Self-destruct timer disabled"
+    },
+    {
+      "name": "infopanel_secret_ttl_on",
+      "value": "Self-destruct timer enabled"
+    },
+    {
+      "name": "infopanel_ban_tpl",
+      "value": "Ban “"
+    },
+    {
+      "name": "infopanel_banned",
+      "value": "Banned"
+    },
+    {
+      "name": "infopanel_bot",
+      "value": "Bot"
+    },
+    {
+      "name": "infopanel_chat_info_failed",
+      "value": "Could not get group info"
+    },
+    {
+      "name": "infopanel_clear_failed",
+      "value": "Failed to clear, please try again later"
+    },
+    {
+      "name": "infopanel_create_invite",
+      "value": "Create invite link"
+    },
+    {
+      "name": "infopanel_emoji_status",
+      "value": "Emoji status"
+    },
+    {
+      "name": "infopanel_emoji_status_premium",
+      "value": "Emoji status is a Telegram Premium feature. Upgrade to Premium to set one."
+    },
+    {
+      "name": "infopanel_join_failed",
+      "value": "Failed to join"
+    },
+    {
+      "name": "infopanel_join_req_sent",
+      "value": "Join request sent, waiting for admin approval"
+    },
+    {
+      "name": "infopanel_join_requests",
+      "value": "Join requests"
+    },
+    {
+      "name": "infopanel_joined",
+      "value": "Joined"
+    },
+    {
+      "name": "infopanel_member_not_found",
+      "value": "Member not found"
+    },
+    {
+      "name": "infopanel_members_forbidden",
+      "value": "No permission to view the member list"
+    },
+    {
+      "name": "infopanel_members_load_failed",
+      "value": "Failed to load members"
+    },
+    {
+      "name": "infopanel_members_private",
+      "value": "This group does not show its member list to you"
+    },
+    {
+      "name": "infopanel_msg_id_hint",
+      "value": "Enter message ID"
+    },
+    {
+      "name": "infopanel_msg_id_invalid",
+      "value": "Enter a valid message ID"
+    },
+    {
+      "name": "infopanel_no_photo",
+      "value": "No profile photo to report"
+    },
+    {
+      "name": "infopanel_remove_failed",
+      "value": "Failed to remove"
+    },
+    {
+      "name": "infopanel_remove_member",
+      "value": "Remove member"
+    },
+    {
+      "name": "infopanel_remove_member_confirm",
+      "value": "Remove \"%1$s\" from the group?"
+    },
+    {
+      "name": "infopanel_report_abuse",
+      "value": "Report abuse"
+    },
+    {
+      "name": "infopanel_report_abuse_msg",
+      "value": "Report abuse message"
+    },
+    {
+      "name": "infopanel_report_chat",
+      "value": "Report chat"
+    },
+    {
+      "name": "infopanel_report_photo",
+      "value": "Report photo"
+    },
+    {
+      "name": "infopanel_report_spam_mistake",
+      "value": "Report as spam by mistake"
+    },
+    {
+      "name": "infopanel_reported",
+      "value": "Reported"
+    },
+    {
+      "name": "infopanel_set",
+      "value": "Set"
+    },
+    {
+      "name": "infopanel_slow_mode",
+      "value": "Slow mode"
+    },
+    {
+      "name": "infopanel_subscribe",
+      "value": "Subscribe to channel"
+    },
+    {
+      "name": "infopanel_try_other_keyword",
+      "value": "Try another keyword"
+    },
+    {
+      "name": "infopanel_view_as_messages",
+      "value": "View as messages"
+    },
+    {
+      "name": "infopanel_view_as_topics",
+      "value": "View as topics"
+    },
+    {
+      "name": "infopanel_view_messages",
+      "value": "Switched to message view"
+    },
+    {
+      "name": "infopanel_view_topics",
+      "value": "Switched to topic view"
+    },
+    {
+      "name": "invite_active",
+      "value": "Active"
+    },
+    {
+      "name": "invite_count_suffix",
+      "value": " links"
+    },
+    {
+      "name": "invite_create",
+      "value": "Create link"
+    },
+    {
+      "name": "invite_created",
+      "value": "New link created"
+    },
+    {
+      "name": "invite_delete",
+      "value": "Delete link"
+    },
+    {
+      "name": "invite_delete_confirm",
+      "value": "This link will be removed from the revoked list. Delete it?"
+    },
+    {
+      "name": "invite_edit_days_left",
+      "value": "Days left"
+    },
+    {
+      "name": "invite_edit_expiry_hint",
+      "value": "Expiry time (days, 0 = never, leave unchanged to keep)"
+    },
+    {
+      "name": "invite_edit_limit",
+      "value": "Member limit"
+    },
+    {
+      "name": "invite_edit_revoke",
+      "value": "Revoke link"
+    },
+    {
+      "name": "invite_edit_revoke_btn",
+      "value": "Revoke"
+    },
+    {
+      "name": "invite_edit_revoke_confirm",
+      "value": "This link stops working immediately and cannot be restored. Revoke it?"
+    },
+    {
+      "name": "invite_edit_revoked",
+      "value": "Revoked"
+    },
+    {
+      "name": "invite_edit_title",
+      "value": "Edit link"
+    },
+    {
+      "name": "invite_edit_update_failed",
+      "value": "Update failed"
+    },
+    {
+      "name": "invite_edit_updated",
+      "value": "Updated"
+    },
+    {
+      "name": "invite_expires_suffix",
+      "value": " expires"
+    },
+    {
+      "name": "invite_expiry_hint",
+      "value": "Expiry time (days, 0 = never)"
+    },
+    {
+      "name": "invite_joined_count_suffix",
+      "value": " people joined"
+    },
+    {
+      "name": "invite_joined_users",
+      "value": "Joined users"
+    },
+    {
+      "name": "invite_limit_1",
+      "value": "1 person"
+    },
+    {
+      "name": "invite_limit_10",
+      "value": "10 people"
+    },
+    {
+      "name": "invite_limit_100",
+      "value": "100 people"
+    },
+    {
+      "name": "invite_limit_hint",
+      "value": "Member limit (0 = unlimited, max 99999)"
+    },
+    {
+      "name": "invite_limit_prefix",
+      "value": "limit "
+    },
+    {
+      "name": "invite_limit_unlimited",
+      "value": "Unlimited"
+    },
+    {
+      "name": "invite_members_joined_unknown",
+      "value": "Joined -"
+    },
+    {
+      "name": "invite_members_none",
+      "value": "No users joined via this link"
+    },
+    {
+      "name": "invite_name_hint",
+      "value": "Link name (0-32 characters)"
+    },
+    {
+      "name": "invite_need_approval",
+      "value": "Require admin approval"
+    },
+    {
+      "name": "invite_need_approval_desc",
+      "value": "Users joining via this link need admin approval"
+    },
+    {
+      "name": "invite_new",
+      "value": "+ New"
+    },
+    {
+      "name": "invite_none_revoked",
+      "value": "No revoked links"
+    },
+    {
+      "name": "invite_pending_suffix",
+      "value": " pending"
+    },
+    {
+      "name": "invite_primary_badge",
+      "value": "⭐ Primary link"
+    },
+    {
+      "name": "invite_primary_replaced",
+      "value": "Primary link replaced"
+    },
+    {
+      "name": "invite_qr",
+      "value": "QR code"
+    },
+    {
+      "name": "invite_qr_title",
+      "value": "Invite link QR code"
+    },
+    {
+      "name": "invite_replace_primary",
+      "value": "Replace primary link"
+    },
+    {
+      "name": "invite_replace_primary_confirm",
+      "value": "The current primary link will be revoked and a new one created; the old one cannot be restored. Replace it?"
+    },
+    {
+      "name": "invite_set_primary",
+      "value": "Set as primary"
+    },
+    {
+      "name": "joinreq_all",
+      "value": "All requests"
+    },
+    {
+      "name": "joinreq_approve",
+      "value": "Approve"
+    },
+    {
+      "name": "joinreq_approve_all",
+      "value": "Approve All"
+    },
+    {
+      "name": "joinreq_approve_all_confirm",
+      "value": "Approve all %1$d pending join requests?"
+    },
+    {
+      "name": "joinreq_approve_all_done",
+      "value": "All requests approved"
+    },
+    {
+      "name": "joinreq_approved",
+      "value": "Approved"
+    },
+    {
+      "name": "joinreq_count_prefix",
+      "value": "Join requests ("
+    },
+    {
+      "name": "joinreq_decline",
+      "value": "Decline"
+    },
+    {
+      "name": "joinreq_declined",
+      "value": "Declined"
+    },
+    {
+      "name": "joinreq_filter_by_link",
+      "value": "Filter by invite link"
+    },
+    {
+      "name": "joinreq_none",
+      "value": "No pending requests"
+    },
+    {
+      "name": "joinreq_requested_prefix",
+      "value": "Requested "
+    },
+    {
+      "name": "lang_not_supported",
+      "value": "Not supported yet"
+    },
+    {
+      "name": "lang_switched",
+      "value": "Language switched"
+    },
+    {
+      "name": "make_admin",
+      "value": "Make admin"
+    },
+    {
+      "name": "member_add",
+      "value": "Add member"
+    },
+    {
+      "name": "member_add_failed_suffix",
+      "value": " people failed"
+    },
+    {
+      "name": "member_admin",
+      "value": "Administrator"
+    },
+    {
+      "name": "member_ban",
+      "value": "Ban"
+    },
+    {
+      "name": "member_contacts_load_failed",
+      "value": "Failed to load contacts, tap to retry"
+    },
+    {
+      "name": "member_edit_rights",
+      "value": "Edit rights"
+    },
+    {
+      "name": "member_none",
+      "value": "No members"
+    },
+    {
+      "name": "member_owner",
+      "value": "Owner"
+    },
+    {
+      "name": "member_privacy_blocked",
+      "value": "Their privacy settings do not allow adding them to this group"
+    },
+    {
+      "name": "member_privacy_partial",
+      "value": " (some could not be added due to privacy settings)"
+    },
+    {
+      "name": "member_remove",
+      "value": "🚪 Remove member"
+    },
+    {
+      "name": "member_request_sent",
+      "value": "Request to join sent"
+    },
+    {
+      "name": "member_restrict",
+      "value": "🚫 Restrict member"
+    },
+    {
+      "name": "member_search_hint",
+      "value": "Search members…"
+    },
+    {
+      "name": "member_username_hint",
+      "value": "Enter username (e.g. @username)"
+    },
+    {
+      "name": "datausage_calls",
+      "value": "Calls"
+    },
+    {
+      "name": "datausage_duration_fmt",
+      "value": "Call duration: %1$s"
+    },
+    {
+      "name": "datausage_files",
+      "value": "Files"
+    },
+    {
+      "name": "datausage_loading",
+      "value": "Loading statistics…"
+    },
+    {
+      "name": "datausage_messages",
+      "value": "Messages and other data"
+    },
+    {
+      "name": "datausage_note",
+      "value": "Sent/received totals across all network types (mobile, roaming, Wi-Fi, other)."
+    },
+    {
+      "name": "datausage_received",
+      "value": "Received"
+    },
+    {
+      "name": "datausage_sent",
+      "value": "Sent"
+    },
+    {
+      "name": "datausage_since_fmt",
+      "value": "Network usage accumulated since %1$s"
+    },
+    {
+      "name": "datausage_title",
+      "value": "Data usage"
+    },
+    {
+      "name": "datausage_total",
+      "value": "Total"
+    },
+    {
+      "name": "datausage_unavailable",
+      "value": "Network statistics unavailable"
+    },
+    {
+      "name": "datausage_unavailable_desc",
+      "value": "Network statistics are unavailable when you are not signed in or the session is not ready. Sign in and try again."
+    },
+    {
+      "name": "settings_kw_datausage",
+      "value": "Data Usage Network Traffic Statistics Upload Download"
+    },
+    {
+      "name": "quote_close",
+      "value": "”"
+    },
+    {
+      "name": "notif_sys_disabled_hint",
+      "value": "System notifications are disabled. Enable them in system notification settings"
+    },
+    {
+      "name": "date_apply",
+      "value": "Apply"
+    },
+    {
+      "name": "filter_file",
+      "value": "Files"
+    },
+    {
+      "name": "join_group",
+      "value": "Join group"
+    },
+    {
+      "name": "react_set_title",
+      "value": "Reactions"
+    },
+    {
+      "name": "react_set_all",
+      "value": "All reactions"
+    },
+    {
+      "name": "react_set_custom",
+      "value": "Custom"
+    },
+    {
+      "name": "react_set_none",
+      "value": "Disable reactions"
+    },
+    {
+      "name": "react_set_hint",
+      "value": "Choose which reactions members can use in this chat (admins only)"
+    },
+    {
+      "name": "react_set_custom_hint",
+      "value": "Selected: %1$d/11"
+    },
+    {
+      "name": "react_set_saved",
+      "value": "Reactions updated"
+    },
+    {
+      "name": "react_set_failed",
+      "value": "Failed to save, try again"
+    },
+    {
+      "name": "react_set_load_failed",
+      "value": "Failed to load reactions, try again"
+    },
+    {
+      "name": "chattheme_applied",
+      "value": "Chat theme applied"
+    },
+    {
+      "name": "chattheme_clear",
+      "value": "Clear theme"
+    },
+    {
+      "name": "chattheme_cleared",
+      "value": "Chat theme cleared"
+    },
+    {
+      "name": "chattheme_current",
+      "value": "Current theme"
+    },
+    {
+      "name": "chattheme_hint",
+      "value": "Tap to choose an emoji theme"
+    },
+    {
+      "name": "chattheme_none",
+      "value": "No emoji themes available"
+    },
+    {
+      "name": "chattheme_set_failed",
+      "value": "Failed to set theme. Try again later"
+    },
+    {
+      "name": "chattheme_title",
+      "value": "Chat theme"
+    },
+    {
+      "name": "secret_chat_create_failed",
+      "value": "Failed to create secret chat"
+    },
+    {
+      "name": "secret_chat_created",
+      "value": "Secret chat created"
+    },
+    {
+      "name": "secret_chat_exists",
+      "value": "A secret chat with this user already exists. Opening it."
+    },
+    {
+      "name": "start_secret_chat",
+      "value": "Start Secret Chat"
+    },
+    {
+      "name": "topic_icon",
+      "value": "Topic icon"
+    },
+    {
+      "name": "infoact_secs",
+      "value": "%1$d sec"
+    },
+    {
+      "name": "message_hint",
+      "value": "Messages"
+    },
+    {
+      "name": "account_add_max",
+      "value": "You can add up to 3 accounts"
+    },
+    {
+      "name": "delete_account_finish_failed",
+      "value": "Account deleted, local cleanup failed"
+    },
+    {
+      "name": "delete_account_unregister_failed",
+      "value": "Registry cleanup failed; the account may come back after a restart"
+    },
+    {
+      "name": "scope_not_synced",
+      "value": "Scope settings not synced, please retry"
+    },
+    {
+      "name": "scope_sync_failed",
+      "value": "Sync failed, tap to retry"
+    },
+    {
+      "name": "setpwd_err_wrong_pwd",
+      "value": "Current password is incorrect"
+    },
+    {
+      "name": "setpwd_err_too_short",
+      "value": "New password is too short"
+    },
+    {
+      "name": "setpwd_err_too_weak",
+      "value": "New password is not strong enough"
+    },
+    {
+      "name": "setpwd_err_too_fresh",
+      "value": "New password must differ from the current one"
+    },
+    {
+      "name": "setpwd_err_email_invalid",
+      "value": "Invalid email address"
+    },
+    {
+      "name": "setpwd_err_email_occupied",
+      "value": "This email is already in use by another account"
+    },
+    {
+      "name": "setpwd_err_email_not_set",
+      "value": "No recovery email is set"
+    },
+    {
+      "name": "setpwd_err_code_invalid",
+      "value": "Invalid or expired code"
+    },
+    {
+      "name": "setpwd_err_hint_invalid",
+      "value": "Invalid password hint"
+    },
+    {
+      "name": "reduce_motion",
+      "value": "Reduce Motion"
+    },
+    {
+      "name": "reduce_motion_enabled",
+      "value": "Enabled"
+    },
+    {
+      "name": "settings_search_reduce_motion",
+      "value": "Reduce Motion Animations Effects Transitions"
+    },
+    {
+      "name": "chat_group_follow",
+      "value": "Follow scope default"
+    },
+    {
+      "name": "chat_group_muted",
+      "value": "Muted"
+    },
+    {
+      "name": "chat_group_allow",
+      "value": "Allow exceptions"
+    },
+    {
+      "name": "chat_group_muted_title",
+      "value": "Chat mute"
+    },
+    {
+      "name": "chat_group_mute_chat",
+      "value": "Mute this chat"
+    },
+    {
+      "name": "chat_group_allow_chat",
+      "value": "Allow notifications"
+    },
+    {
+      "name": "chat_group_ring_title",
+      "value": "Chat ringtone"
+    },
+    {
+      "name": "chat_group_content_title",
+      "value": "Chat content"
+    },
+    {
+      "name": "chat_group_untitled",
+      "value": "Chat #%1$d"
+    },
+    {
+      "name": "business_account",
+      "value": "Business account"
+    },
+    {
+      "name": "business_premium_hint",
+      "value": "Business features require a Telegram Business subscription."
+    },
+    {
+      "name": "business_greeting",
+      "value": "Greeting messages"
+    },
+    {
+      "name": "business_greeting_desc",
+      "value": "Automatically send a welcome message to new chats after a period of inactivity"
+    },
+    {
+      "name": "business_away",
+      "value": "Away messages"
+    },
+    {
+      "name": "business_away_desc",
+      "value": "Automatically reply when you cannot respond in time"
+    },
+    {
+      "name": "business_recipients",
+      "value": "Send to"
+    },
+    {
+      "name": "business_recip_contacts",
+      "value": "Contacts"
+    },
+    {
+      "name": "business_recip_non_contacts",
+      "value": "Non-contacts"
+    },
+    {
+      "name": "business_recip_existing",
+      "value": "All existing chats"
+    },
+    {
+      "name": "business_recip_new",
+      "value": "All new chats"
+    },
+    {
+      "name": "business_inactivity",
+      "value": "After being away for"
+    },
+    {
+      "name": "business_days_7",
+      "value": "7 days"
+    },
+    {
+      "name": "business_days_14",
+      "value": "14 days"
+    },
+    {
+      "name": "business_days_21",
+      "value": "21 days"
+    },
+    {
+      "name": "business_days_28",
+      "value": "28 days"
+    },
+    {
+      "name": "business_message",
+      "value": "Message text"
+    },
+    {
+      "name": "business_message_ph",
+      "value": "Enter message text…"
+    },
+    {
+      "name": "business_greeting_foot",
+      "value": "Only applies to chats without away messages enabled; greeting messages are not sent while away messages are on."
+    },
+    {
+      "name": "business_schedule",
+      "value": "Reply schedule"
+    },
+    {
+      "name": "business_sched_always",
+      "value": "Always"
+    },
+    {
+      "name": "business_sched_outside",
+      "value": "Outside of opening hours"
+    },
+    {
+      "name": "business_sched_outside_desc",
+      "value": "Requires opening hours set in business location"
+    },
+    {
+      "name": "business_sched_custom",
+      "value": "Custom time period"
+    },
+    {
+      "name": "business_sched_start",
+      "value": "Start date"
+    },
+    {
+      "name": "business_sched_end",
+      "value": "End date"
+    },
+    {
+      "name": "business_offline_only",
+      "value": "Only when offline"
+    },
+    {
+      "name": "business_offline_only_desc",
+      "value": "Only send if the account was not online in the last 10 minutes"
+    },
+    {
+      "name": "business_load_failed",
+      "value": "Failed to load business settings. Please retry."
+    },
+    {
+      "name": "business_msg_required",
+      "value": "Please enter the message text"
+    },
+    {
+      "name": "business_recip_required",
+      "value": "Please select at least one recipient type"
+    },
+    {
+      "name": "business_sched_invalid",
+      "value": "Custom period end must be after start"
+    },
+    {
+      "name": "business_saved",
+      "value": "Business settings saved"
+    },
+    {
+      "name": "business_save_failed",
+      "value": "Failed to save:"
+    },
+    {
+      "name": "business_date_unspecified",
+      "value": "Not set"
+    },
+    {
+      "name": "business_more",
+      "value": "More business settings"
+    },
+    {
+      "name": "business_hours",
+      "value": "Opening hours"
+    },
+    {
+      "name": "business_hours_desc",
+      "value": "Set weekly opening hours shown on your profile"
+    },
+    {
+      "name": "business_hours_on",
+      "value": "Show opening hours"
+    },
+    {
+      "name": "business_hours_on_desc",
+      "value": "Show weekly opening hours on your profile"
+    },
+    {
+      "name": "business_hours_tz",
+      "value": "Time zone"
+    },
+    {
+      "name": "business_hours_week_hint",
+      "value": "Set weekly opening slots (one slot per day)"
+    },
+    {
+      "name": "business_hours_invalid",
+      "value": "End time must be after start time"
+    },
+    {
+      "name": "business_hours_need_day",
+      "value": "Select at least one day"
+    },
+    {
+      "name": "business_day_mon",
+      "value": "Mon"
+    },
+    {
+      "name": "business_day_tue",
+      "value": "Tue"
+    },
+    {
+      "name": "business_day_wed",
+      "value": "Wed"
+    },
+    {
+      "name": "business_day_thu",
+      "value": "Thu"
+    },
+    {
+      "name": "business_day_fri",
+      "value": "Fri"
+    },
+    {
+      "name": "business_day_sat",
+      "value": "Sat"
+    },
+    {
+      "name": "business_day_sun",
+      "value": "Sun"
+    },
+    {
+      "name": "business_location",
+      "value": "Business location"
+    },
+    {
+      "name": "business_location_desc",
+      "value": "Set a location and address shown on your profile"
+    },
+    {
+      "name": "business_loc_on",
+      "value": "Show business location"
+    },
+    {
+      "name": "business_loc_on_desc",
+      "value": "Show your location and address on your profile"
+    },
+    {
+      "name": "business_loc_map_fallback",
+      "value": "Map picking is unavailable; enter latitude/longitude and address instead"
+    },
+    {
+      "name": "business_loc_lat",
+      "value": "Latitude"
+    },
+    {
+      "name": "business_loc_lng",
+      "value": "Longitude"
+    },
+    {
+      "name": "business_loc_address",
+      "value": "Address"
+    },
+    {
+      "name": "business_loc_addr_ph",
+      "value": "Street, city, country"
+    },
+    {
+      "name": "business_loc_invalid",
+      "value": "Enter valid latitude and longitude"
+    },
+    {
+      "name": "business_loc_range",
+      "value": "Latitude must be -90~90, longitude -180~180"
+    },
+    {
+      "name": "business_offline",
+      "value": "Offline messages"
+    },
+    {
+      "name": "business_offline_desc",
+      "value": "Auto-reply to new messages while offline"
+    },
+    {
+      "name": "business_offline_on",
+      "value": "Reply automatically while offline"
+    },
+    {
+      "name": "business_offline_on_desc",
+      "value": "Send an auto-reply to people who message you while you are offline"
+    },
+    {
+      "name": "business_offline_shared_hint",
+      "value": "Shares the same server setting as \"Away messages\"; the last save wins"
+    },
+    {
+      "name": "business_bot",
+      "value": "Connect bot"
+    },
+    {
+      "name": "business_bot_desc",
+      "value": "Connect a business bot to act on your behalf"
+    },
+    {
+      "name": "business_bot_empty",
+      "value": "No business bot connected yet"
+    },
+    {
+      "name": "business_bot_new",
+      "value": "Change bot"
+    },
+    {
+      "name": "business_bot_ph",
+      "value": "Bot username, e.g. @BotFather"
+    },
+    {
+      "name": "business_bot_search",
+      "value": "Search"
+    },
+    {
+      "name": "business_bot_need_name",
+      "value": "Enter the bot username"
+    },
+    {
+      "name": "business_bot_not_found",
+      "value": "Username not found"
+    },
+    {
+      "name": "business_bot_not_bot",
+      "value": "This username is not a bot"
+    },
+    {
+      "name": "business_bot_found",
+      "value": "Bot found:"
+    },
+    {
+      "name": "business_bot_search_failed",
+      "value": "Search failed:"
+    },
+    {
+      "name": "business_bot_need_search",
+      "value": "Search and confirm the bot first"
+    },
+    {
+      "name": "business_bot_conn_date",
+      "value": "Connected on:"
+    },
+    {
+      "name": "business_bot_disconnect",
+      "value": "Disconnect bot"
+    },
+    {
+      "name": "business_bot_disconnect_confirm",
+      "value": "The bot will no longer be able to act for your account. Disconnect?"
+    },
+    {
+      "name": "business_bot_disconnected",
+      "value": "Bot disconnected"
+    },
+    {
+      "name": "business_bot_rights",
+      "value": "Bot permissions"
+    },
+    {
+      "name": "business_bot_right_reply",
+      "value": "Can reply to messages"
+    },
+    {
+      "name": "business_bot_right_read",
+      "value": "Can read messages"
+    },
+    {
+      "name": "business_bot_right_del_sent",
+      "value": "Can delete sent messages"
+    },
+    {
+      "name": "business_bot_right_del_all",
+      "value": "Can delete all messages"
+    },
+    {
+      "name": "business_bot_right_edit",
+      "value": "Can edit profile"
+    },
+    {
+      "name": "business_bot_right_edit_desc",
+      "value": "Name, bio, photo and username"
+    },
+    {
+      "name": "business_bot_rights_hint",
+      "value": "v1 exposes core permissions only; gift, star and story permissions are not granted"
+    },
+    {
+      "name": "common_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "common_disconnect",
+      "value": "Disconnect"
+    },
+    {
+      "name": "my_qr_code",
+      "value": "My QR Code"
+    },
+    {
+      "name": "boost_dialog_title",
+      "value": "Boost"
+    },
+    {
+      "name": "boost_dialog_desc",
+      "value": "Premium members can boost this group to help it grow and unlock new features. Boosters get badges on their profile and a special icon next to their name in the chat list."
+    },
+    {
+      "name": "boost_dialog_count_label",
+      "value": "Number of boosts"
+    },
+    {
+      "name": "boost_dialog_custom",
+      "value": "Custom"
+    },
+    {
+      "name": "boost_custom_placeholder",
+      "value": "Enter amount"
+    },
+    {
+      "name": "boost_custom_invalid",
+      "value": "Please enter a valid number of boosts"
+    },
+    {
+      "name": "boost_dialog_confirm",
+      "value": "Boost"
+    },
+    {
+      "name": "boost_status_short",
+      "value": "Level %1$d · %2$d boosts"
+    },
+    {
+      "name": "infoact_boost_group",
+      "value": "Boost Group"
+    },
+    {
+      "name": "infoact_boost_channel",
+      "value": "Boost Channel"
+    },
+    {
+      "name": "boost_success_tpl",
+      "value": "Boosted %1$d time(s)"
+    },
+    {
+      "name": "boost_failed",
+      "value": "Boost failed, please try again later"
+    },
+    {
+      "name": "boost_no_slots",
+      "value": "No available boost slots"
+    },
+    {
+      "name": "business_qr_title",
+      "value": "Quick Replies"
+    },
+    {
+      "name": "business_qr_hint",
+      "value": "Manage quick replies shared by greetings and away messages"
+    },
+    {
+      "name": "business_qr_new",
+      "value": "New Quick Reply"
+    },
+    {
+      "name": "business_qr_new_desc",
+      "value": "Add a quick reply reusable by greetings and away messages"
+    },
+    {
+      "name": "business_qr_edit_title",
+      "value": "Edit Quick Reply"
+    },
+    {
+      "name": "business_qr_name_ph",
+      "value": "Name (1-32 characters)"
+    },
+    {
+      "name": "business_qr_text",
+      "value": "Message"
+    },
+    {
+      "name": "business_qr_delete",
+      "value": "Delete Quick Reply"
+    },
+    {
+      "name": "business_qr_delete_confirm",
+      "value": "Delete \"%1$s\"? If it is used by a greeting or away message, that feature will stop working."
+    },
+    {
+      "name": "business_qr_deleted",
+      "value": "Quick reply deleted"
+    },
+    {
+      "name": "business_qr_delete_failed",
+      "value": "Failed to delete:"
+    },
+    {
+      "name": "business_qr_saved",
+      "value": "Quick reply saved"
+    },
+    {
+      "name": "business_qr_name_invalid",
+      "value": "Name must be 1-32 characters"
+    },
+    {
+      "name": "business_qr_name_exists",
+      "value": "A quick reply with this name already exists"
+    },
+    {
+      "name": "business_qr_no_text_edit",
+      "value": "No editable text in this quick reply; only the name was saved"
+    },
+    {
+      "name": "business_qr_empty",
+      "value": "No quick replies yet"
+    },
+    {
+      "name": "business_qr_unnamed",
+      "value": "Unnamed"
+    },
+    {
+      "name": "business_qr_no_text",
+      "value": "(no text message)"
+    },
+    {
+      "name": "business_qr_load_failed",
+      "value": "Failed to load quick replies"
+    },
+    {
+      "name": "business_qr_edit",
+      "value": "Edit"
+    },
+    {
+      "name": "business_quick_replies",
+      "value": "Quick replies"
+    },
+    {
+      "name": "business_quick_replies_desc",
+      "value": "Manage preset replies"
+    }
+  ]
+}

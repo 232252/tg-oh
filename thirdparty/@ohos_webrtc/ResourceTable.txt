@@ -1,0 +1,4 @@
+string camera 0x02000000
+string internet 0x02000001
+string microphone 0x02000002
+string page_show 0x02000003

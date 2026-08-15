@@ -1,0 +1,313 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "EntryAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "EntryAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:EntryAbility_desc",
+        "icon": "$media:app_icon",
+        "label": "$string:EntryAbility_label",
+        "startWindowIcon": "$media:app_icon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        // FIX-47b: 崩溃恢复声明 (API14+): 本 Ability 可恢复 — 崩溃/系统回收后 appRecovery
+        // 重启本 Ability 并携带 onSaveState 保存的 wantParam (chatId) 恢复会话页。
+        // 须与 EntryAbility 内 setRestoreEnabled(true) + appRecovery.enableAppRecovery 配合
+        // (docs/pitfalls/kit-apprecovery.md; 不声明则崩溃重启走系统默认冷启动)
+        "recoverable": true,
+        // KEEP_BACKGROUND_RUNNING 必须声明后台模式才生效: 后台收消息(dataTransfer)
+        // H4: audioRecording 已移除 (无代码使用该后台模式, VoiceRecorder 仅前台录音, 审核要求声明与实际一致)
+        // FIX-36-3: audioPlayback 后台播放长时任务 (语音/音乐退后台继续播, 防系统静音+冻结)
+        // 规范: task-management/continuous-task.md 表1 — AUDIO_PLAYBACK 配置项 audioPlayback;
+        //       与 dataTransfer 合并进同一长时任务申请 (同一 UIAbility 同一时刻仅支持一个
+        //       长时任务, API≤20; 播放中申请/暂停回落由 EntryAbility.bgModes() 动态合并)
+        // F23: location 直播位置后台续更 — 官方现行指南 (location-permission-guidelines.md
+        //       步骤 3): 后台定位 = 前台定位权限 + LOCATION 类型长时任务 (配置项 location),
+        //       不必申请 LOCATION_IN_BACKGROUND 受限权限 (permissions-for-all-user.md 同述);
+        //       EntryAbility.bgModes() 按 LiveLocationManager.isFeeding 并入/心跳回落
+        "backgroundModes": [
+          "dataTransfer",
+          "audioPlayback",
+          "location"
+        ],
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          },
+          {
+            // H8: tg:// Deep Linking (外部 tg://resolve / tg://join 链接拉起本应用)
+            // 规范: deep-linking-startup.md —— browsable entity + viewData action + 自定义 scheme
+            // H12: host 收窄到已知路由 (resolve/join/proxy/msg/game/login), 避免任意 tg:// 前缀误唤起
+            // (game 条目为 R52-F061 增补: 域 38-3 分享游戏深链; login 条目为 F27 增补:
+            //  外部系统拉起确认其他设备扫码登录, 对应 DeepLinkService login 分支)
+            "entities": [
+              "entity.system.browsable"
+            ],
+            "actions": [
+              "ohos.want.action.viewData"
+            ],
+            "uris": [
+              {
+                "scheme": "tg",
+                "host": "resolve"
+              },
+              {
+                "scheme": "tg",
+                "host": "join"
+              },
+              {
+                "scheme": "tg",
+                "host": "proxy"
+              },
+              {
+                "scheme": "tg",
+                "host": "msg"
+              },
+              {
+                // R52-F061: tg://game 深链 host 条目 (域 38-3 分享游戏路由, 对应
+                // DeepLinkService game 分支: tg://game?short_name=&bot=)
+                // 陷阱: skills uris 无法声明无 host 的 tg://?game= 形态 (H12 决策收窄
+                // host 白名单, 裸 scheme 会放开任意 tg:// 前缀误唤起), 该形态复制出来
+                // 的链接外部点击无法拉起应用 — ShareGamePanel 复制链接构造须收敛为
+                // 显式 host 形态 (待跨文件轮处理, ShareGamePanel.ets:126)
+                "scheme": "tg",
+                "host": "game"
+              },
+              {
+                // F27 (X05 遗留销项): tg://login 深链 host 条目 — 外部系统 (浏览器/分享)
+                // 拉起确认其他设备扫码登录, 对应 DeepLinkService.handleTgDeepLink login 分支
+                // (Ready 态预检 + 确认框前置 + confirmQrCodeAuthentication, td_api.tl:11290)
+                "scheme": "tg",
+                "host": "login"
+              }
+            ]
+          },
+          {
+            // 阶段C.5: 系统分享接收 (相册/浏览器/文件 → 分享到 Telegram)
+            // 接收文本/图片/视频/文件, EntryAbility.onNewWant 路由到目标会话
+            "actions": [
+              "ohos.want.action.sendData"
+            ],
+            "uris": [
+              {
+                "scheme": "file",
+                "type": "text/plain"
+              },
+              {
+                "scheme": "file",
+                "type": "image/*"
+              },
+              {
+                "scheme": "file",
+                "type": "video/*"
+              },
+              {
+                "scheme": "file",
+                "type": "application/*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    // ========================================================================
+    // N1 FormKit 服务卡片 (鸿蒙差异化: 桌面未读数卡片, 点击拉起 App)
+    // 卡片 UI: ets/widget/UnreadCountCard.ets; 数据提供方: ets/widget/UnreadFormAbility.ets
+    // 主 App 通过 commons/core 的 FormCardUpdater 在未读变化时推送数据到卡片 (三层架构迁移后位于 @tgoh/core)
+    // ========================================================================
+    "extensionAbilities": [
+      {
+        "name": "UnreadFormAbility",
+        "srcEntry": "./ets/widget/UnreadFormAbility.ets",
+        "type": "form",
+        "description": "TGOH 未读消息桌面卡片",
+        "metadata": [
+          {
+            "name": "ohos.extension.form",
+            "resource": "$profile:unread_count_card"
+          }
+        ]
+      },
+      // R18-PushKit: 被杀进程推送通道 (官方示例 push-kit-sample-code-clientdemo-arkts 对齐)
+      // 进程不存在时系统调用本扩展定制通知内容与点击路由 (冷启动 EntryAbility → TDLib 补流)
+      {
+        "name": "RemoteNotificationExtAbility",
+        "srcEntry": "./ets/entryability/RemoteNotificationExtAbility.ets",
+        "type": "remoteNotification",
+        "skills": [
+          {
+            "actions": [
+              "action.hms.push.extension.remotenotification"
+            ]
+          }
+        ]
+      }
+    ],
+    // ========================================================================
+    // 华为 Push Kit (离线推送) — R18 PushKit 收尾 (R36 FIX-23 注释核验完善, 无配置变更)
+    // 前置: AppGallery Connect (AGC) 开通推送服务后, 把应用的 client_id 填入下方 metadata value
+    // ① 取 client_id: AGC 控制台 → 项目 → 应用 → 开发服务 → 推送服务 →
+    //    应用标识/Client ID (推送服务页「应用配置」区域; 部分版本在 项目设置 → 常规 →
+    //    应用信息; 长数字串)。步骤明细: docs/pitfalls/kit-pushkit-agc.md §2。R36 决策
+    //    25-1 已勾 ★A 开通 AGC 意向 (docs/issues/decision-list.md), 填值属用户配合项
+    //    ★.2, 未填前维持 ④ 静默降级
+    // ② 填入后必须真机验证 S1~S8 (decision-list ★.2; 明细: kit-pushkit-agc.md §4 日志
+    //    锚点 + 真机 4 步, 错误码表 §5): getToken 成功 → registerDevice pushReceiverId
+    //    非 0 → 杀进程离线到达 → 重启复用 → 登出注销, TGOH/PushKitService 锚点全绿才算
+    //    闭环 (report-R8-pushkit.md §6 待验证项销项)
+    // ③ 常见坑 (kit-pushkit-agc.md §2/§6):
+    //    a. client_id 与包名 appid 对应: AGC 添加应用时包名必须与工程一致
+    //       (AppScope/app.json5 bundleName), 不一致推送校验失败;
+    //    b. 证书指纹: AGC 须登记与安装包签名一致的 SHA-256 指纹 (debug/release 各记),
+    //       不一致 → getToken 报 1000900010 Illegal application identity (最常见失败);
+    //    c. token 未上报的现象: 已填 client_id 仍离线收不到通知 → hilog 查锚点,
+    //       「token 获取成功」/「设备注册成功 pushReceiverId 非 0」缺失即该段未闭环
+    //       (token 未注册到 TDLib 则离线无到达唤醒);
+    // ④ 未填前维持静默降级: getToken() 失败被 catch, PushKitService 降级为仅本地通知
+    //    (Notifier 兜底, 不影响其他功能); 模拟器/非华为设备 1000900014 属设计内降级
+    // 注: 此为模块级 metadata (Push Kit 专用键名 "client_id"), 与上方 form 卡片 metadata 互不影响。
+    // ========================================================================
+    "metadata": [
+      {
+        "name": "client_id",
+        "value": "PASTE_AGC_CLIENT_ID_HERE"
+      }
+    ],
+    // ========================================================================
+    // 权限规划 (对齐真实功能, 最小化原则)
+    //  - normal (system_grant): 安装即授予, 无需弹窗
+    //  - user_grant: 运行时按需申请 (见 commons/core PermissionManager), 被拒优雅降级
+    //  - 媒体选取/保存优先使用系统 Picker (PhotoViewPicker/DocumentViewPicker),
+    //    无需任何权限, 故不声明受限的 READ/WRITE_IMAGEVIDEO (避免受限 ACL 签名问题)
+    // ========================================================================
+    // ========================================================================
+    // R19 华为 Kit 适配 — 权限与 AGC 前置核对 (4 官方示例 module.json5/readme 逐一比对)
+    // 结论: 无需新增 requestPermissions; 各 kit 依赖明细:
+    //  ① CoreSpeechKit TTS (textToSpeech): 无权限 (示例 readme「相关权限: 不涉及」)
+    //     AGC 前置: 无 (系统 TTS 引擎); API 12+; TTSService 需 try/catch 捕获引擎异常
+    //  ② CoreVisionKit 人脸 (faceDetector): 无权限 (输入 PixelMap 纯图像计算,
+    //     示例 module.json5 无任何 requestPermissions)
+    //     AGC 前置: 无; API 12+ 真机能力, FaceDetectService 需 canIUse 守卫 + try/catch 降级
+    //  ③ Live View Kit 实况窗 (liveViewManager): 无权限声明
+    //     (示例仅 INTERNET 用于联网拉图, 本项目已声明; 实况窗为通知形态, 无需权限)
+    //     AGC 前置: 控制台开通「推送服务权益 + 实况窗权益」, 系统要求 HarmonyOS 6.0.0
+    //     Release+ 真机 (示例 README: liveview-preparations 指导; 未开通/低版本时
+    //     liveViewManager 调用抛错, LiveViewService try/catch 静默降级, 不阻塞通话)
+    //  ④ Scan Kit 扫码 (scanBarcode/customScan): 默认界面扫码 (拉起系统页) 无需权限;
+    //     自定义界面扫码需 CAMERA + VIBRATE — 项目均已声明 (见下), 无需新增
+    //     AGC 前置: 无 (直接可用); 相机权限复用, 由 PermissionManager 统一申请
+    // ========================================================================
+    // PUSH_KIT 为华为推送自定义权限 (非 SDK 预定义), 须在 definePermissions 声明 (HarmonyOS 5.0 构建检查要求)
+    "definePermissions": [
+      {
+        "name": "ohos.permission.PUSH_KIT",
+        "provisionEnable": true
+      }
+    ],
+    // 文档 UI-TDLIB-REBUILD.md §10.5: querySchemes 最低配置。
+    // 不声明则 canOpenLink / queryAbilityInfo 失败 → 「点链接没反应」第一嫌疑。
+    "querySchemes": [
+      "http",
+      "https",
+      "tg"
+    ],
+    "requestPermissions": [
+      {
+        // MTProto 协议网络通信 (核心)
+        "name": "ohos.permission.INTERNET"
+      },
+      {
+        // 读取网络状态, 用于连接管理与"仅 WiFi 自动下载"判断
+        "name": "ohos.permission.GET_NETWORK_INFO"
+      },
+      {
+        // 通知振动反馈
+        "name": "ohos.permission.VIBRATE"
+      },
+      {
+        // 阶段四H.2: 生物识别解锁 (指纹/面容, normal 级安装即授予)
+        "name": "ohos.permission.ACCESS_BIOMETRIC"
+      },
+      {
+        // 后台保持连接以实时接收消息 (配合 backgroundModes.dataTransfer)
+        // H12: 补 usedScene (上架审核要求声明使用场景, 缺失会被拒)
+        // R52-X27 (R46 P3-4): usedScene.when 用 "always" — 本权限在应用退后台后
+        // 持续使用 (onBackground → applyBgModes → startBackgroundRunning 长时任务,
+        // 5 分钟心跳刷新), 非仅前台 inuse 场景; 华为上架审核口径要求后台运行权限
+        // when 声明为 always, 与实际使用一致 (其他 user_grant 前台权限保持 inuse)
+        "name": "ohos.permission.KEEP_BACKGROUND_RUNNING",
+        "reason": "$string:keep_bg_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"],
+          "when": "always"
+        }
+      },
+      {
+        // 录制语音消息 / 语音·视频通话采集音频 (运行时申请: system/PermissionManager.ets)
+        "name": "ohos.permission.MICROPHONE",
+        "reason": "$string:mic_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"],
+          "when": "inuse"
+        }
+      },
+      {
+        // 拍摄照片·视频发送 / 视频通话画面采集 (运行时申请: system/PermissionManager.ets)
+        "name": "ohos.permission.CAMERA",
+        "reason": "$string:camera_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"],
+          "when": "inuse"
+        }
+      },
+      {
+        // R21-35a: 位置发送 — 单次定位 (发送"当前位置", system/LocationKit.ets)
+        // 精准位置 (米级): LOCATION; 需与 APPROXIMATELY_LOCATION 同时声明 (API 9+ 必带,
+        // docs/pitfalls/kit-location.md); 仅授权模糊时系统返回粗精度, accuracy 如实上报。
+        // 非受限权限 (前台使用中申请, 与 MICROPHONE/CAMERA 同级, 无需 AGC 受限审核;
+        // 后台续更走 LOCATION 长时任务 (F23, backgroundModes "location"), 官方指南明确
+        // 该方案不必申请 LOCATION_IN_BACKGROUND 受限权限 — 且受限权限需 AGC 审核, 不声明)
+        "name": "ohos.permission.LOCATION",
+        "reason": "$string:location_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"],
+          "when": "inuse"
+        }
+      },
+      {
+        // R21-35a: 定位 — 模糊位置 (与 LOCATION 同授才返回精准结果; 运行时申请: system/LocationService.ets)
+        // 前台单次定位 (发送位置/直播位置共享) + 后台连续订阅 (配 LOCATION 长时任务, F23);
+        // 不申请 LOCATION_IN_BACKGROUND 受限权限 (官方指南: LOCATION 长时任务方案免受限权限,
+        // 见 LOCATION 块注释; docs/pitfalls/kit-location.md)
+        "name": "ohos.permission.APPROXIMATELY_LOCATION",
+        "reason": "$string:location_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"],
+          "when": "inuse"
+        }
+      },
+      {
+        // 阶段 P: 华为 Push Kit 推送 (离线消息系统通知, system/PushKitService.ets)
+        // system_grant 权限: 需 AGC 开通推送服务 + module metadata client_id, 否则 getToken 失败静默降级
+        "name": "ohos.permission.PUSH_KIT"
+      }
+    ]
+  }
+}

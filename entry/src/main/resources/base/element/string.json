@@ -1,0 +1,988 @@
+{
+  "string": [
+    {
+      "name": "account",
+      "value": "账号"
+    },
+    {
+      "name": "added",
+      "value": "已添加"
+    },
+    {
+      "name": "app_starting",
+      "value": "正在启动…"
+    },
+    {
+      "name": "approx",
+      "value": "约"
+    },
+    {
+      "name": "audio_download_failed",
+      "value": "音频下载失败"
+    },
+    {
+      "name": "auto_delete_messages",
+      "value": "自动删除消息"
+    },
+    {
+      "name": "avatar_update_failed",
+      "value": "头像更新失败"
+    },
+    {
+      "name": "back_press_exit_hint",
+      "value": "再按一次返回键退出"
+    },
+    {
+      "name": "blocked_count_prefix",
+      "value": "已屏蔽用户 ("
+    },
+    {
+      "name": "call_join_failed",
+      "value": "无法加入通话"
+    },
+    {
+      "name": "cancelled",
+      "value": "已取消"
+    },
+    {
+      "name": "chat_secret_encrypted",
+      "value": "加密"
+    },
+    {
+      "name": "chat_secret_encrypted_ttl",
+      "value": "加密 · %1$s"
+    },
+    {
+      "name": "chatedit_show_message_sender",
+      "value": "显示发送者"
+    },
+    {
+      "name": "chatedit_show_message_sender_hint",
+      "value": "在帖文中显示发送者信息"
+    },
+    {
+      "name": "chatedit_sign_messages",
+      "value": "消息签名"
+    },
+    {
+      "name": "chatedit_sign_messages_hint",
+      "value": "频道帖文中显示发布者名称"
+    },
+    {
+      "name": "chatedit_signature_title",
+      "value": "签名"
+    },
+    {
+      "name": "chatheader_copy_link",
+      "value": "🔗 复制链接"
+    },
+    {
+      "name": "chatheader_members",
+      "value": "成员"
+    },
+    {
+      "name": "chatsettings_auto_download",
+      "value": "自动下载媒体"
+    },
+    {
+      "name": "chatsettings_auto_download_desc",
+      "value": "在「设置 → 数据与存储」中管理，支持按会话类型与媒体类型分别配置"
+    },
+    {
+      "name": "chatsettings_auto_download_go",
+      "value": "请在「设置 → 数据与存储」中配置自动下载"
+    },
+    {
+      "name": "chatsettings_chat_bg",
+      "value": "聊天背景"
+    },
+    {
+      "name": "chatsettings_drafts",
+      "value": "草稿"
+    },
+    {
+      "name": "chatsettings_drafts_desc",
+      "value": "输入内容自动保存草稿，切换会话后恢复"
+    },
+    {
+      "name": "chatsettings_enter_newline_desc",
+      "value": "Enter 换行，Shift+Enter 发送"
+    },
+    {
+      "name": "chatsettings_enter_send",
+      "value": "Enter 发送"
+    },
+    {
+      "name": "chatsettings_enter_send_desc",
+      "value": "Enter 发送消息，Shift+Enter 换行"
+    },
+    {
+      "name": "chatsettings_font_size",
+      "value": "消息字号"
+    },
+    {
+      "name": "clear_history_revoke_group",
+      "value": "同时为所有成员删除"
+    },
+    {
+      "name": "clear_history_revoke_user",
+      "value": "同时为对方删除"
+    },
+    {
+      "name": "click_retry",
+      "value": "点击重试"
+    },
+    {
+      "name": "confirm_transfer",
+      "value": "确认转让"
+    },
+    {
+      "name": "connecting",
+      "value": "正在连接…"
+    },
+    {
+      "name": "custom_emoji",
+      "value": "自定义表情"
+    },
+    {
+      "name": "delete_account",
+      "value": "删除账号"
+    },
+    {
+      "name": "delete_account_btn",
+      "value": "删除账号"
+    },
+    {
+      "name": "delete_account_deleting",
+      "value": "删除中…"
+    },
+    {
+      "name": "delete_account_failed",
+      "value": "删除失败"
+    },
+    {
+      "name": "delete_account_pwd",
+      "value": "两步验证密码"
+    },
+    {
+      "name": "delete_account_pwd_required",
+      "value": "请输入两步验证密码"
+    },
+    {
+      "name": "delete_account_reason",
+      "value": "删除原因（可选）"
+    },
+    {
+      "name": "delete_account_reason_ph",
+      "value": "告诉我们您离开的原因"
+    },
+    {
+      "name": "delete_account_warn",
+      "value": "删除账号将永久删除您的 Telegram 账号，包括全部消息、联系人和群组，此操作不可恢复。确定继续？"
+    },
+    {
+      "name": "discussion_candidates_empty",
+      "value": "没有可关联的群组（需要你拥有可编辑资料的超级群）"
+    },
+    {
+      "name": "discussion_channel_hint",
+      "value": "频道新帖将自动转发到该群组"
+    },
+    {
+      "name": "discussion_current",
+      "value": "当前讨论组"
+    },
+    {
+      "name": "discussion_group_linked_hint",
+      "value": "此群组是频道 %1$s 的讨论区"
+    },
+    {
+      "name": "discussion_link_confirm",
+      "value": "将 %1$s 设为 %2$s 的讨论区？"
+    },
+    {
+      "name": "discussion_link_confirm_private",
+      "value": "将 %1$s 设为 %2$s 的讨论区？群组成员将能查看频道中的消息。「新成员可见历史」将切换为可见。"
+    },
+    {
+      "name": "discussion_link_failed",
+      "value": "关联失败"
+    },
+    {
+      "name": "discussion_link_group",
+      "value": "关联讨论组"
+    },
+    {
+      "name": "discussion_linked_done",
+      "value": "已关联讨论组"
+    },
+    {
+      "name": "discussion_none",
+      "value": "未关联"
+    },
+    {
+      "name": "discussion_title",
+      "value": "讨论组"
+    },
+    {
+      "name": "discussion_unlink",
+      "value": "解除关联"
+    },
+    {
+      "name": "discussion_unlink_confirm",
+      "value": "确定解除 %1$s 与 %2$s 的关联？"
+    },
+    {
+      "name": "discussion_unlinked_done",
+      "value": "已解除关联"
+    },
+    {
+      "name": "download_selected",
+      "value": "下载所选"
+    },
+    {
+      "name": "download_selected_none",
+      "value": "所选消息无可下载的媒体"
+    },
+    {
+      "name": "download_selected_skipped",
+      "value": "%1$d 条非媒体消息已跳过"
+    },
+    {
+      "name": "download_selected_unavailable",
+      "value": "下载所选暂不可用"
+    },
+    {
+      "name": "downloading",
+      "value": "下载中 "
+    },
+    {
+      "name": "downloading_dots",
+      "value": "下载中…"
+    },
+    {
+      "name": "duration_3d",
+      "value": "3 天"
+    },
+    {
+      "name": "emoji",
+      "value": "表情"
+    },
+    {
+      "name": "enter_current_password",
+      "value": "请输入当前密码"
+    },
+    {
+      "name": "export_progress",
+      "value": "进度"
+    },
+    {
+      "name": "favorited",
+      "value": "已收藏"
+    },
+    {
+      "name": "file_download_failed",
+      "value": "文件下载失败"
+    },
+    {
+      "name": "forumtopic_count_prefix",
+      "value": "话题管理 ("
+    },
+    {
+      "name": "groupcall_join",
+      "value": "加入通话"
+    },
+    {
+      "name": "groupcall_mute_participant",
+      "value": "静音"
+    },
+    {
+      "name": "groupcall_start_now",
+      "value": "立即开始"
+    },
+    {
+      "name": "groupcall_unmute_participant",
+      "value": "取消静音"
+    },
+    {
+      "name": "groupcall_volume",
+      "value": "音量"
+    },
+    {
+      "name": "history_read_at",
+      "value": "已读于 "
+    },
+    {
+      "name": "infopanel_forum_disabled",
+      "value": "已关闭论坛"
+    },
+    {
+      "name": "infopanel_forum_enabled",
+      "value": "已开启论坛"
+    },
+    {
+      "name": "infopanel_upgrade_done",
+      "value": "已升级为超级群组"
+    },
+    {
+      "name": "infopanel_upgrade_to_supergroup",
+      "value": "升级为超级群组"
+    },
+    {
+      "name": "invite",
+      "value": "邀请"
+    },
+    {
+      "name": "invite_link",
+      "value": "邀请链接"
+    },
+    {
+      "name": "invite_members_count_prefix",
+      "value": "已加入用户 ("
+    },
+    {
+      "name": "invite_members_joined_prefix",
+      "value": "加入于"
+    },
+    {
+      "name": "jump_failed",
+      "value": "跳转失败"
+    },
+    {
+      "name": "link_name",
+      "value": "链接名称"
+    },
+    {
+      "name": "link_preview",
+      "value": "链接预览"
+    },
+    {
+      "name": "login_bot_token",
+      "value": "使用 Bot Token 登录"
+    },
+    {
+      "name": "login_bot_token_back",
+      "value": "返回手机号登录"
+    },
+    {
+      "name": "login_bot_token_desc",
+      "value": "以机器人身份登录，仅需 Bot Token"
+    },
+    {
+      "name": "login_bot_token_hint",
+      "value": "输入 Bot Token（123456789:xxxx）"
+    },
+    {
+      "name": "login_bot_token_title",
+      "value": "Bot Token 登录"
+    },
+    {
+      "name": "login_code_resend",
+      "value": "重新发送"
+    },
+    {
+      "name": "login_code_resend_in",
+      "value": "%1$ss 后可重发"
+    },
+    {
+      "name": "login_password",
+      "value": "两步验证"
+    },
+    {
+      "name": "login_qr",
+      "value": "扫码登录"
+    },
+    {
+      "name": "login_register",
+      "value": "注册"
+    },
+    {
+      "name": "media_ts_failed",
+      "value": "无法定位该媒体时间戳"
+    },
+    {
+      "name": "mute_tiny_days",
+      "value": "%1$d天"
+    },
+    {
+      "name": "mute_tiny_hours",
+      "value": "%1$d小时"
+    },
+    {
+      "name": "mute_tiny_min",
+      "value": "%1$d分"
+    },
+    {
+      "name": "new_message",
+      "value": "新消息"
+    },
+    {
+      "name": "no_invite_link",
+      "value": "暂无邀请链接"
+    },
+    {
+      "name": "no_send_permission",
+      "value": "您暂无发送权限"
+    },
+    {
+      "name": "not_set",
+      "value": "未设置"
+    },
+    {
+      "name": "pause",
+      "value": "暂停"
+    },
+    {
+      "name": "pinned_message",
+      "value": "置顶消息"
+    },
+    {
+      "name": "play",
+      "value": "播放"
+    },
+    {
+      "name": "play_failed",
+      "value": "播放失败"
+    },
+    {
+      "name": "poll_add_option_hint",
+      "value": "输入新选项"
+    },
+    {
+      "name": "poll_add_option_ok",
+      "value": "添加"
+    },
+    {
+      "name": "poll_results_hidden",
+      "value": "结果将在投票结束后公布"
+    },
+    {
+      "name": "pollopt_added_by_prefix",
+      "value": "由 "
+    },
+    {
+      "name": "pollopt_added_by_suffix",
+      "value": " 添加"
+    },
+    {
+      "name": "pollopt_added_other",
+      "value": "由他人添加的选项"
+    },
+    {
+      "name": "pollopt_cannot_delete",
+      "value": "该选项不可删除"
+    },
+    {
+      "name": "pollopt_copy_link",
+      "value": "复制深链"
+    },
+    {
+      "name": "pollopt_copy_text",
+      "value": "复制文本"
+    },
+    {
+      "name": "pollopt_delete",
+      "value": "删除选项"
+    },
+    {
+      "name": "pollopt_deleted",
+      "value": "已删除选项"
+    },
+    {
+      "name": "pollopt_delete_failed",
+      "value": "删除选项失败"
+    },
+    {
+      "name": "pollopt_link_copied",
+      "value": "已复制选项链接"
+    },
+    {
+      "name": "pollopt_link_failed",
+      "value": "无法生成选项链接"
+    },
+    {
+      "name": "pollopt_reply",
+      "value": "回复该选项"
+    },
+    {
+      "name": "pollopt_text_copied",
+      "value": "已复制选项文本"
+    },
+    {
+      "name": "pollcomp_allow_add_option",
+      "value": "允许添加选项"
+    },
+    {
+      "name": "pollcomp_country_add",
+      "value": "添加"
+    },
+    {
+      "name": "pollcomp_country_input_placeholder",
+      "value": "输入 ISO 国家码（如 US）"
+    },
+    {
+      "name": "pollcomp_country_invalid",
+      "value": "无效国家码，请输入 2 位字母"
+    },
+    {
+      "name": "pollcomp_country_max",
+      "value": "最多选择 %1$d 个国家"
+    },
+    {
+      "name": "pollcomp_country_popular",
+      "value": "常用国家"
+    },
+    {
+      "name": "pollcomp_country_selected",
+      "value": "已选 %1$d 个国家"
+    },
+    {
+      "name": "pollcomp_hide_results",
+      "value": "关闭前隐藏结果"
+    },
+    {
+      "name": "pollcomp_hide_timed_only",
+      "value": "仅定时投票可用"
+    },
+    {
+      "name": "pollcomp_limit_country",
+      "value": "按国家限制"
+    },
+    {
+      "name": "pollcomp_limit_country_hint",
+      "value": "不选择则所有人可投票"
+    },
+    {
+      "name": "pollcomp_limit_country_info",
+      "value": "仅指定国家可投票"
+    },
+    {
+      "name": "pollcomp_members_channel_only",
+      "value": "仅频道会话生效"
+    },
+    {
+      "name": "pollcomp_members_only",
+      "value": "仅订阅者可投票"
+    },
+    {
+      "name": "pollcomp_quiz_no_add_option",
+      "value": "测验不可添加选项"
+    },
+    {
+      "name": "pollcomp_quiz_no_revoting",
+      "value": "测验不可改票"
+    },
+    {
+      "name": "pollcomp_revoting",
+      "value": "允许改票"
+    },
+    {
+      "name": "pollcomp_shuffle",
+      "value": "选项随机排序"
+    },
+    {
+      "name": "pollcomp_timed",
+      "value": "限时"
+    },
+    {
+      "name": "pollpanel_anonymous",
+      "value": "匿名投票"
+    },
+    {
+      "name": "pollpanel_multiple",
+      "value": "允许多选"
+    },
+    {
+      "name": "pollpanel_quiz",
+      "value": "测验模式"
+    },
+    {
+      "name": "preset_colors",
+      "value": "预设颜色"
+    },
+    {
+      "name": "proxy_10s",
+      "value": "10 秒"
+    },
+    {
+      "name": "proxy_5s",
+      "value": "5 秒"
+    },
+    {
+      "name": "proxy_add",
+      "value": "添加代理"
+    },
+    {
+      "name": "proxy_added",
+      "value": "代理已添加"
+    },
+    {
+      "name": "proxy_added_from_clipboard",
+      "value": "已从剪贴板添加代理"
+    },
+    {
+      "name": "proxy_all_deleted",
+      "value": "已删除全部代理"
+    },
+    {
+      "name": "proxy_applied_from_link",
+      "value": "已从链接应用代理"
+    },
+    {
+      "name": "proxy_auto_switch",
+      "value": "自动切换"
+    },
+    {
+      "name": "proxy_auto_switching",
+      "value": "自动切换中 · "
+    },
+    {
+      "name": "proxy_clipboard_denied",
+      "value": "未获得剪贴板访问授权"
+    },
+    {
+      "name": "proxy_clipboard_empty",
+      "value": "剪贴板中没有代理链接 (tg://proxy...)"
+    },
+    {
+      "name": "proxy_clipboard_read_failed",
+      "value": "读取剪贴板失败"
+    },
+    {
+      "name": "proxy_connected",
+      "value": "已连接"
+    },
+    {
+      "name": "proxy_connecting",
+      "value": "连接中"
+    },
+    {
+      "name": "proxy_custom",
+      "value": "自定义代理"
+    },
+    {
+      "name": "proxy_delete_all",
+      "value": "删除全部代理"
+    },
+    {
+      "name": "proxy_delete_all_short",
+      "value": "删除全部"
+    },
+    {
+      "name": "proxy_direct_conn",
+      "value": " · 直连 (未使用代理)"
+    },
+    {
+      "name": "proxy_disable",
+      "value": "停用代理"
+    },
+    {
+      "name": "proxy_disconnected",
+      "value": "未连接"
+    },
+    {
+      "name": "proxy_exists",
+      "value": "该代理已存在"
+    },
+    {
+      "name": "proxy_footnote",
+      "value": "代理仅用于连接 Telegram 服务器 · IPv6 开关存储本地偏好"
+    },
+    {
+      "name": "proxy_http_no_share",
+      "value": "HTTP 代理不支持分享链接"
+    },
+    {
+      "name": "proxy_latency",
+      "value": " · 延迟 "
+    },
+    {
+      "name": "proxy_link_copied",
+      "value": "已复制代理链接"
+    },
+    {
+      "name": "proxy_link_invalid",
+      "value": "代理链接格式无效"
+    },
+    {
+      "name": "proxy_list",
+      "value": "代理列表"
+    },
+    {
+      "name": "proxy_mode",
+      "value": "代理模式"
+    },
+    {
+      "name": "proxy_need_server_port",
+      "value": "请填写服务器和端口"
+    },
+    {
+      "name": "proxy_none",
+      "value": "暂无代理"
+    },
+    {
+      "name": "proxy_nothing_to_share",
+      "value": "没有可分享的代理 (仅 SOCKS5/MTProto)"
+    },
+    {
+      "name": "proxy_port_range",
+      "value": "端口范围 1-65535"
+    },
+    {
+      "name": "proxy_qr",
+      "value": "代理二维码"
+    },
+    {
+      "name": "proxy_saved_sync_failed",
+      "value": "代理已保存, 同步 TDLib 失败"
+    },
+    {
+      "name": "proxy_secret_invalid",
+      "value": "Secret 无效: 需 Base64Url, 解码后 16 字节或 dd/ee 前缀 17 字节"
+    },
+    {
+      "name": "proxy_settings",
+      "value": "代理设置"
+    },
+    {
+      "name": "proxy_share",
+      "value": "分享代理"
+    },
+    {
+      "name": "proxy_share_all",
+      "value": "分享全部"
+    },
+    {
+      "name": "proxy_share_all_proxies",
+      "value": "分享全部代理"
+    },
+    {
+      "name": "proxy_switch_interval",
+      "value": "切换间隔"
+    },
+    {
+      "name": "proxy_syncing",
+      "value": "同步中"
+    },
+    {
+      "name": "proxy_try_ipv6",
+      "value": "尝试 IPv6 连接"
+    },
+    {
+      "name": "proxy_updated",
+      "value": "代理已更新"
+    },
+    {
+      "name": "react_failed",
+      "value": "反应失败，请重试"
+    },
+    {
+      "name": "remaining",
+      "value": "剩余"
+    },
+    {
+      "name": "removed",
+      "value": "已移除"
+    },
+    {
+      "name": "rights_updated",
+      "value": "权限已更新"
+    },
+    {
+      "name": "ring_global",
+      "value": "全局铃声"
+    },
+    {
+      "name": "ring_global_title",
+      "value": "选择全局铃声"
+    },
+    {
+      "name": "ring_preview",
+      "value": "试听"
+    },
+    {
+      "name": "ring_system_default",
+      "value": "系统默认"
+    },
+    {
+      "name": "save_failed_retry",
+      "value": "保存失败，请重试"
+    },
+    {
+      "name": "saved",
+      "value": "已保存"
+    },
+    {
+      "name": "send",
+      "value": "发送"
+    },
+    {
+      "name": "send_failed",
+      "value": "发送失败"
+    },
+    {
+      "name": "attach_file_read_failed",
+      "value": "文件读取失败"
+    },
+    {
+      "name": "send_silently",
+      "value": "无声发送"
+    },
+    {
+      "name": "set_status_emoji",
+      "value": "设置状态表情"
+    },
+    {
+      "name": "setting_failed",
+      "value": "设置失败"
+    },
+    {
+      "name": "sticker_set_open_failed",
+      "value": "无法打开贴纸集"
+    },
+    {
+      "name": "storage_exports_cleared",
+      "value": "导出文件已清除"
+    },
+    {
+      "name": "storage_exports_clearing",
+      "value": "清除中…"
+    },
+    {
+      "name": "storage_exports_confirm",
+      "value": "将删除应用沙箱内的全部导出文件（JSON 与媒体副本），删除后不可恢复。确定继续？"
+    },
+    {
+      "name": "storage_exports_size",
+      "value": "导出文件"
+    },
+    {
+      "name": "storage_clear_exports",
+      "value": "清除导出文件"
+    },
+    {
+      "name": "story_reply_fail",
+      "value": "回复失败，请重试"
+    },
+    {
+      "name": "story_reply_ph",
+      "value": "回复故事…"
+    },
+    {
+      "name": "subscribed",
+      "value": "已订阅"
+    },
+    {
+      "name": "tdlib_libs_hint",
+      "value": "请检查 libtdlib.so / libtdjson.so 是否打包进 entry/libs"
+    },
+    {
+      "name": "tdlib_load_failed",
+      "value": "TDLib 引擎加载失败"
+    },
+    {
+      "name": "transfer_ownership",
+      "value": "转让所有权"
+    },
+    {
+      "name": "unit_min",
+      "value": "分钟"
+    },
+    {
+      "name": "unit_people",
+      "value": "人"
+    },
+    {
+      "name": "unit_sec",
+      "value": "秒"
+    },
+    {
+      "name": "unknown",
+      "value": "未知"
+    },
+    {
+      "name": "unmute_remain",
+      "value": "取消静音 (%1$s 剩余)"
+    },
+    {
+      "name": "unread_count_card_desc",
+      "value": "TGOH 未读消息数 + 最新会话预览"
+    },
+    {
+      "name": "video_too_short",
+      "value": "录像太短"
+    },
+    {
+      "name": "voice_too_short",
+      "value": "录音太短"
+    },
+    {
+      "name": "wallpaper_set_failed",
+      "value": "设置壁纸失败"
+    },
+    {
+      "name": "win_close_failed",
+      "value": "窗口关闭失败"
+    },
+    {
+      "name": "win_minimize_failed",
+      "value": "窗口最小化失败"
+    },
+    {
+      "name": "duration_1w",
+      "value": "1 周"
+    },
+    {
+      "name": "duration_1m",
+      "value": "1 个月"
+    },
+    {
+      "name": "ringtone_chime",
+      "value": "提示音"
+    },
+    {
+      "name": "ringtone_classic",
+      "value": "经典"
+    },
+    {
+      "name": "ringtone_soft",
+      "value": "柔和"
+    },
+    {
+      "name": "ringtone_pulse",
+      "value": "脉冲"
+    },
+    {
+      "name": "module_desc",
+      "value": "TGOH - 鸿蒙 Telegram 客户端（非官方）"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "TGOH Messenger"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "TGOH"
+    },
+    {
+      "name": "keep_bg_reason",
+      "value": "用于在后台保持连接以实时接收消息"
+    },
+    {
+      "name": "mic_reason",
+      "value": "用于发送语音消息和进行语音通话"
+    },
+    {
+      "name": "camera_reason",
+      "value": "用于拍摄照片和视频发送"
+    },
+    {
+      "name": "location_reason",
+      "value": "用于发送当前位置和直播位置共享"
+    },
+    {
+      "name": "unread_messages",
+      "value": "未读消息"
+    }
+  ]
+}

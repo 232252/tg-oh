@@ -1,0 +1,160 @@
+{
+  "plural": [
+    {
+      "name": "batch_archived_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已归档 %1$d 个会话"
+        },
+        {
+          "quantity": "other",
+          "value": "已归档 %1$d 个会话"
+        }
+      ]
+    },
+    {
+      "name": "batch_deleted_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已删除 %1$d 个会话"
+        },
+        {
+          "quantity": "other",
+          "value": "已删除 %1$d 个会话"
+        }
+      ]
+    },
+    {
+      "name": "batch_muted_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已静音 %1$d 个会话"
+        },
+        {
+          "quantity": "other",
+          "value": "已静音 %1$d 个会话"
+        }
+      ]
+    },
+    {
+      "name": "batch_read_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已读 %1$d 个会话"
+        },
+        {
+          "quantity": "other",
+          "value": "已读 %1$d 个会话"
+        }
+      ]
+    },
+    {
+      "name": "batch_unarchived_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已取消归档 %1$d 个会话"
+        },
+        {
+          "quantity": "other",
+          "value": "已取消归档 %1$d 个会话"
+        }
+      ]
+    },
+    {
+      "name": "batch_unmuted_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已取消静音 %1$d 个会话"
+        },
+        {
+          "quantity": "other",
+          "value": "已取消静音 %1$d 个会话"
+        }
+      ]
+    },
+    {
+      "name": "delete_chats_confirm",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "确定删除所选 %1$d 个会话？"
+        },
+        {
+          "quantity": "other",
+          "value": "确定删除所选 %1$d 个会话？"
+        }
+      ]
+    },
+    {
+      "name": "group_member_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "群成员 %1$d 人"
+        },
+        {
+          "quantity": "other",
+          "value": "群成员 %1$d 人"
+        }
+      ]
+    },
+    {
+      "name": "group_selected_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已选 %1$d 个成员"
+        },
+        {
+          "quantity": "other",
+          "value": "已选 %1$d 个成员"
+        }
+      ]
+    },
+    {
+      "name": "read_all_archived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已读 %1$d 个会话(含全部归档)"
+        },
+        {
+          "quantity": "other",
+          "value": "已读 %1$d 个会话(含全部归档)"
+        }
+      ]
+    },
+    {
+      "name": "selected_chats_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已选 %1$d 个会话"
+        },
+        {
+          "quantity": "other",
+          "value": "已选 %1$d 个会话"
+        }
+      ]
+    },
+    {
+      "name": "selected_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "已选 %1$d 项"
+        },
+        {
+          "quantity": "other",
+          "value": "已选 %1$d 项"
+        }
+      ]
+    }
+  ]
+}

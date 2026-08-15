@@ -1,0 +1,87 @@
+# ============================================================================
+# .gitignore — Telegram for HarmonyOS
+# 开源前务必排除: 构建产物 / 签名密钥 / 本地凭证 / 个人调试 artifacts
+# ============================================================================
+
+# ---- 构建产物 ----
+**/build/
+**/.cxx/
+.hvigor/
+oh_modules/
+node_modules/
+**/oh_modules/
+**/.preview/
+
+# ---- Native 构建中间产物 (.o 目标文件, 内嵌本地构建路径, 禁止提交) ----
+entry/libs/**/obj/
+**/*.o
+**/*.o.d
+
+# ---- 打包输出 ----
+*.hap
+*.app
+*.har
+*.hsp
+entry/build/
+
+# ---- 签名与密钥 (绝对不可提交) ----
+signature/
+*.p12
+*.p7b
+*.cer
+*.pem
+*.key
+*.jks
+*.keystore
+*.csr
+*.pfx
+# 调试/发布签名配置 (若含密钥指纹)
+signingConfigs/
+
+# ---- 本地凭证 / API 密钥 ----
+ApiCredentials.ets
+**/ApiCredentials.ets
+*.credentials
+local.properties
+
+# ---- 协议/密钥原始导出 (含敏感材料) ----
+AuthKeyCreator.raw
+MTProtoClient.raw
+TLMethods.raw
+*.raw
+!README.raw
+
+# ---- 个人调试 / 临时 artifacts (根目录) ----
+/layout*.json
+/screenshot_*.jpeg
+/t[0-9]*.jpeg
+/test_*.jpeg
+/*.jpeg
+/commits.json
+/issues.json
+/prs.json
+/repo.json
+/tree.json
+
+# ---- IDE / 编辑器 ----
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# ---- 操作系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 日志 ----
+*.log
+logs/
+
+# ---- 本地工具/缓存目录 (不入库) ----
+.cache/
+.mimosa/
+Temp/
+__pycache__/
+*.pyc
+.codegenie/

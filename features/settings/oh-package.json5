@@ -1,0 +1,15 @@
+{
+  "name": "@tgoh/settings",
+  "version": "1.0.0",
+  "description": "tg-oh feature: 设置/资料/群组频道管理",
+  "main": "Index.ets",
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@tgoh/core": "file:../../commons/core",
+    "@tgoh/utils": "file:../../commons/utils",
+    "@tgoh/uicomponents": "file:../../commons/uicomponents",
+    // R64-V3: 音视频播放引擎模块 (InfoPanel 消费 MediaViewerSession/ViewerItem)
+    "@tgoh/video": "file:../../commons/video"
+  }
+}

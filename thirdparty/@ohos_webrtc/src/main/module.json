@@ -1,0 +1,43 @@
+{
+	"app": {
+		"bundleName": "com.archermind.webrtc",
+		"debug": true,
+		"versionCode": 1000000,
+		"versionName": "1.0.0",
+		"minAPIVersion": 50003015,
+		"targetAPIVersion": 50003015,
+		"apiReleaseType": "Release",
+		"compileSdkVersion": "5.0.3.135",
+		"compileSdkType": "HarmonyOS",
+		"appEnvironments": [],
+		"bundleType": "app",
+		"buildMode": "debug"
+	},
+	"module": {
+		"name": "ohos_webrtc",
+		"type": "har",
+		"deviceTypes": [
+			"default",
+			"tablet"
+		],
+		"requestPermissions": [
+			{
+				"name": "ohos.permission.INTERNET",
+				"reason": "$string:internet"
+			},
+			{
+				"name": "ohos.permission.CAMERA",
+				"reason": "$string:camera"
+			},
+			{
+				"name": "ohos.permission.MICROPHONE",
+				"reason": "$string:microphone"
+			}
+		],
+		"packageName": "@ohos/webrtc",
+		"installationFree": false,
+		"virtualMachine": "ark12.0.6.0",
+		"compileMode": "esmodule",
+		"dependencies": []
+	}
+}

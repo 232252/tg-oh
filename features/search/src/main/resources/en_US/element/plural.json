@@ -1,0 +1,17 @@
+{
+  "plural": [
+    {
+      "name": "search_show_all",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Showing all %1$d result"
+        },
+        {
+          "quantity": "other",
+          "value": "Showing all %1$d results"
+        }
+      ]
+    }
+  ]
+}

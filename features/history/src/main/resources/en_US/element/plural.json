@@ -1,0 +1,56 @@
+{
+  "plural": [
+    {
+      "name": "delete_messages_title",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Delete %1$d message?"
+        },
+        {
+          "quantity": "other",
+          "value": "Delete %1$d messages?"
+        }
+      ]
+    },
+    {
+      "name": "report_messages_confirm",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Report the selected %1$d message?"
+        },
+        {
+          "quantity": "other",
+          "value": "Report the selected %1$d messages?"
+        }
+      ]
+    },
+    {
+      "name": "search_results_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d result"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d results"
+        }
+      ]
+    },
+    {
+      "name": "unread_jump",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "↓ %1$d unread"
+        },
+        {
+          "quantity": "other",
+          "value": "↓ %1$d unread"
+        }
+      ]
+    }
+  ]
+}

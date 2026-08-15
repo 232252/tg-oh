@@ -1,0 +1,15 @@
+{
+  "name": "@tgoh/history",
+  "version": "1.0.0",
+  "description": "tg-oh feature: 消息渲染/媒体气泡/转发面板",
+  "main": "Index.ets",
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@tgoh/core": "file:../../commons/core",
+    "@tgoh/utils": "file:../../commons/utils",
+    "@tgoh/uicomponents": "file:../../commons/uicomponents",
+    // R64-V3: 音视频播放引擎模块 (气泡/播放条/共享媒体消费 MediaPlayer/MediaViewerSession/MediaContainer/CoverExtractor)
+    "@tgoh/video": "file:../../commons/video"
+  }
+}

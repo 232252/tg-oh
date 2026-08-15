@@ -1,0 +1,1192 @@
+{
+  "string": [
+    {
+      "name": "about_optional",
+      "value": "Description (optional)"
+    },
+    {
+      "name": "action_failed",
+      "value": "Action failed"
+    },
+    {
+      "name": "add",
+      "value": "Add"
+    },
+    {
+      "name": "add_by_link_hint",
+      "value": "Add by link (t.me/xxx or @xxx)"
+    },
+    {
+      "name": "add_contact",
+      "value": "Add contact"
+    },
+    {
+      "name": "add_failed",
+      "value": "Add failed"
+    },
+    {
+      "name": "add_to_contacts",
+      "value": "Add to contacts"
+    },
+    {
+      "name": "added_chat",
+      "value": "Added \"%1$s\""
+    },
+    {
+      "name": "added_to_folder",
+      "value": "Added to folder"
+    },
+    {
+      "name": "all",
+      "value": "All"
+    },
+    {
+      "name": "all_chats_header",
+      "value": "All chats"
+    },
+    {
+      "name": "already_contact",
+      "value": "Already a contact"
+    },
+    {
+      "name": "archive",
+      "value": "Archive"
+    },
+    {
+      "name": "archive_chats",
+      "value": "Archive chats"
+    },
+    {
+      "name": "archived",
+      "value": "Archived"
+    },
+    {
+      "name": "audio",
+      "value": "Audio"
+    },
+    {
+      "name": "avatar_set_failed",
+      "value": "Failed to set the photo"
+    },
+    {
+      "name": "back",
+      "value": "Back"
+    },
+    {
+      "name": "block",
+      "value": "Block"
+    },
+    {
+      "name": "block_confirm_msg",
+      "value": "Block %1$s? They will not be able to send you messages"
+    },
+    {
+      "name": "block_user",
+      "value": "Block user"
+    },
+    {
+      "name": "blocked",
+      "value": "Blocked"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "channel_about_hint",
+      "value": "Enter channel description"
+    },
+    {
+      "name": "channel_after_create_hint",
+      "value": "You can set a photo and description after creating the channel"
+    },
+    {
+      "name": "channel_create_failed",
+      "value": "Failed to create channel"
+    },
+    {
+      "name": "channel_created",
+      "value": "Channel created"
+    },
+    {
+      "name": "channel_created_link_failed",
+      "value": "Channel created, but setting the public link failed"
+    },
+    {
+      "name": "channel_info",
+      "value": "Channel info"
+    },
+    {
+      "name": "channel_name_hint",
+      "value": "Enter channel name"
+    },
+    {
+      "name": "channel_name_label",
+      "value": "Channel name"
+    },
+    {
+      "name": "channel_type_label",
+      "value": "Channel type"
+    },
+    {
+      "name": "chat_not_found",
+      "value": "Chat not found"
+    },
+    {
+      "name": "chatheader_link",
+      "value": "Link"
+    },
+    {
+      "name": "chatheader_typing",
+      "value": "Typing…"
+    },
+    {
+      "name": "clear",
+      "value": "Clear"
+    },
+    {
+      "name": "clear_btn",
+      "value": "Clear"
+    },
+    {
+      "name": "clear_chat_history",
+      "value": "Clear chat history"
+    },
+    {
+      "name": "clear_history_confirm",
+      "value": "Clear all messages in this chat? The chat itself will be kept"
+    },
+    {
+      "name": "clear_search_history",
+      "value": "Clear search history"
+    },
+    {
+      "name": "clear_search_history_confirm",
+      "value": "Clear all recent search history?"
+    },
+    {
+      "name": "close",
+      "value": "Close"
+    },
+    {
+      "name": "collapse_archived",
+      "value": "Collapse archived"
+    },
+    {
+      "name": "contact_added",
+      "value": "Contact added"
+    },
+    {
+      "name": "contact_edit_title",
+      "value": "Edit contact"
+    },
+    {
+      "name": "contact_save",
+      "value": "Save"
+    },
+    {
+      "name": "contact_saving",
+      "value": "Saving…"
+    },
+    {
+      "name": "contacts_load_failed",
+      "value": "Failed to load contacts"
+    },
+    {
+      "name": "contacts_load_failed_retry",
+      "value": "Failed to load contacts. Try again"
+    },
+    {
+      "name": "copy_failed",
+      "value": "Copy failed"
+    },
+    {
+      "name": "create",
+      "value": "Create"
+    },
+    {
+      "name": "create_channel",
+      "value": "Create channel"
+    },
+    {
+      "name": "create_failed",
+      "value": "Creation failed"
+    },
+    {
+      "name": "create_group",
+      "value": "Create group"
+    },
+    {
+      "name": "creating",
+      "value": "Creating…"
+    },
+    {
+      "name": "delete",
+      "value": "Delete"
+    },
+    {
+      "name": "delete_chat_confirm",
+      "value": "Delete this chat? Its message history will be cleared"
+    },
+    {
+      "name": "delete_chat_menu",
+      "value": "Delete chat"
+    },
+    {
+      "name": "delete_failed",
+      "value": "Failed to delete"
+    },
+    {
+      "name": "delete_folder",
+      "value": "Delete folder"
+    },
+    {
+      "name": "delete_folder_confirm",
+      "value": "Delete \"%1$s\"? Chats will not be deleted, they will just leave the folder"
+    },
+    {
+      "name": "deleted",
+      "value": "Deleted"
+    },
+    {
+      "name": "done",
+      "value": "Done"
+    },
+    {
+      "name": "draft_prefix",
+      "value": "Draft:"
+    },
+    {
+      "name": "duration_1h",
+      "value": "1 hour"
+    },
+    {
+      "name": "duration_2d",
+      "value": "2 days"
+    },
+    {
+      "name": "duration_30m",
+      "value": "30 minutes"
+    },
+    {
+      "name": "duration_3h",
+      "value": "3 hours"
+    },
+    {
+      "name": "duration_8h",
+      "value": "8 hours"
+    },
+    {
+      "name": "exclude_archived",
+      "value": "Exclude archived chats"
+    },
+    {
+      "name": "exclude_list_empty",
+      "value": "Exclude list cannot be empty: an empty list cannot clear the original exclude rules"
+    },
+    {
+      "name": "exclude_muted",
+      "value": "Exclude muted chats"
+    },
+    {
+      "name": "exclude_read",
+      "value": "Exclude read chats"
+    },
+    {
+      "name": "exclude_rules",
+      "value": "Exclude rules"
+    },
+    {
+      "name": "exit_select_mode",
+      "value": "Exit selection mode"
+    },
+    {
+      "name": "expand_archived",
+      "value": "Expand archived"
+    },
+    {
+      "name": "file",
+      "value": "File"
+    },
+    {
+      "name": "folder_created",
+      "value": "Folder created"
+    },
+    {
+      "name": "folder_icon",
+      "value": "Folder icon"
+    },
+    {
+      "name": "folder_icon_reset",
+      "value": "Reset to default icon"
+    },
+    {
+      "name": "folder_limit_reached",
+      "value": "Folder limit reached"
+    },
+    {
+      "name": "folder_name",
+      "value": "Folder name"
+    },
+    {
+      "name": "folder_name_required",
+      "value": "Enter a folder name"
+    },
+    {
+      "name": "folder_new",
+      "value": "＋ New"
+    },
+    {
+      "name": "folders_empty_hint",
+      "value": "No folders yet. Tap \"New\" in the top-right corner to create one"
+    },
+    {
+      "name": "folders_load_failed",
+      "value": "Failed to load folders. Try again later"
+    },
+    {
+      "name": "forever",
+      "value": "Forever"
+    },
+    {
+      "name": "gcs_countdown_dhm",
+      "value": "%1$d d %2$d hr %3$d min"
+    },
+    {
+      "name": "gcs_countdown_hm",
+      "value": "%1$d hr %2$d min"
+    },
+    {
+      "name": "gcs_countdown_ms",
+      "value": "%1$d min %2$d s"
+    },
+    {
+      "name": "gcs_countdown_preview",
+      "value": "Starts in %1$s (%2$s)"
+    },
+    {
+      "name": "gcs_countdown_s",
+      "value": "%1$d s"
+    },
+    {
+      "name": "gcs_date_time",
+      "value": "%1$d/%2$d %3$s"
+    },
+    {
+      "name": "gcs_live",
+      "value": "Live"
+    },
+    {
+      "name": "gcs_notify_members",
+      "value": "Notify members"
+    },
+    {
+      "name": "gcs_notify_members_desc",
+      "value": "Members will get a notification when the voice chat starts"
+    },
+    {
+      "name": "gcs_notify_off",
+      "value": "Start reminder disabled"
+    },
+    {
+      "name": "gcs_notify_on",
+      "value": "Start reminder enabled"
+    },
+    {
+      "name": "gcs_retry_later",
+      "value": "Please try again later"
+    },
+    {
+      "name": "gcs_schedule_failed",
+      "value": "Failed to schedule %1$s: %2$s"
+    },
+    {
+      "name": "gcs_schedule_title",
+      "value": "Schedule %1$s"
+    },
+    {
+      "name": "gcs_scheduled",
+      "value": "%1$s scheduled"
+    },
+    {
+      "name": "gcs_start_late",
+      "value": "The start time cannot be more than 8 days from now"
+    },
+    {
+      "name": "gcs_start_soon",
+      "value": "The start time must be at least 10 seconds from now"
+    },
+    {
+      "name": "gcs_starts_at",
+      "value": "Starts at %1$s"
+    },
+    {
+      "name": "gcs_starts_hint",
+      "value": "Will start at the selected time (%1$s). Members can join before it starts"
+    },
+    {
+      "name": "gcs_starts_suffix",
+      "value": "until start"
+    },
+    {
+      "name": "group_about_hint",
+      "value": "Enter a group description (optional)"
+    },
+    {
+      "name": "group_about_label",
+      "value": "Group description"
+    },
+    {
+      "name": "group_avatar_hint",
+      "value": "Tap to set a group photo (optional)"
+    },
+    {
+      "name": "group_avatar_set",
+      "value": "Group photo set"
+    },
+    {
+      "name": "group_create_failed",
+      "value": "Failed to create group"
+    },
+    {
+      "name": "group_created",
+      "value": "Group created"
+    },
+    {
+      "name": "group_created_desc_failed",
+      "value": "Group created, but saving the description failed"
+    },
+    {
+      "name": "group_created_hint",
+      "value": "Group created. You can set a photo and description"
+    },
+    {
+      "name": "group_created_skip_hint",
+      "value": "Group created. You can skip and go to the chat"
+    },
+    {
+      "name": "group_info",
+      "value": "Group info"
+    },
+    {
+      "name": "group_name_hint",
+      "value": "Enter group name"
+    },
+    {
+      "name": "group_name_label",
+      "value": "Group name"
+    },
+    {
+      "name": "group_schedule_voice",
+      "value": "Schedule a voice chat after creating"
+    },
+    {
+      "name": "group_schedule_voice_desc",
+      "value": "The voice chat will start automatically at the selected time after the group is created"
+    },
+    {
+      "name": "history_cleared",
+      "value": "Chat history cleared"
+    },
+    {
+      "name": "icon_set_failed",
+      "value": "Failed to set the icon"
+    },
+    {
+      "name": "include_list_empty",
+      "value": "Include list cannot be empty: an empty list cannot clear the original include rules"
+    },
+    {
+      "name": "invalid_link_format",
+      "value": "Invalid link format"
+    },
+    {
+      "name": "invite_link_label",
+      "value": "Invite link (tg://join?... or https://t.me/...)"
+    },
+    {
+      "name": "invite_link_paste",
+      "value": "Paste invite link"
+    },
+    {
+      "name": "invite_link_required",
+      "value": "Enter an invite link"
+    },
+    {
+      "name": "join_btn",
+      "value": "Join"
+    },
+    {
+      "name": "join_by_link",
+      "value": "Join by link"
+    },
+    {
+      "name": "join_group",
+      "value": "Join group"
+    },
+    {
+      "name": "leave_channel",
+      "value": "Leave channel"
+    },
+    {
+      "name": "leave_channel_confirm",
+      "value": "Leave this channel?"
+    },
+    {
+      "name": "leave_group",
+      "value": "Leave group"
+    },
+    {
+      "name": "leave_group_confirm",
+      "value": "Leave this group? You can rejoin later"
+    },
+    {
+      "name": "left_channel",
+      "value": "Left the channel"
+    },
+    {
+      "name": "left_group",
+      "value": "Left the group"
+    },
+    {
+      "name": "link_invalid",
+      "value": "Link is invalid or expired"
+    },
+    {
+      "name": "loading",
+      "value": "Loading…"
+    },
+    {
+      "name": "login_next",
+      "value": "Next"
+    },
+    {
+      "name": "manage_folders",
+      "value": "Manage folders"
+    },
+    {
+      "name": "mark_read_menu",
+      "value": "Mark as read"
+    },
+    {
+      "name": "mark_unread_menu",
+      "value": "Mark as unread"
+    },
+    {
+      "name": "marked_read",
+      "value": "Marked as read"
+    },
+    {
+      "name": "marked_unread",
+      "value": "Marked as unread"
+    },
+    {
+      "name": "me_prefix",
+      "value": "You: "
+    },
+    {
+      "name": "menu_copy_title",
+      "value": "Copy title"
+    },
+    {
+      "name": "move_down",
+      "value": "Move down"
+    },
+    {
+      "name": "move_to_folder",
+      "value": "Move to folder"
+    },
+    {
+      "name": "move_up",
+      "value": "Move up"
+    },
+    {
+      "name": "mute_duration_title",
+      "value": "Mute for"
+    },
+    {
+      "name": "muted",
+      "value": "Muted"
+    },
+    {
+      "name": "muted_for",
+      "value": "Muted for %1$s"
+    },
+    {
+      "name": "my_stories",
+      "value": "My Stories"
+    },
+    {
+      "name": "new_chat",
+      "value": "New"
+    },
+    {
+      "name": "no_archived_chats",
+      "value": "No archived chats"
+    },
+    {
+      "name": "no_chats",
+      "value": "No chats yet"
+    },
+    {
+      "name": "no_chats_hint",
+      "value": "Tap ✏️ in the top-right corner to start a new chat"
+    },
+    {
+      "name": "no_chats_hint2",
+      "value": "No chats yet. Load chats from the chat list first"
+    },
+    {
+      "name": "no_contacts",
+      "value": "No contacts yet"
+    },
+    {
+      "name": "no_folders_hint",
+      "value": "No folders yet. Create one in folder management"
+    },
+    {
+      "name": "no_matching_contacts",
+      "value": "No matching contacts"
+    },
+    {
+      "name": "notifications_enabled",
+      "value": "Notifications enabled"
+    },
+    {
+      "name": "offline",
+      "value": "offline"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "online",
+      "value": "online"
+    },
+    {
+      "name": "open_chat_failed",
+      "value": "Failed to open chat"
+    },
+    {
+      "name": "open_chat_internal_failed",
+      "value": "This chat cannot be opened in the app"
+    },
+    {
+      "name": "open_saved_failed",
+      "value": "Failed to open Saved Messages"
+    },
+    {
+      "name": "pin",
+      "value": "Pin"
+    },
+    {
+      "name": "pin_limit_unpin_hint",
+      "value": "Unpin other chats first"
+    },
+    {
+      "name": "pinned",
+      "value": "Pinned"
+    },
+    {
+      "name": "pinned_header",
+      "value": "Pinned"
+    },
+    {
+      "name": "placeholder_file",
+      "value": "[File]"
+    },
+    {
+      "name": "placeholder_image",
+      "value": "[Image]"
+    },
+    {
+      "name": "placeholder_media",
+      "value": "[Media]"
+    },
+    {
+      "name": "private_desc",
+      "value": "Only invited users can see it"
+    },
+    {
+      "name": "private_label",
+      "value": "Private"
+    },
+    {
+      "name": "public_desc",
+      "value": "Visible to everyone, with a link"
+    },
+    {
+      "name": "public_label",
+      "value": "Public"
+    },
+    {
+      "name": "public_link_check_failed",
+      "value": "Failed to check the public link. Try again"
+    },
+    {
+      "name": "public_link_hint",
+      "value": "5-32 characters: lowercase letters, digits or underscores"
+    },
+    {
+      "name": "public_link_invalid",
+      "value": "Invalid public link"
+    },
+    {
+      "name": "public_link_label",
+      "value": "Public link (t.me/username)"
+    },
+    {
+      "name": "public_link_requirements",
+      "value": "Public link must be 5-32 characters: lowercase letters, digits or underscores"
+    },
+    {
+      "name": "public_link_taken",
+      "value": "This public link is already taken. Choose another"
+    },
+    {
+      "name": "read_all",
+      "value": "Read all"
+    },
+    {
+      "name": "rename",
+      "value": "Rename"
+    },
+    {
+      "name": "rename_failed",
+      "value": "Failed to rename"
+    },
+    {
+      "name": "rename_new_name",
+      "value": "New name"
+    },
+    {
+      "name": "restricted",
+      "value": "Restricted"
+    },
+    {
+      "name": "ring_custom",
+      "value": "Custom"
+    },
+    {
+      "name": "ring_off",
+      "value": "Mute"
+    },
+    {
+      "name": "rule_excluded_tab",
+      "value": "Excluded chats"
+    },
+    {
+      "name": "rule_included_tab",
+      "value": "Included chats"
+    },
+    {
+      "name": "rules",
+      "value": "Rules"
+    },
+    {
+      "name": "rules_min_one",
+      "value": "Keep at least one rule"
+    },
+    {
+      "name": "rules_save_failed",
+      "value": "Failed to save rules"
+    },
+    {
+      "name": "rules_saved",
+      "value": "Rules saved"
+    },
+    {
+      "name": "rules_title",
+      "value": "Rules for \"%1$s\""
+    },
+    {
+      "name": "rules_unchanged",
+      "value": "Rules unchanged"
+    },
+    {
+      "name": "scan_unavailable",
+      "value": "Scan is temporarily unavailable"
+    },
+    {
+      "name": "scope_channel",
+      "value": "Channels"
+    },
+    {
+      "name": "scope_group",
+      "value": "Groups"
+    },
+    {
+      "name": "scope_private",
+      "value": "Private chats"
+    },
+    {
+      "name": "search_chats",
+      "value": "Search chats"
+    },
+    {
+      "name": "search_contacts",
+      "value": "Search contacts"
+    },
+    {
+      "name": "search_hint",
+      "value": "Search"
+    },
+    {
+      "name": "searching",
+      "value": "Searching…"
+    },
+    {
+      "name": "select_members",
+      "value": "Select members"
+    },
+    {
+      "name": "select_multiple_chats",
+      "value": "☑ Select multiple chats"
+    },
+    {
+      "name": "secret_chat",
+      "value": "Secret chat"
+    },
+    {
+      "name": "send_message",
+      "value": "Send message"
+    },
+    {
+      "name": "settings_folders",
+      "value": "Folders"
+    },
+    {
+      "name": "sort_failed",
+      "value": "Failed to sort"
+    },
+    {
+      "name": "stories_unread",
+      "value": "has unread stories"
+    },
+    {
+      "name": "story_list_empty",
+      "value": "No stories in this chat"
+    },
+    {
+      "name": "story_post",
+      "value": "Post"
+    },
+    {
+      "name": "story_post_desc",
+      "value": "Post a story"
+    },
+    {
+      "name": "time_day_ago",
+      "value": "%1$d days ago"
+    },
+    {
+      "name": "time_hour_ago",
+      "value": "%1$d hr ago"
+    },
+    {
+      "name": "time_just_now",
+      "value": "Just now"
+    },
+    {
+      "name": "time_min_ago",
+      "value": "%1$d min ago"
+    },
+    {
+      "name": "title_copied",
+      "value": "Title copied"
+    },
+    {
+      "name": "tomorrow",
+      "value": "Tomorrow"
+    },
+    {
+      "name": "unarchive",
+      "value": "Unarchive"
+    },
+    {
+      "name": "unarchived",
+      "value": "Unarchived"
+    },
+    {
+      "name": "unit_chat",
+      "value": "chats"
+    },
+    {
+      "name": "unit_items",
+      "value": "items"
+    },
+    {
+      "name": "unmute",
+      "value": "Unmute"
+    },
+    {
+      "name": "unpin",
+      "value": "Unpin"
+    },
+    {
+      "name": "unpinned",
+      "value": "Unpinned"
+    },
+    {
+      "name": "user_not_found",
+      "value": "User not found"
+    },
+    {
+      "name": "user_tgoh",
+      "value": "TGOH user"
+    },
+    {
+      "name": "verified",
+      "value": "Verified"
+    },
+    {
+      "name": "video",
+      "value": "Video"
+    },
+    {
+      "name": "view_profile",
+      "value": "View profile"
+    },
+    {
+      "name": "voice_chat_join",
+      "value": "Voice chat"
+    },
+    {
+      "name": "contacts_sort_name",
+      "value": "Sort by name"
+    },
+    {
+      "name": "contacts_sort_online",
+      "value": "Sort by online"
+    },
+    {
+      "name": "gcs_schedule_btn",
+      "value": "Schedule %1$s"
+    },
+    {
+      "name": "scan_qr",
+      "value": "Scan QR code"
+    },
+    {
+      "name": "contact_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "contact_first_name",
+      "value": "First name"
+    },
+    {
+      "name": "contact_last_name",
+      "value": "Last name"
+    },
+    {
+      "name": "contact_mutual_badge",
+      "value": "Mutual contact"
+    },
+    {
+      "name": "contact_phone_hint",
+      "value": "Phone number"
+    },
+    {
+      "name": "contact_require_name_phone",
+      "value": "Enter a name"
+    },
+    {
+      "name": "contact_save_failed",
+      "value": "Failed to save contact"
+    },
+    {
+      "name": "contact_saved",
+      "value": "Contact saved"
+    },
+    {
+      "name": "contact_share_phone",
+      "value": "Share my phone number"
+    },
+    {
+      "name": "contact_share_phone_hint",
+      "value": "After saving, the other person can see your phone number"
+    },
+    {
+      "name": "contacts_title",
+      "value": "Contacts"
+    },
+    {
+      "name": "new_channel",
+      "value": "New Channel"
+    },
+    {
+      "name": "new_group",
+      "value": "New Group"
+    },
+    {
+      "name": "notif_badge",
+      "value": "Unread badge"
+    },
+    {
+      "name": "notif_badge_desc",
+      "value": "Show the unread message count on the app icon"
+    },
+    {
+      "name": "notif_calls",
+      "value": "Call notifications"
+    },
+    {
+      "name": "notif_calls_desc",
+      "value": "Notify about incoming voice/video calls in the background"
+    },
+    {
+      "name": "notif_enable",
+      "value": "Enable notifications"
+    },
+    {
+      "name": "notif_events",
+      "value": "Event notifications"
+    },
+    {
+      "name": "notif_events_desc",
+      "value": "Notify about system events such as joining groups"
+    },
+    {
+      "name": "notif_exceptions",
+      "value": "Exceptions"
+    },
+    {
+      "name": "notif_messages",
+      "value": "Message notifications"
+    },
+    {
+      "name": "notif_messages_desc",
+      "value": "Show a system notification when new messages arrive"
+    },
+    {
+      "name": "notif_sound",
+      "value": "Sound"
+    },
+    {
+      "name": "notif_sound_desc",
+      "value": "Play a sound when notifications arrive"
+    },
+    {
+      "name": "saved_messages",
+      "value": "Saved Messages"
+    },
+    {
+      "name": "settings_search_advanced",
+      "value": "Advanced Settings Proxy Experimental Optimization"
+    },
+    {
+      "name": "settings_search_appearance",
+      "value": "Appearance Theme Dark Light Follow System"
+    },
+    {
+      "name": "settings_search_clear_recent",
+      "value": "Clear Recent Searches Search History Privacy Cleanup"
+    },
+    {
+      "name": "settings_search_downloads",
+      "value": "Downloads Download Path Tasks"
+    },
+    {
+      "name": "settings_search_edit_profile",
+      "value": "Edit Profile Name Avatar Username Bio"
+    },
+    {
+      "name": "settings_search_faq",
+      "value": "Telegram FAQ Help Common Questions"
+    },
+    {
+      "name": "settings_search_passcode",
+      "value": "Passcode Local Password Lock Unlock"
+    },
+    {
+      "name": "settings_search_premium",
+      "value": "Telegram Premium Subscribe Upgrade Advanced Features Member Perks Star"
+    },
+    {
+      "name": "settings_search_scale",
+      "value": "Interface Scale Zoom Display Font Size Follow System 0.85x 1.3x"
+    },
+    {
+      "name": "settings_search_stickers",
+      "value": "Stickers Sticker Packs"
+    },
+    {
+      "name": "settings_search_wallpapers",
+      "value": "Wallpapers Chat Backgrounds"
+    },
+    {
+      "name": "call_log_title",
+      "value": "Call log"
+    },
+    {
+      "name": "call_log_empty",
+      "value": "No calls yet"
+    },
+    {
+      "name": "call_log_load_failed",
+      "value": "Failed to load call history"
+    },
+    {
+      "name": "call_back",
+      "value": "Call back"
+    },
+    {
+      "name": "message_hint",
+      "value": "Message"
+    },
+    {
+      "name": "drop_chat_to_folder",
+      "value": "Drop a chat here to add it to this folder"
+    },
+    {
+      "name": "moved_to_all_chats",
+      "value": "Moved to All Chats"
+    },
+    {
+      "name": "folder_manage_links",
+      "value": "Manage invite links"
+    },
+    {
+      "name": "folder_link_manage",
+      "value": "Manage"
+    },
+    {
+      "name": "folder_links_loading",
+      "value": "Loading…"
+    },
+    {
+      "name": "folder_links_load_failed",
+      "value": "Failed to load invite links"
+    },
+    {
+      "name": "folder_links_retry",
+      "value": "Tap to retry"
+    },
+    {
+      "name": "folder_links_empty",
+      "value": "No invite links yet, create one via Share"
+    },
+    {
+      "name": "folder_links_back",
+      "value": "Back"
+    },
+    {
+      "name": "folder_links_deleting",
+      "value": "Deleting…"
+    },
+    {
+      "name": "folder_link_delete",
+      "value": "Delete link"
+    },
+    {
+      "name": "folder_link_delete_confirm",
+      "value": "Delete \"%1$s\"? This link will immediately stop working and cannot be restored."
+    },
+    {
+      "name": "folder_link_chats_suffix",
+      "value": " chats"
+    }
+  ]
+}

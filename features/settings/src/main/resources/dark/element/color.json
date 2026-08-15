@@ -1,0 +1,80 @@
+{
+  "color": [
+    {
+      "name": "empty_list_placeholder",
+      "value": "#5A6573"
+    },
+    {
+      "name": "pc_accent",
+      "value": "#5EB5F7"
+    },
+    {
+      "name": "pc_bg",
+      "value": "#0E1114"
+    },
+    {
+      "name": "pc_chat_bg_green_start",
+      "value": "#1A1D1B"
+    },
+    {
+      "name": "pc_chat_bg_purple_start",
+      "value": "#1D1C1F"
+    },
+    {
+      "name": "pc_chat_bg_start",
+      "value": "#16191D"
+    },
+    {
+      "name": "pc_divider",
+      "value": "#2A2F36"
+    },
+    {
+      "name": "pc_header",
+      "value": "#171A1F"
+    },
+    {
+      "name": "pc_hover",
+      "value": "#1F2329"
+    },
+    {
+      "name": "pc_input_bg",
+      "value": "#23272E"
+    },
+    {
+      "name": "pc_online",
+      "value": "#4CCB4C"
+    },
+    {
+      "name": "pc_overlay",
+      "value": "#8C000000"
+    },
+    {
+      "name": "pc_red",
+      "value": "#FF5C5C"
+    },
+    {
+      "name": "pc_selected_bg",
+      "value": "#E9EDF1"
+    },
+    {
+      "name": "pc_shadow",
+      "value": "#40000000"
+    },
+    {
+      "name": "pc_text",
+      "value": "#F0F2F5"
+    },
+    {
+      "name": "pc_text_hint",
+      "value": "#6E757D"
+    },
+    {
+      "name": "pc_text_secondary",
+      "value": "#A9B0B8"
+    },
+    {
+      "name": "pc_warning",
+      "value": "#C0C6CE"
+    }
+  ]
+}

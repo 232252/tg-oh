@@ -1,0 +1,612 @@
+{
+  "string": [
+    {
+      "name": "chats_title",
+      "value": "对话"
+    },
+    {
+      "name": "contacts_title",
+      "value": "联系人"
+    },
+    {
+      "name": "select_chat",
+      "value": "选择一个会话"
+    },
+    {
+      "name": "settings_title",
+      "value": "设置"
+    },
+    {
+      "name": "saved_messages",
+      "value": "收藏的消息"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "ok",
+      "value": "确定"
+    },
+    {
+      "name": "copy_failed",
+      "value": "复制失败"
+    },
+    {
+      "name": "offline",
+      "value": "离线"
+    },
+    {
+      "name": "online",
+      "value": "在线"
+    },
+    {
+      "name": "back",
+      "value": "返回"
+    },
+    {
+      "name": "typing",
+      "value": "正在输入..."
+    },
+    {
+      "name": "notif_enable",
+      "value": "启用通知"
+    },
+    {
+      "name": "notif_messages",
+      "value": "消息通知"
+    },
+    {
+      "name": "notif_messages_desc",
+      "value": "新消息到达时显示系统通知"
+    },
+    {
+      "name": "notif_sound",
+      "value": "声音"
+    },
+    {
+      "name": "notif_sound_desc",
+      "value": "通知到达时播放提示音"
+    },
+    {
+      "name": "notif_events",
+      "value": "事件通知"
+    },
+    {
+      "name": "notif_events_desc",
+      "value": "加群、入群等系统事件提醒"
+    },
+    {
+      "name": "notif_calls",
+      "value": "来电通知"
+    },
+    {
+      "name": "notif_calls_desc",
+      "value": "后台收到语音/视频来电时提醒"
+    },
+    {
+      "name": "notif_badge",
+      "value": "未读角标"
+    },
+    {
+      "name": "notif_badge_desc",
+      "value": "桌面图标显示未读消息数"
+    },
+    {
+      "name": "notif_exceptions",
+      "value": "例外"
+    },
+    {
+      "name": "settings_search_premium",
+      "value": "Telegram Premium 订阅 升级 高级功能 会员 特性 星标 Premium"
+    },
+    {
+      "name": "settings_search_clear_recent",
+      "value": "清空最近搜索 搜索历史 最近搜索 记录 隐私 清理 Clear Recent Searches"
+    },
+    {
+      "name": "settings_search_passcode",
+      "value": "密码锁 本地密码 锁定 解锁"
+    },
+    {
+      "name": "settings_search_downloads",
+      "value": "下载管理 下载 路径 任务"
+    },
+    {
+      "name": "settings_search_scale",
+      "value": "界面缩放 缩放 显示 字体 大小 跟随系统界面缩放 0.85x 1.3x"
+    },
+    {
+      "name": "settings_search_stickers",
+      "value": "贴纸管理 贴纸 表情包"
+    },
+    {
+      "name": "settings_search_wallpapers",
+      "value": "壁纸库 壁纸 聊天背景 背景"
+    },
+    {
+      "name": "settings_search_appearance",
+      "value": "外观 主题 深色 浅色 暗色 跟随系统"
+    },
+    {
+      "name": "settings_search_advanced",
+      "value": "高级设置 代理 实验性 优化"
+    },
+    {
+      "name": "settings_search_faq",
+      "value": "Telegram FAQ 帮助 常见问题"
+    },
+    {
+      "name": "settings_search_edit_profile",
+      "value": "编辑资料 资料 名字 头像 用户名 简介"
+    },
+    {
+      "name": "mute_duration_title",
+      "value": "静音时长"
+    },
+    {
+      "name": "a11y_more",
+      "value": "更多"
+    },
+    {
+      "name": "a11y_toggle_ext",
+      "value": "切换扩展栏"
+    },
+    {
+      "name": "a11y_toggle_info",
+      "value": "切换详情栏"
+    },
+    {
+      "name": "back_tip",
+      "value": "返回"
+    },
+    {
+      "name": "call_tip",
+      "value": "通话"
+    },
+    {
+      "name": "clear_history",
+      "value": "清空历史"
+    },
+    {
+      "name": "copy_link",
+      "value": "复制链接"
+    },
+    {
+      "name": "delete_chat_menu",
+      "value": "删除会话"
+    },
+    {
+      "name": "last_seen_hour",
+      "value": "%1$d 小时前上线"
+    },
+    {
+      "name": "last_seen_min",
+      "value": "%1$d 分钟前上线"
+    },
+    {
+      "name": "link_copied",
+      "value": "链接已复制"
+    },
+    {
+      "name": "mark_read",
+      "value": "标为已读"
+    },
+    {
+      "name": "mark_unread",
+      "value": "标为未读"
+    },
+    {
+      "name": "members_count",
+      "value": "%1$d 成员"
+    },
+    {
+      "name": "menu_copy_title",
+      "value": "复制标题"
+    },
+    {
+      "name": "pin_chat",
+      "value": "置顶会话"
+    },
+    {
+      "name": "saved_topics_tip",
+      "value": "子区"
+    },
+    {
+      "name": "search_messages",
+      "value": "搜索消息"
+    },
+    {
+      "name": "search_tip",
+      "value": "搜索"
+    },
+    {
+      "name": "subscribers_count",
+      "value": "%1$d 订阅者"
+    },
+    {
+      "name": "title_copied",
+      "value": "标题已复制"
+    },
+    {
+      "name": "typing_group",
+      "value": "%1$s 等%2$d人 正在输入…"
+    },
+    {
+      "name": "typing_single",
+      "value": "%1$s 正在输入…"
+    },
+    {
+      "name": "unmute",
+      "value": "取消静音"
+    },
+    {
+      "name": "view_info",
+      "value": "查看信息"
+    },
+    {
+      "name": "voice_chat_join",
+      "value": "语音聊天"
+    },
+    {
+      "name": "voice_chat_start",
+      "value": "开始语音聊天"
+    },
+    {
+      "name": "login_phone_title",
+      "value": "手机号登录"
+    },
+    {
+      "name": "login_code_sms",
+      "value": "验证码已发送到手机短信"
+    },
+    {
+      "name": "login_code_call",
+      "value": "将收到电话来电，请接听后输入最后几位数字"
+    },
+    {
+      "name": "login_code_missed_call",
+      "value": "将收到未接来电，请用号码最后两位作为验证码"
+    },
+    {
+      "name": "login_code_telegram_device",
+      "value": "验证码已发送到您的 Telegram 其他设备"
+    },
+    {
+      "name": "login_code_fragment",
+      "value": "验证码已发送到 Fragment 匿名号码"
+    },
+    {
+      "name": "login_code_sent_device",
+      "value": "验证码已发送到您的设备"
+    },
+    {
+      "name": "login_tos_agree",
+      "value": "登录即代表同意 Telegram 服务条款与隐私政策"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "隐私政策"
+    },
+    {
+      "name": "login_phone_invalid",
+      "value": "请输入正确的手机号"
+    },
+    {
+      "name": "login_phone_country_required",
+      "value": "请选择国家并输入手机号"
+    },
+    {
+      "name": "login_code_required",
+      "value": "请输入验证码"
+    },
+    {
+      "name": "login_password_required",
+      "value": "请输入两步验证密码"
+    },
+    {
+      "name": "login_name_required",
+      "value": "请输入名字"
+    },
+    {
+      "name": "login_timeout_hint",
+      "value": "连接超时\n当前: %1$s\n请确认代理软件已开启, 或连点 5 次 TGOH 图标打开连接设置"
+    },
+    {
+      "name": "login_unknown_error",
+      "value": "未知错误"
+    },
+    {
+      "name": "login_qr_fetch_failed",
+      "value": "获取二维码失败: %1$s\n请检查网络/代理后点击\"重新获取\""
+    },
+    {
+      "name": "login_connecting_server",
+      "value": "正在连接服务器…"
+    },
+    {
+      "name": "login_continue",
+      "value": "继续"
+    },
+    {
+      "name": "login",
+      "value": "登录"
+    },
+    {
+      "name": "verification_code",
+      "value": "验证码"
+    },
+    {
+      "name": "two_step_password",
+      "value": "两步验证密码"
+    },
+    {
+      "name": "register_new_number_hint",
+      "value": "这是新号码，请填写名字完成注册"
+    },
+    {
+      "name": "register_last_name_optional",
+      "value": "姓氏 (可选)"
+    },
+    {
+      "name": "register_done",
+      "value": "完成注册"
+    },
+    {
+      "name": "qr_scan_phone",
+      "value": "使用手机 Telegram 扫描二维码登录"
+    },
+    {
+      "name": "qr_expire_refresh",
+      "value": "二维码过期后会自动刷新，请用最新二维码扫码"
+    },
+    {
+      "name": "qr_refresh_btn",
+      "value": "刷新二维码"
+    },
+    {
+      "name": "login_by_phone_arrow",
+      "value": "用手机号登录 ›"
+    },
+    {
+      "name": "qr_fetching",
+      "value": "正在获取二维码…"
+    },
+    {
+      "name": "qr_fetch_failed",
+      "value": "二维码获取失败，请检查网络连接后重试"
+    },
+    {
+      "name": "qr_refetch_btn",
+      "value": "重新获取"
+    },
+    {
+      "name": "conn_settings",
+      "value": "连接设置"
+    },
+    {
+      "name": "third_party_disclaimer",
+      "value": "第三方客户端，与 Telegram 官方无关"
+    },
+    {
+      "name": "select_country",
+      "value": "选择国家"
+    },
+    {
+      "name": "search_country_hint",
+      "value": "搜索国家或区号"
+    },
+    {
+      "name": "qr_auto_refresh_30s",
+      "value": "二维码每 30 秒自动刷新，请用最新二维码扫码"
+    },
+    {
+      "name": "proxy_hint",
+      "value": "代理: %1$s:%2$d (%3$s)"
+    },
+    {
+      "name": "proxy_direct",
+      "value": "直连"
+    },
+    {
+      "name": "exit_failed",
+      "value": "退出失败"
+    },
+    {
+      "name": "conn_still_unavailable",
+      "value": "连接仍不可用，请检查网络或代理"
+    },
+    {
+      "name": "call_hung_up",
+      "value": "已挂断"
+    },
+    {
+      "name": "mic_permission_needed",
+      "value": "需要麦克风权限才能通话"
+    },
+    {
+      "name": "main_menu",
+      "value": "主菜单"
+    },
+    {
+      "name": "new_chat_menu",
+      "value": "新建聊天"
+    },
+    {
+      "name": "widen_window_shared",
+      "value": "请拉宽窗口以显示共享媒体"
+    },
+    {
+      "name": "saved_to_favorites",
+      "value": "已保存到收藏夹"
+    },
+    {
+      "name": "unmuted",
+      "value": "已取消静音"
+    },
+    {
+      "name": "marked_read_toast",
+      "value": "已标为已读"
+    },
+    {
+      "name": "marked_unread_toast",
+      "value": "已标为未读"
+    },
+    {
+      "name": "chat_no_messages",
+      "value": "该会话暂无消息"
+    },
+    {
+      "name": "archive_empty",
+      "value": "暂无归档会话"
+    },
+    {
+      "name": "archive_opened",
+      "value": "已打开归档"
+    },
+    {
+      "name": "archive_open_failed",
+      "value": "打开归档失败"
+    },
+    {
+      "name": "clear_chat_confirm",
+      "value": "确定清空「%1$s」的聊天记录？此操作不可撤销。"
+    },
+    {
+      "name": "chat_history_cleared",
+      "value": "已清空历史"
+    },
+    {
+      "name": "delete_chat_menu_confirm",
+      "value": "确定删除「%1$s」？"
+    },
+    {
+      "name": "drop_open_chat_first",
+      "value": "请先打开一个会话"
+    },
+    {
+      "name": "drop_type_unsupported",
+      "value": "暂不支持拖放该类型"
+    },
+    {
+      "name": "drop_failed",
+      "value": "拖放失败"
+    },
+    {
+      "name": "drop_sent",
+      "value": "已发送 %1$s"
+    },
+    {
+      "name": "drop_send_failed",
+      "value": "文件发送失败"
+    },
+    {
+      "name": "drop_release_to_send",
+      "value": "松开以发送文件"
+    },
+    {
+      "name": "proxy_suffix",
+      "value": " · 代理"
+    },
+    {
+      "name": "savedtopic_from_chat",
+      "value": "来自会话"
+    },
+    {
+      "name": "savedtopic_search_need_chat",
+      "value": "请先打开收藏夹会话再搜索"
+    },
+    {
+      "name": "savedtopic_no_messages",
+      "value": "该子区暂无消息"
+    },
+    {
+      "name": "savedtopic_delete",
+      "value": "删除子区"
+    },
+    {
+      "name": "savedtopic_clear_confirm",
+      "value": "确定清空子区「%1$s」的全部消息？此操作不可撤销。"
+    },
+    {
+      "name": "savedtopic_deleted",
+      "value": "子区已删除"
+    },
+    {
+      "name": "savedtopic_count",
+      "value": "子区 (%1$d)"
+    },
+    {
+      "name": "savedtopic_all",
+      "value": "全部已保存"
+    },
+    {
+      "name": "savedtopic_all_desc",
+      "value": "不按子区过滤，显示全部已保存消息"
+    },
+    {
+      "name": "saved_music",
+      "value": "保存的音乐"
+    },
+    {
+      "name": "saved_music_premium_desc",
+      "value": "「保存的音乐」是 Telegram Premium 专属功能（收藏夹内音乐标签页：音乐列表/播放/搜索）。当前版本尚未开放，可在设置中了解 Telegram Premium。"
+    },
+    {
+      "name": "premium_feature",
+      "value": "Telegram Premium 专属功能"
+    },
+    {
+      "name": "got_it",
+      "value": "知道了"
+    },
+    {
+      "name": "no_topics",
+      "value": "暂无子区"
+    },
+    {
+      "name": "night_mode",
+      "value": "夜间模式"
+    },
+    {
+      "name": "waiting_network",
+      "value": "等待网络…"
+    },
+    {
+      "name": "shared_open_link_failed",
+      "value": "无法打开链接"
+    },
+    {
+      "name": "retry",
+      "value": "重试"
+    },
+    {
+      "name": "tos_title",
+      "value": "服务条款"
+    },
+    {
+      "name": "please_wait",
+      "value": "请稍候…"
+    },
+    {
+      "name": "tos_accept",
+      "value": "同意并继续"
+    },
+    {
+      "name": "tos_decline",
+      "value": "拒绝"
+    },
+    {
+      "name": "all",
+      "value": "全部"
+    },
+    {
+      "name": "settings_folders",
+      "value": "文件夹"
+    },
+    {
+      "name": "manage_folders",
+      "value": "管理文件夹"
+    }
+  ]
+}

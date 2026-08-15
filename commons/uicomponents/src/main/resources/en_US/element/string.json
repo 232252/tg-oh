@@ -1,0 +1,1256 @@
+{
+  "string": [
+    {
+      "name": "lock_bio_retry_later",
+      "value": "Verification failed, please try again later"
+    },
+    {
+      "name": "lock_bio_title",
+      "value": "Unlock TGOH"
+    },
+    {
+      "name": "lock_bio_failed_hint",
+      "value": "Verification failed, please enter your password"
+    },
+    {
+      "name": "lock_bio_unavailable",
+      "value": "Biometric recognition unavailable"
+    },
+    {
+      "name": "lock_too_many_retry",
+      "value": "Too many incorrect attempts, please try again in %1$d seconds"
+    },
+    {
+      "name": "lock_locked_secs",
+      "value": "Too many incorrect attempts, locked for %1$d seconds"
+    },
+    {
+      "name": "lock_wrong_pin",
+      "value": "Incorrect password"
+    },
+    {
+      "name": "lock_logout_confirm",
+      "value": "Log out of the current account? You will need to sign in again."
+    },
+    {
+      "name": "lock_enter_pin_hint",
+      "value": "Enter your password"
+    },
+    {
+      "name": "lock_pin_placeholder",
+      "value": "Enter password"
+    },
+    {
+      "name": "lock_hide",
+      "value": "Hide"
+    },
+    {
+      "name": "lock_show",
+      "value": "Show"
+    },
+    {
+      "name": "lock_backspace",
+      "value": "Backspace"
+    },
+    {
+      "name": "lock_unlocking",
+      "value": "Unlocking…"
+    },
+    {
+      "name": "lock_unlock",
+      "value": "Unlock"
+    },
+    {
+      "name": "lock_face_unlock",
+      "value": "Tap to unlock with Face ID"
+    },
+    {
+      "name": "lock_finger_unlock",
+      "value": "Tap to unlock with fingerprint"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "premium_limit_hint",
+      "value": "Limit reached"
+    },
+    {
+      "name": "premium_limit_reached",
+      "value": "Limit reached (%1$d)"
+    },
+    {
+      "name": "premium_limit_upgrade_hint",
+      "value": "Upgrade to Telegram Premium to raise the limit to %1$d"
+    },
+    {
+      "name": "upgrade_premium",
+      "value": "Upgrade Premium"
+    },
+    {
+      "name": "logout_confirm",
+      "value": "Log out"
+    },
+    {
+      "name": "clear_btn",
+      "value": "Clear"
+    },
+    {
+      "name": "logout",
+      "value": "Log out"
+    },
+    {
+      "name": "avatar",
+      "value": "Avatar"
+    },
+    {
+      "name": "bot",
+      "value": "Bot"
+    },
+    {
+      "name": "buffering",
+      "value": "Buffering…"
+    },
+    {
+      "name": "call_accept_failed",
+      "value": "Could not accept the call"
+    },
+    {
+      "name": "call_answer",
+      "value": "Answer"
+    },
+    {
+      "name": "call_blur_off",
+      "value": "Disable background blur"
+    },
+    {
+      "name": "call_blur_on",
+      "value": "Enable background blur"
+    },
+    {
+      "name": "call_calling",
+      "value": "Calling…"
+    },
+    {
+      "name": "call_connecting",
+      "value": "Connecting…"
+    },
+    {
+      "name": "call_e2e_encrypted",
+      "value": "This call is end-to-end encrypted"
+    },
+    {
+      "name": "call_ended",
+      "value": "Call ended"
+    },
+    {
+      "name": "call_hangup",
+      "value": "Hang up"
+    },
+    {
+      "name": "call_incoming",
+      "value": "Incoming call…"
+    },
+    {
+      "name": "call_mute",
+      "value": "Mute"
+    },
+    {
+      "name": "call_noise_suppression",
+      "value": "Noise suppression"
+    },
+    {
+      "name": "call_noise_suppression_off",
+      "value": "Turn off noise suppression"
+    },
+    {
+      "name": "call_noise_suppression_on",
+      "value": "Turn on noise suppression"
+    },
+    {
+      "name": "call_redial",
+      "value": "Redial"
+    },
+    {
+      "name": "call_redial_failed",
+      "value": "Unable to call back right now"
+    },
+    {
+      "name": "call_speaker",
+      "value": "Speaker"
+    },
+    {
+      "name": "call_speaker_failed",
+      "value": "Failed to switch speaker"
+    },
+    {
+      "name": "call_switch_camera",
+      "value": "Switch camera"
+    },
+    {
+      "name": "call_switch_camera_failed",
+      "value": "Failed to switch camera"
+    },
+    {
+      "name": "call_unmute",
+      "value": "Unmute"
+    },
+    {
+      "name": "call_video_incoming",
+      "value": "📹 Incoming video call…"
+    },
+    {
+      "name": "call_video_off",
+      "value": "Turn camera off"
+    },
+    {
+      "name": "call_video_on",
+      "value": "Turn camera on"
+    },
+    {
+      "name": "call_video_talking",
+      "value": "📹 Video call · "
+    },
+    {
+      "name": "comment",
+      "value": "Comment"
+    },
+    {
+      "name": "contact_add_failed",
+      "value": "Unable to add this user"
+    },
+    {
+      "name": "contact_need_phone",
+      "value": "Enter a phone number"
+    },
+    {
+      "name": "contact_need_username",
+      "value": "Enter a username"
+    },
+    {
+      "name": "contact_not_on_tg",
+      "value": "This number is not on Telegram, please check and try again"
+    },
+    {
+      "name": "contact_not_private",
+      "value": "This username is a group or channel and cannot be added as a contact"
+    },
+    {
+      "name": "contact_phone_placeholder",
+      "value": "Phone number (with country code)"
+    },
+    {
+      "name": "contact_username_placeholder",
+      "value": "Enter username (e.g. @username)"
+    },
+    {
+      "name": "doc_need_download_save",
+      "value": "File is not downloaded, cannot save"
+    },
+    {
+      "name": "doc_need_download_saveas",
+      "value": "File is not downloaded, cannot save as"
+    },
+    {
+      "name": "doc_not_ready",
+      "value": "File is not ready yet, please download it first"
+    },
+    {
+      "name": "doc_pdf_need_download",
+      "value": "Cannot open PDF, please download it first"
+    },
+    {
+      "name": "doc_save_as",
+      "value": "Save as…"
+    },
+    {
+      "name": "forward_comment",
+      "value": "Add comment"
+    },
+    {
+      "name": "forward_comment_add",
+      "value": "➕ Comment"
+    },
+    {
+      "name": "forward_comment_edit",
+      "value": "✎ Comment"
+    },
+    {
+      "name": "forward_comment_failed",
+      "value": "Failed to send comment"
+    },
+    {
+      "name": "forward_comment_hint",
+      "value": "Add a comment…"
+    },
+    {
+      "name": "forward_crosschat_unavail",
+      "value": "Cross-chat forward: hiding the sender / removing media captions is unavailable"
+    },
+    {
+      "name": "forward_done",
+      "value": "Forwarded to %1$d chats"
+    },
+    {
+      "name": "forward_failed",
+      "value": "Forward failed"
+    },
+    {
+      "name": "forward_hide_sender",
+      "value": "Hide sender name"
+    },
+    {
+      "name": "forward_icon",
+      "value": "↪ Forward"
+    },
+    {
+      "name": "forward_need_target",
+      "value": "Select a chat to forward to"
+    },
+    {
+      "name": "forward_no_msg",
+      "value": "Forward failed: no message"
+    },
+    {
+      "name": "forward_remove_caption",
+      "value": "Remove media caption"
+    },
+    {
+      "name": "forward_to_n",
+      "value": "Forward to %1$d chats"
+    },
+    {
+      "name": "groupcall_rec_notice",
+      "value": "Content may be recorded"
+    },
+    {
+      "name": "groupcall_rec_rtmp_push",
+      "value": "Streaming from the host side is deferred: please use an external tool such as OBS to stream (the client does not implement a streamer)"
+    },
+    {
+      "name": "groupcall_rec_rtmp_unavail",
+      "value": "Server-side recording is only available for video chats; RTMP live streams are not recorded"
+    },
+    {
+      "name": "groupcall_recording",
+      "value": "Recording %1$s"
+    },
+    {
+      "name": "note_cleared",
+      "value": "Note cleared"
+    },
+    {
+      "name": "note_saved",
+      "value": "Note saved"
+    },
+    {
+      "name": "note_too_long",
+      "value": "Note is too long (max %1$d characters)"
+    },
+    {
+      "name": "photo_close_editor",
+      "value": "Close editor"
+    },
+    {
+      "name": "photo_decode_failed",
+      "value": "Failed to decode image"
+    },
+    {
+      "name": "photo_edit_failed",
+      "value": "Edit failed"
+    },
+    {
+      "name": "photo_edit_title",
+      "value": "Edit image"
+    },
+    {
+      "name": "photo_rotate_90",
+      "value": "Rotate 90°"
+    },
+    {
+      "name": "photo_rotate_failed",
+      "value": "Rotate failed"
+    },
+    {
+      "name": "photo_selection_small",
+      "value": "Selection is too small"
+    },
+    {
+      "name": "pip",
+      "value": "Picture in picture"
+    },
+    {
+      "name": "play_pause",
+      "value": "Play/Pause"
+    },
+    {
+      "name": "profile_add_note",
+      "value": "Add note"
+    },
+    {
+      "name": "profile_block_confirm",
+      "value": "Block"
+    },
+    {
+      "name": "profile_block_confirm_msg",
+      "value": "After blocking, this user will no longer be able to contact you. Block them?"
+    },
+    {
+      "name": "profile_block_title",
+      "value": "Block user"
+    },
+    {
+      "name": "profile_blocked",
+      "value": "User blocked"
+    },
+    {
+      "name": "profile_blocked_badge",
+      "value": "Blocked"
+    },
+    {
+      "name": "profile_call",
+      "value": "📞 Call"
+    },
+    {
+      "name": "profile_common_groups",
+      "value": "Mutual groups"
+    },
+    {
+      "name": "profile_contact_removed",
+      "value": "Removed from contacts"
+    },
+    {
+      "name": "profile_edit_note",
+      "value": "Edit note"
+    },
+    {
+      "name": "profile_mutual_contact",
+      "value": "Mutual contact"
+    },
+    {
+      "name": "profile_need_mic",
+      "value": "Microphone permission is required to make calls"
+    },
+    {
+      "name": "profile_no_common_groups",
+      "value": "No mutual groups"
+    },
+    {
+      "name": "profile_note_hint",
+      "value": "Enter a note…"
+    },
+    {
+      "name": "profile_remove_contact",
+      "value": "Remove from contacts"
+    },
+    {
+      "name": "profile_remove_contact_msg",
+      "value": "Remove this user from your contacts?"
+    },
+    {
+      "name": "profile_remove_contact_title",
+      "value": "Remove contact"
+    },
+    {
+      "name": "profile_report",
+      "value": "⚠ Report"
+    },
+    {
+      "name": "profile_stop_bot",
+      "value": "⏹ Stop bot"
+    },
+    {
+      "name": "profile_unblock",
+      "value": "Unblock"
+    },
+    {
+      "name": "profile_unblocked",
+      "value": "User unblocked"
+    },
+    {
+      "name": "report_photo",
+      "value": "Report photo"
+    },
+    {
+      "name": "report_reason_copyright",
+      "value": "Copyright"
+    },
+    {
+      "name": "report_reason_porn",
+      "value": "Pornographic content"
+    },
+    {
+      "name": "report_reason_spam",
+      "value": "Spam"
+    },
+    {
+      "name": "report_reason_title",
+      "value": "Choose reason for reporting"
+    },
+    {
+      "name": "report_reason_violence",
+      "value": "Violence"
+    },
+    {
+      "name": "report_text_hint_optional",
+      "value": "Describe the reason (optional)..."
+    },
+    {
+      "name": "reported",
+      "value": "Reported"
+    },
+    {
+      "name": "saved_to",
+      "value": "Saved to "
+    },
+    {
+      "name": "schedule_cancel",
+      "value": "Cancel scheduled send"
+    },
+    {
+      "name": "schedule_in_1h",
+      "value": "In 1 hour"
+    },
+    {
+      "name": "schedule_in_2h",
+      "value": "In 2 hours"
+    },
+    {
+      "name": "schedule_in_30m",
+      "value": "In 30 minutes"
+    },
+    {
+      "name": "schedule_label_prefix",
+      "value": "Scheduled · "
+    },
+    {
+      "name": "schedule_tomorrow_now",
+      "value": "Tomorrow at this time"
+    },
+    {
+      "name": "search_chat_hint",
+      "value": "Search chats"
+    },
+    {
+      "name": "share_done",
+      "value": "Shared"
+    },
+    {
+      "name": "share_file_done",
+      "value": "File shared"
+    },
+    {
+      "name": "share_file_failed",
+      "value": "Failed to share file"
+    },
+    {
+      "name": "share_to",
+      "value": "Share to..."
+    },
+    {
+      "name": "story_auto_next",
+      "value": "Automatically skip to the next"
+    },
+    {
+      "name": "story_caption_hint",
+      "value": "Write something…"
+    },
+    {
+      "name": "story_close_friends",
+      "value": "Close friends only"
+    },
+    {
+      "name": "story_contacts_empty",
+      "value": "No contacts"
+    },
+    {
+      "name": "story_contacts_no_match",
+      "value": "No matching contacts"
+    },
+    {
+      "name": "story_everyone",
+      "value": "Everyone"
+    },
+    {
+      "name": "story_forward",
+      "value": "Forward"
+    },
+    {
+      "name": "story_forwarded",
+      "value": "Forwarded"
+    },
+    {
+      "name": "story_need_media",
+      "value": "Select a photo or video first"
+    },
+    {
+      "name": "story_need_users",
+      "value": "Please select at least one contact"
+    },
+    {
+      "name": "story_pick_hint",
+      "value": "Choose a photo or video to publish as a story"
+    },
+    {
+      "name": "story_pick_photo",
+      "value": "Choose photo"
+    },
+    {
+      "name": "story_pick_photo_failed",
+      "value": "Failed to choose photo"
+    },
+    {
+      "name": "story_pick_video",
+      "value": "Choose video"
+    },
+    {
+      "name": "story_pick_video_failed",
+      "value": "Failed to choose video"
+    },
+    {
+      "name": "story_pin_profile",
+      "value": "Pin to profile"
+    },
+    {
+      "name": "story_pinned",
+      "value": "Pinned to profile"
+    },
+    {
+      "name": "story_post_failed",
+      "value": "Failed to publish, please try again"
+    },
+    {
+      "name": "story_post_failed_active_limit",
+      "value": "Posting failed: too many active stories"
+    },
+    {
+      "name": "story_post_failed_boost",
+      "value": "Posting failed: the chat needs more boosts"
+    },
+    {
+      "name": "story_post_failed_live",
+      "value": "Posting failed: a live story is active"
+    },
+    {
+      "name": "story_post_failed_monthly",
+      "value": "Posting failed: monthly story limit reached"
+    },
+    {
+      "name": "story_post_failed_premium",
+      "value": "Posting failed: Telegram Premium required"
+    },
+    {
+      "name": "story_post_failed_weekly",
+      "value": "Posting failed: weekly story limit reached"
+    },
+    {
+      "name": "story_post_timeout",
+      "value": "Posting timed out, please try again"
+    },
+    {
+      "name": "story_posted",
+      "value": "Story published"
+    },
+    {
+      "name": "story_posting",
+      "value": "Publishing…"
+    },
+    {
+      "name": "story_read_photo_failed",
+      "value": "Unable to read the selected photo"
+    },
+    {
+      "name": "story_read_video_failed",
+      "value": "Unable to read the selected video"
+    },
+    {
+      "name": "story_retry",
+      "value": "Retry"
+    },
+    {
+      "name": "story_unpin_profile",
+      "value": "Unpin from profile"
+    },
+    {
+      "name": "story_unpinned",
+      "value": "Unpinned from profile"
+    },
+    {
+      "name": "story_unsupported",
+      "value": "Unsupported story"
+    },
+    {
+      "name": "story_video_load_failed",
+      "value": "Failed to load video"
+    },
+    {
+      "name": "story_viewers_empty",
+      "value": "No viewers yet"
+    },
+    {
+      "name": "story_viewers_kind_forward",
+      "value": "Forwarded"
+    },
+    {
+      "name": "story_viewers_kind_repost",
+      "value": "Reposted"
+    },
+    {
+      "name": "story_viewers_load_failed",
+      "value": "Failed to load viewers"
+    },
+    {
+      "name": "story_viewers_load_more_failed",
+      "value": "Failed to load more viewers"
+    },
+    {
+      "name": "story_viewers_loading",
+      "value": "Loading…"
+    },
+    {
+      "name": "story_viewers_retry",
+      "value": "Retry"
+    },
+    {
+      "name": "story_viewers_title",
+      "value": "Viewers"
+    },
+    {
+      "name": "story_viewers_unknown_name",
+      "value": "Unknown user"
+    },
+    {
+      "name": "story_visibility",
+      "value": "Visibility:"
+    },
+    {
+      "name": "story_delete",
+      "value": "Delete my story"
+    },
+    {
+      "name": "story_delete_confirm_title",
+      "value": "Delete story"
+    },
+    {
+      "name": "story_delete_confirm_message",
+      "value": "The story will be removed from your profile and from all contacts' views. This cannot be undone."
+    },
+    {
+      "name": "story_deleted",
+      "value": "Story deleted"
+    },
+    {
+      "name": "story_delete_failed",
+      "value": "Failed to delete the story. Please try again."
+    },
+    {
+      "name": "story_edit",
+      "value": "Edit caption"
+    },
+    {
+      "name": "story_edit_caption_title",
+      "value": "Edit caption"
+    },
+    {
+      "name": "story_edit_submit",
+      "value": "Save"
+    },
+    {
+      "name": "story_edit_saved",
+      "value": "Saved"
+    },
+    {
+      "name": "story_edit_failed",
+      "value": "Failed to save. Please try again."
+    },
+    {
+      "name": "tag_add_failed",
+      "value": "Failed to add tag"
+    },
+    {
+      "name": "tag_add_to_saved",
+      "value": "Add to Saved tags"
+    },
+    {
+      "name": "tag_added",
+      "value": "Tag added"
+    },
+    {
+      "name": "tag_create_failed",
+      "value": "Failed to create tag"
+    },
+    {
+      "name": "tag_created",
+      "value": "Tag created"
+    },
+    {
+      "name": "tag_name_hint",
+      "value": "Tag name (≤12 characters)"
+    },
+    {
+      "name": "tag_none_premium",
+      "value": "No tags yet (tags are a Premium feature)"
+    },
+    {
+      "name": "tag_placeholder",
+      "value": "#tag"
+    },
+    {
+      "name": "viewer_copied_image",
+      "value": "Image copied"
+    },
+    {
+      "name": "viewer_copied_video_frame",
+      "value": "Video frame copied"
+    },
+    {
+      "name": "viewer_msg_update_failed",
+      "value": "Failed to update message"
+    },
+    {
+      "name": "viewer_msg_updated",
+      "value": "Message updated"
+    },
+    {
+      "name": "viewer_next",
+      "value": "Next"
+    },
+    {
+      "name": "viewer_prev",
+      "value": "Previous"
+    },
+    {
+      "name": "viewer_thumb_no_edit",
+      "value": "Thumbnail cannot be edited"
+    },
+    {
+      "name": "viewer_thumb_suffix",
+      "value": "Thumbnail"
+    },
+    {
+      "name": "viewer_video_frame_copy_ns",
+      "value": "Video frame copying is not supported yet"
+    },
+    {
+      "name": "zoom_in",
+      "value": "Zoom in"
+    },
+    {
+      "name": "zoom_out",
+      "value": "Zoom out"
+    },
+    {
+      "name": "photo_ratio_free",
+      "value": "Free"
+    },
+    {
+      "name": "a11y_more",
+      "value": "More"
+    },
+    {
+      "name": "action_failed",
+      "value": "Action failed"
+    },
+    {
+      "name": "add",
+      "value": "Add"
+    },
+    {
+      "name": "add_contact",
+      "value": "Add contact"
+    },
+    {
+      "name": "add_failed",
+      "value": "Add failed"
+    },
+    {
+      "name": "add_to_contacts",
+      "value": "Add to contacts"
+    },
+    {
+      "name": "adding",
+      "value": "Adding…"
+    },
+    {
+      "name": "audio",
+      "value": "Audio"
+    },
+    {
+      "name": "back",
+      "value": "Back"
+    },
+    {
+      "name": "call_start_failed",
+      "value": "Failed to start the call"
+    },
+    {
+      "name": "cancel_download",
+      "value": "Cancel download"
+    },
+    {
+      "name": "chatheader_copied",
+      "value": "Copied"
+    },
+    {
+      "name": "chatheader_seen_hour_ago",
+      "value": "last seen hours ago"
+    },
+    {
+      "name": "chatheader_seen_min_ago",
+      "value": "last seen minutes ago"
+    },
+    {
+      "name": "click_to_reveal",
+      "value": "Click to reveal"
+    },
+    {
+      "name": "close",
+      "value": "Close"
+    },
+    {
+      "name": "collapse",
+      "value": "Collapse"
+    },
+    {
+      "name": "confirm",
+      "value": "Confirm"
+    },
+    {
+      "name": "contact_added",
+      "value": "Contact added"
+    },
+    {
+      "name": "contact_first_name",
+      "value": "First name"
+    },
+    {
+      "name": "contact_last_name",
+      "value": "Last name"
+    },
+    {
+      "name": "contact_phone_hint",
+      "value": "Phone number"
+    },
+    {
+      "name": "contact_save",
+      "value": "Save"
+    },
+    {
+      "name": "copy",
+      "value": "Copy"
+    },
+    {
+      "name": "copy_failed",
+      "value": "Copy failed"
+    },
+    {
+      "name": "create",
+      "value": "Create"
+    },
+    {
+      "name": "delete",
+      "value": "Delete"
+    },
+    {
+      "name": "delete_failed",
+      "value": "Failed to delete"
+    },
+    {
+      "name": "delete_local_btn",
+      "value": "Delete for me"
+    },
+    {
+      "name": "delete_msg_confirm",
+      "value": "\"Delete for everyone\" will remove the message for all members; \"Delete for me\" only affects your device"
+    },
+    {
+      "name": "delete_msg_title",
+      "value": "Delete message"
+    },
+    {
+      "name": "download",
+      "value": "Download"
+    },
+    {
+      "name": "download_failed",
+      "value": "Download failed"
+    },
+    {
+      "name": "download_original",
+      "value": "Download original"
+    },
+    {
+      "name": "edit",
+      "value": "Edit"
+    },
+    {
+      "name": "export_retry",
+      "value": "Retry"
+    },
+    {
+      "name": "forward_to",
+      "value": "Forward to..."
+    },
+    {
+      "name": "load_fail",
+      "value": "Loading failed"
+    },
+    {
+      "name": "loading",
+      "value": "Loading…"
+    },
+    {
+      "name": "more_ellipsis",
+      "value": "More…"
+    },
+    {
+      "name": "offline",
+      "value": "offline"
+    },
+    {
+      "name": "online",
+      "value": "online"
+    },
+    {
+      "name": "open_btn",
+      "value": "Open"
+    },
+    {
+      "name": "open_chat_failed",
+      "value": "Failed to open chat"
+    },
+    {
+      "name": "reaction",
+      "value": "Reaction"
+    },
+    {
+      "name": "remove",
+      "value": "Remove"
+    },
+    {
+      "name": "report",
+      "value": "Report"
+    },
+    {
+      "name": "report_failed",
+      "value": "Failed to report"
+    },
+    {
+      "name": "report_text_hint",
+      "value": "Describe the reason…"
+    },
+    {
+      "name": "report_text_required",
+      "value": "Enter additional details"
+    },
+    {
+      "name": "report_text_submit",
+      "value": "Submit"
+    },
+    {
+      "name": "report_text_title",
+      "value": "Report details"
+    },
+    {
+      "name": "revoke_btn",
+      "value": "Delete for everyone"
+    },
+    {
+      "name": "revoke_failed",
+      "value": "Failed to delete for everyone. The message may be too old or you lack permission"
+    },
+    {
+      "name": "ring_off",
+      "value": "Mute"
+    },
+    {
+      "name": "rotate",
+      "value": "Rotate"
+    },
+    {
+      "name": "save_failed_short",
+      "value": "Failed to save"
+    },
+    {
+      "name": "schedule_custom",
+      "value": "Custom time"
+    },
+    {
+      "name": "schedule_future_only",
+      "value": "Please pick a time in the future"
+    },
+    {
+      "name": "schedule_send",
+      "value": "Schedule message"
+    },
+    {
+      "name": "schedule_silent",
+      "value": "Send silently"
+    },
+    {
+      "name": "search_hint",
+      "value": "Search"
+    },
+    {
+      "name": "searching",
+      "value": "Searching…"
+    },
+    {
+      "name": "send_message",
+      "value": "Send message"
+    },
+    {
+      "name": "sending",
+      "value": "Sending…"
+    },
+    {
+      "name": "share",
+      "value": "Share"
+    },
+    {
+      "name": "share_failed",
+      "value": "Share failed"
+    },
+    {
+      "name": "shared_delete_no_ctx",
+      "value": "Cannot delete: message context missing"
+    },
+    {
+      "name": "story_post",
+      "value": "Post"
+    },
+    {
+      "name": "story_post_desc",
+      "value": "Post a story"
+    },
+    {
+      "name": "time_day_ago",
+      "value": "%1$d days ago"
+    },
+    {
+      "name": "time_hour_ago",
+      "value": "%1$d hr ago"
+    },
+    {
+      "name": "time_just_now",
+      "value": "Just now"
+    },
+    {
+      "name": "time_min_ago",
+      "value": "%1$d min ago"
+    },
+    {
+      "name": "today",
+      "value": "Today"
+    },
+    {
+      "name": "tomorrow",
+      "value": "Tomorrow"
+    },
+    {
+      "name": "unit_day",
+      "value": "days"
+    },
+    {
+      "name": "unit_month",
+      "value": "months"
+    },
+    {
+      "name": "unknown_user",
+      "value": "Unknown user"
+    },
+    {
+      "name": "user_not_found",
+      "value": "User not found"
+    },
+    {
+      "name": "username",
+      "value": "Username"
+    },
+    {
+      "name": "video",
+      "value": "Video"
+    },
+    {
+      "name": "video_play_failed",
+      "value": "Video playback failed"
+    },
+    {
+      "name": "video_unsupported_webm",
+      "value": "This device can't play WebM"
+    },
+    {
+      "name": "video_unsupported_container",
+      "value": "Unsupported video format"
+    },
+    {
+      "name": "video_unsupported_opus",
+      "value": "This audio codec isn't supported"
+    },
+    {
+      "name": "video_play_timeout",
+      "value": "Player timed out, tap retry"
+    },
+    {
+      "name": "open_with_other_app",
+      "value": "Open with another app"
+    },
+    {
+      "name": "video_duration_loading",
+      "value": "Loading duration…"
+    },
+    {
+      "name": "voice_speed",
+      "value": "Playback speed"
+    },
+    {
+      "name": "story_selected_users",
+      "value": "Selected users"
+    },
+    {
+      "name": "story_choose_users",
+      "value": "Choose contacts"
+    },
+    {
+      "name": "story_users_selected",
+      "value": "Selected: %1$d"
+    },
+    {
+      "name": "story_contacts_failed",
+      "value": "Failed to load contacts"
+    },
+    {
+      "name": "story_choose_retry",
+      "value": "Retry"
+    },
+    {
+      "name": "copy_link",
+      "value": "Copy link"
+    },
+    {
+      "name": "link_copied",
+      "value": "Link copied"
+    },
+    {
+      "name": "story_share_private_only",
+      "value": "Only public stories can be shared"
+    },
+    {
+      "name": "video_stream_fallback",
+      "value": "Network is slow, downloading to play"
+    },
+    {
+      "name": "viewer_surface_timeout",
+      "value": "Cannot create playback surface, please retry"
+    },
+    {
+      "name": "video_download_failed",
+      "value": "Video download failed"
+    },
+    {
+      "name": "media_viewer_file_unavailable",
+      "value": "File unavailable"
+    }
+  ]
+}

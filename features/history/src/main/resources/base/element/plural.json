@@ -1,0 +1,56 @@
+{
+  "plural": [
+    {
+      "name": "delete_messages_title",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "删除 %1$d 条消息？"
+        },
+        {
+          "quantity": "other",
+          "value": "删除 %1$d 条消息？"
+        }
+      ]
+    },
+    {
+      "name": "report_messages_confirm",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "举报所选 %1$d 条消息？"
+        },
+        {
+          "quantity": "other",
+          "value": "举报所选 %1$d 条消息？"
+        }
+      ]
+    },
+    {
+      "name": "search_results_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "找到 %1$d 条结果"
+        },
+        {
+          "quantity": "other",
+          "value": "找到 %1$d 条结果"
+        }
+      ]
+    },
+    {
+      "name": "unread_jump",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "↓ %1$d 条未读"
+        },
+        {
+          "quantity": "other",
+          "value": "↓ %1$d 条未读"
+        }
+      ]
+    }
+  ]
+}

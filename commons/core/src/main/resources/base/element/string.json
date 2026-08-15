@@ -1,0 +1,1108 @@
+{
+  "string": [
+    {
+      "name": "added_prefix",
+      "value": "已添加: "
+    },
+    {
+      "name": "adding_chat_folder",
+      "value": "正在添加聊天文件夹…"
+    },
+    {
+      "name": "adding_sticker_set",
+      "value": "正在添加贴纸集…"
+    },
+    {
+      "name": "adding_sticker_set_emoji",
+      "value": "正在添加表情集…"
+    },
+    {
+      "name": "animated_sticker",
+      "value": "动态贴纸"
+    },
+    {
+      "name": "auth_chat_gone",
+      "value": "会话不存在"
+    },
+    {
+      "name": "auth_code_expired",
+      "value": "验证码已过期, 请重新获取"
+    },
+    {
+      "name": "auth_code_invalid",
+      "value": "验证码错误"
+    },
+    {
+      "name": "auth_password_wrong",
+      "value": "两步验证密码错误"
+    },
+    {
+      "name": "auth_phone_invalid",
+      "value": "手机号格式不正确"
+    },
+    {
+      "name": "auth_session_expired",
+      "value": "账号已失效, 请重新登录"
+    },
+    {
+      "name": "auth_username_invalid",
+      "value": "用户名不合法"
+    },
+    {
+      "name": "auth_username_not_found",
+      "value": "用户名不存在"
+    },
+    {
+      "name": "auth_username_taken",
+      "value": "用户名已被占用"
+    },
+    {
+      "name": "call_accept_failed",
+      "value": "接听失败"
+    },
+    {
+      "name": "call_answer",
+      "value": "接听"
+    },
+    {
+      "name": "call_decline",
+      "value": "拒绝"
+    },
+    {
+      "name": "call_failed",
+      "value": "通话失败"
+    },
+    {
+      "name": "call_media_silent",
+      "value": "媒体连接失败，通话可能无声"
+    },
+    {
+      "name": "call_network_lost",
+      "value": "网络已断开"
+    },
+    {
+      "name": "call_network_reconnect_failed",
+      "value": "网络已恢复，通话可能中断，请重新发起"
+    },
+    {
+      "name": "call_pip_hangup",
+      "value": "用户从 PiP 挂断"
+    },
+    {
+      "name": "call_reaction",
+      "value": "反应"
+    },
+    {
+      "name": "call_rejected",
+      "value": "已拒绝"
+    },
+    {
+      "name": "call_ring_timeout",
+      "value": "未接听"
+    },
+    {
+      "name": "call_screen_share_unsupported",
+      "value": "当前设备不支持屏幕共享"
+    },
+    {
+      "name": "call_unsupported",
+      "value": "当前设备不支持通话"
+    },
+    {
+      "name": "chat_folder_added",
+      "value": "聊天文件夹已添加"
+    },
+    {
+      "name": "clear",
+      "value": "清空"
+    },
+    {
+      "name": "date_md",
+      "value": "%1$d月%2$d日"
+    },
+    {
+      "name": "db_unlock_failed",
+      "value": "数据库解锁失败: 本地保存的密钥与空密钥均无法打开数据库, 请重试; 仍失败需清除本地数据重新登录"
+    },
+    {
+      "name": "dlink_game_incomplete",
+      "value": "游戏链接不完整"
+    },
+    {
+      "name": "dlink_invalid",
+      "value": "链接无效或已过期"
+    },
+    {
+      "name": "dlink_login_confirm_btn",
+      "value": "确认登录"
+    },
+    {
+      "name": "dlink_login_confirm_fail",
+      "value": "确认失败，链接可能已过期"
+    },
+    {
+      "name": "dlink_login_confirm_msg",
+      "value": "将在另一台设备上登录当前账号，确认继续？"
+    },
+    {
+      "name": "dlink_login_confirm_ok",
+      "value": "已确认，其他设备可完成登录"
+    },
+    {
+      "name": "dlink_login_confirm_title",
+      "value": "确认其他设备登录"
+    },
+    {
+      "name": "dlink_login_need_auth",
+      "value": "请先登录后再确认其他设备登录"
+    },
+    {
+      "name": "dlink_proxy_confirm_msg",
+      "value": "将全部流量切换到代理 %1$s:%2$d？"
+    },
+    {
+      "name": "dlink_proxy_confirm_title",
+      "value": "应用代理"
+    },
+    {
+      "name": "edit_failed",
+      "value": "编辑失败"
+    },
+    {
+      "name": "edit_failed_prefix",
+      "value": "编辑失败: "
+    },
+    {
+      "name": "edit_time_expired",
+      "value": "消息编辑时限已过"
+    },
+    {
+      "name": "file_need_download_save",
+      "value": "文件未就绪, 请先下载后再保存"
+    },
+    {
+      "name": "file_need_download_share",
+      "value": "文件未就绪, 请先下载后再分享"
+    },
+    {
+      "name": "flood_wait_generic",
+      "value": "操作过于频繁, 请稍后再试"
+    },
+    {
+      "name": "flood_wait_min",
+      "value": "操作过于频繁, 请 %1$d 分钟后再试"
+    },
+    {
+      "name": "flood_wait_sec",
+      "value": "操作过于频繁, 请 %1$d 秒后再试"
+    },
+    {
+      "name": "friday",
+      "value": "周五"
+    },
+    {
+      "name": "gif_bot_unavailable",
+      "value": "GIF bot 不可用"
+    },
+    {
+      "name": "groupcall_left",
+      "value": "已离开语音聊天"
+    },
+    {
+      "name": "groupcall_media_silent",
+      "value": "媒体连接失败，可能听不到声音"
+    },
+    {
+      "name": "groupcall_op_failed",
+      "value": "语音聊天操作失败"
+    },
+    {
+      "name": "groupcall_reaction_failed",
+      "value": "反应发送失败"
+    },
+    {
+      "name": "groupcall_reaction_forbidden",
+      "value": "当前通话不允许发送消息"
+    },
+    {
+      "name": "groupcall_reconnecting",
+      "value": "连接已断开，正在重新连接…"
+    },
+    {
+      "name": "groupcall_voice_forbidden",
+      "value": "无法在此会话发起语音聊天"
+    },
+    {
+      "name": "history_msg_deleted",
+      "value": "消息已删除"
+    },
+    {
+      "name": "invoice",
+      "value": "账单"
+    },
+    {
+      "name": "join_request_sent",
+      "value": "已发送加入申请，等待管理员批准"
+    },
+    {
+      "name": "jump_msg_failed",
+      "value": "消息跳转失败"
+    },
+    {
+      "name": "last_seen_day",
+      "value": "%1$d 天前上线"
+    },
+    {
+      "name": "last_seen_just",
+      "value": "刚刚上线"
+    },
+    {
+      "name": "last_seen_long",
+      "value": "很长时间没有上线"
+    },
+    {
+      "name": "last_seen_month",
+      "value": "一月内上线"
+    },
+    {
+      "name": "last_seen_week",
+      "value": "一周内上线"
+    },
+    {
+      "name": "lv_call_active",
+      "value": "通话中"
+    },
+    {
+      "name": "lv_member_one",
+      "value": "成员 1"
+    },
+    {
+      "name": "lv_member_count",
+      "value": "成员 %1$d"
+    },
+    {
+      "name": "lv_mic_muted",
+      "value": "麦克风已静音"
+    },
+    {
+      "name": "missed_call",
+      "value": "未接通话"
+    },
+    {
+      "name": "monday",
+      "value": "周一"
+    },
+    {
+      "name": "more_ellipsis",
+      "value": "更多…"
+    },
+    {
+      "name": "notif_call_answer_hint",
+      "value": "接听或拒绝来电"
+    },
+    {
+      "name": "notif_group_default",
+      "value": "通知"
+    },
+    {
+      "name": "notif_new_message",
+      "value": "新消息"
+    },
+    {
+      "name": "notif_new_secret",
+      "value": "新密聊消息"
+    },
+    {
+      "name": "opening_chat",
+      "value": "正在打开会话…"
+    },
+    {
+      "name": "placeholder_contact",
+      "value": "[联系人]"
+    },
+    {
+      "name": "placeholder_gif",
+      "value": "[GIF]"
+    },
+    {
+      "name": "placeholder_location",
+      "value": "[位置]"
+    },
+    {
+      "name": "placeholder_music",
+      "value": "[音乐]"
+    },
+    {
+      "name": "placeholder_poll",
+      "value": "[投票]"
+    },
+    {
+      "name": "placeholder_sticker",
+      "value": "[贴纸]"
+    },
+    {
+      "name": "proxy_enabled",
+      "value": "代理已启用"
+    },
+    {
+      "name": "proxy_apply",
+      "value": "应用"
+    },
+    {
+      "name": "quiz",
+      "value": "测验"
+    },
+    {
+      "name": "report_reason_title",
+      "value": "选择举报原因"
+    },
+    {
+      "name": "report_text_hint_optional",
+      "value": "请描述举报原因（可不填）..."
+    },
+    {
+      "name": "reported",
+      "value": "已举报"
+    },
+    {
+      "name": "saturday",
+      "value": "周六"
+    },
+    {
+      "name": "saved_to_download",
+      "value": "已保存到 Download"
+    },
+    {
+      "name": "saved_to_gallery",
+      "value": "已保存到系统相册"
+    },
+    {
+      "name": "saved_to_tg_dir",
+      "value": "已保存到 Download/TG/"
+    },
+    {
+      "name": "save_cancelled",
+      "value": "已取消保存"
+    },
+    {
+      "name": "saved_to_path",
+      "value": "已保存到 "
+    },
+    {
+      "name": "service",
+      "value": "服务消息"
+    },
+    {
+      "name": "sunday",
+      "value": "周日"
+    },
+    {
+      "name": "svc_auth_data_received",
+      "value": "🛂 收到身份验证数据"
+    },
+    {
+      "name": "svc_auth_data_sent",
+      "value": "🛂 发送了身份验证数据"
+    },
+    {
+      "name": "svc_autodelete_changed",
+      "value": "更改了消息自动删除时间"
+    },
+    {
+      "name": "svc_bot_allowed",
+      "value": "🤖 已允许该 bot 发送消息"
+    },
+    {
+      "name": "svc_call_cancelled",
+      "value": "已取消"
+    },
+    {
+      "name": "svc_call_declined",
+      "value": "📵 已拒接"
+    },
+    {
+      "name": "svc_call_declined_plain",
+      "value": "已拒接"
+    },
+    {
+      "name": "svc_call_ended",
+      "value": "📹 通话结束"
+    },
+    {
+      "name": "svc_call_missed",
+      "value": "📵 未接来电"
+    },
+    {
+      "name": "svc_call_missed_plain",
+      "value": "未接来电"
+    },
+    {
+      "name": "svc_call_started",
+      "value": "📹 通话开始"
+    },
+    {
+      "name": "svc_call_video",
+      "value": "📹 视频通话"
+    },
+    {
+      "name": "svc_call_voice",
+      "value": "📞 通话"
+    },
+    {
+      "name": "svc_chat_boost",
+      "value": "⚡️ 为群组加速了 %1$d 次"
+    },
+    {
+      "name": "svc_chat_owner_changed",
+      "value": "群主已变更"
+    },
+    {
+      "name": "svc_chat_owner_left",
+      "value": "群主已离开群组"
+    },
+    {
+      "name": "svc_chat_shared",
+      "value": "👥 分享了一个群组"
+    },
+    {
+      "name": "svc_chat_title_changed",
+      "value": "修改了群名"
+    },
+    {
+      "name": "svc_checklist",
+      "value": "📋 清单"
+    },
+    {
+      "name": "svc_direct_message_price_disabled",
+      "value": "💳 已关闭私信付费"
+    },
+    {
+      "name": "svc_direct_message_price_enabled",
+      "value": "💳 私信需支付 %1$d Stars"
+    },
+    {
+      "name": "svc_game_score",
+      "value": "🎮 得分: %1$d"
+    },
+    {
+      "name": "svc_gift_purchase_offer",
+      "value": "💎 收到升级礼物购买报价"
+    },
+    {
+      "name": "svc_gift_purchase_offer_expired",
+      "value": "💎 礼物购买报价已过期"
+    },
+    {
+      "name": "svc_gift_purchase_offer_rejected",
+      "value": "💎 礼物购买报价已拒绝"
+    },
+    {
+      "name": "svc_gift_received",
+      "value": "🎁 收到了礼物"
+    },
+    {
+      "name": "svc_gift_refunded",
+      "value": "🎁 礼物已退款"
+    },
+    {
+      "name": "svc_gift_upgraded",
+      "value": "🎁 升级了礼物"
+    },
+    {
+      "name": "svc_gifted_premium",
+      "value": "🎁 赠送了 Telegram Premium"
+    },
+    {
+      "name": "svc_gifted_stars",
+      "value": "⭐️ 赠送了 %1$d Stars"
+    },
+    {
+      "name": "svc_gifted_ton_received",
+      "value": "💎 收到了 %1$s TON"
+    },
+    {
+      "name": "svc_gifted_ton_sent",
+      "value": "💎 赠送了 %1$s TON"
+    },
+    {
+      "name": "svc_giveaway_draw",
+      "value": "🎁 赠品活动: 抽取 %1$d 位获奖者"
+    },
+    {
+      "name": "svc_giveaway_ended",
+      "value": "🎁 赠品活动已结束 (%1$d 位获奖者)"
+    },
+    {
+      "name": "svc_giveaway_prize_stars",
+      "value": "⭐️ 从赠品活动中获得 %1$d Stars"
+    },
+    {
+      "name": "svc_giveaway_prize_stars_unclaimed",
+      "value": "⭐️ 赠品未领取, 收回了 %1$d Stars"
+    },
+    {
+      "name": "svc_giveaway_started",
+      "value": "🎁 发起了赠品活动"
+    },
+    {
+      "name": "svc_giveaway_winners",
+      "value": "🎁 赠品开奖, 共 %1$d 位获奖者"
+    },
+    {
+      "name": "svc_group_created",
+      "value": "创建了群组"
+    },
+    {
+      "name": "svc_group_video_chat",
+      "value": "📹 群组视频通话"
+    },
+    {
+      "name": "svc_group_voice_chat",
+      "value": "🎙️ 群组语音通话"
+    },
+    {
+      "name": "svc_invited_to_chat",
+      "value": "📹 邀请加入群组通话"
+    },
+    {
+      "name": "svc_invoice_bill",
+      "value": "账单"
+    },
+    {
+      "name": "svc_join_request",
+      "value": "申请加入群组"
+    },
+    {
+      "name": "svc_joined_by_link",
+      "value": "通过链接加入群组"
+    },
+    {
+      "name": "svc_joined_community",
+      "value": "🌐 加入了社区"
+    },
+    {
+      "name": "svc_joined_group",
+      "value": "加入了群组"
+    },
+    {
+      "name": "svc_joined_telegram",
+      "value": "加入了 Telegram"
+    },
+    {
+      "name": "svc_left_community",
+      "value": "🌐 移出了社区"
+    },
+    {
+      "name": "svc_live_location",
+      "value": "实时位置共享中"
+    },
+    {
+      "name": "svc_managed_bot_created",
+      "value": "🤖 创建了托管 Bot"
+    },
+    {
+      "name": "svc_member_added",
+      "value": "将成员添加到群组"
+    },
+    {
+      "name": "svc_member_removed",
+      "value": "将成员移出群组"
+    },
+    {
+      "name": "svc_message_pinned",
+      "value": "置顶了一条消息"
+    },
+    {
+      "name": "svc_no_forward_disable_request_expired",
+      "value": "🔓 关闭禁止转发的请求已过期"
+    },
+    {
+      "name": "svc_no_forward_disable_requested",
+      "value": "🔒 已请求关闭禁止转发"
+    },
+    {
+      "name": "svc_no_forward_off",
+      "value": "🔓 已关闭禁止转发"
+    },
+    {
+      "name": "svc_no_forward_on",
+      "value": "🔒 已启用禁止转发"
+    },
+    {
+      "name": "svc_paid_content_unit",
+      "value": "条付费内容"
+    },
+    {
+      "name": "svc_paid_locked",
+      "value": "🔒 %1$d %2$s\n价格: %3$s\n(TGOH 暂不支持解锁，请在其他客户端查看)"
+    },
+    {
+      "name": "svc_paid_media_unit",
+      "value": "条付费媒体"
+    },
+    {
+      "name": "svc_paid_message_price_changed",
+      "value": "💳 付费消息价格调整为 %1$d Stars"
+    },
+    {
+      "name": "svc_paid_messages_refunded",
+      "value": "💳 已退款 %1$d 条付费消息（%2$d Stars）"
+    },
+    {
+      "name": "svc_payment_received",
+      "value": "💳 收到付款: %1$s %2$s"
+    },
+    {
+      "name": "svc_payment_refund",
+      "value": "💳 退款: %1$s %2$s"
+    },
+    {
+      "name": "svc_payment_success",
+      "value": "💳 支付成功: %1$s %2$s"
+    },
+    {
+      "name": "svc_photo_changed",
+      "value": "更改了群组照片"
+    },
+    {
+      "name": "svc_photo_expired",
+      "value": "🕐 照片已过期"
+    },
+    {
+      "name": "svc_photo_removed",
+      "value": "删除了群组照片"
+    },
+    {
+      "name": "svc_poll_ended",
+      "value": "(已结束) "
+    },
+    {
+      "name": "svc_poll_option_added",
+      "value": "🗳 投票新增选项: %1$s"
+    },
+    {
+      "name": "svc_poll_option_deleted",
+      "value": "🗳 投票移除选项: %1$s"
+    },
+    {
+      "name": "svc_poll_votes",
+      "value": " 人投票"
+    },
+    {
+      "name": "svc_premium_gift_code",
+      "value": "🎁 Premium 礼物代码"
+    },
+    {
+      "name": "svc_proximity_alert",
+      "value": "📢 距离提醒: 双方相距 %1$d 米"
+    },
+    {
+      "name": "svc_rich_message",
+      "value": "📎 富媒体消息"
+    },
+    {
+      "name": "svc_screenshot_taken",
+      "value": "截取了一张屏幕截图"
+    },
+    {
+      "name": "svc_story",
+      "value": "📱 故事"
+    },
+    {
+      "name": "svc_suggest_birthday",
+      "value": "🎂 建议填写生日"
+    },
+    {
+      "name": "svc_suggest_photo",
+      "value": "📸 建议更换头像"
+    },
+    {
+      "name": "svc_suggested_post_approval_failed",
+      "value": "📝 建议帖审核未通过"
+    },
+    {
+      "name": "svc_suggested_post_approved",
+      "value": "📝 建议帖已通过审核"
+    },
+    {
+      "name": "svc_suggested_post_declined",
+      "value": "📝 建议帖已被拒绝"
+    },
+    {
+      "name": "svc_suggested_post_paid",
+      "value": "📝 建议帖已发布, 收到 %1$d Stars"
+    },
+    {
+      "name": "svc_suggested_post_refunded",
+      "value": "📝 建议帖已退款"
+    },
+    {
+      "name": "svc_tasks_added",
+      "value": "✅ 添加了 %1$d 项清单任务"
+    },
+    {
+      "name": "svc_tasks_done",
+      "value": "✅ 完成了清单任务"
+    },
+    {
+      "name": "svc_theme_changed",
+      "value": "🎨 更换了聊天主题"
+    },
+    {
+      "name": "svc_topic_closed",
+      "value": "🔒 关闭了话题"
+    },
+    {
+      "name": "svc_topic_created",
+      "value": "创建了话题"
+    },
+    {
+      "name": "svc_topic_edited",
+      "value": "✏️ 编辑了话题「"
+    },
+    {
+      "name": "svc_topic_edited_close",
+      "value": "」"
+    },
+    {
+      "name": "svc_topic_hidden",
+      "value": "🙈 隐藏了话题"
+    },
+    {
+      "name": "svc_topic_reopened",
+      "value": "🔓 重新开启了话题"
+    },
+    {
+      "name": "svc_topic_shown",
+      "value": "👁️ 显示了话题"
+    },
+    {
+      "name": "svc_unsupported",
+      "value": "此消息已不受支持"
+    },
+    {
+      "name": "svc_upgraded_from_basic",
+      "value": "⬆️ 群组升级为超级群「%1$s」"
+    },
+    {
+      "name": "svc_upgraded_supergroup",
+      "value": "群组升级为超级群"
+    },
+    {
+      "name": "svc_users_shared",
+      "value": "👤 分享了 %1$d 位联系人"
+    },
+    {
+      "name": "svc_video_chat_scheduled",
+      "value": "📹 预约了视频通话"
+    },
+    {
+      "name": "svc_video_expired",
+      "value": "🕐 视频已过期"
+    },
+    {
+      "name": "svc_video_note_expired",
+      "value": "🕐 视频消息已过期"
+    },
+    {
+      "name": "svc_voice_expired",
+      "value": "🕐 语音消息已过期"
+    },
+    {
+      "name": "svc_wallpaper_changed",
+      "value": "🖼️ 更换了聊天背景"
+    },
+    {
+      "name": "svc_webapp_data_received",
+      "value": "🤖 收到 WebApp 数据"
+    },
+    {
+      "name": "svc_webapp_data_sent",
+      "value": "📤 已发送 WebApp 数据"
+    },
+    {
+      "name": "td_client_closed",
+      "value": "TDLib 已关闭"
+    },
+    {
+      "name": "td_not_loaded",
+      "value": "TDLib 未加载"
+    },
+    {
+      "name": "td_request_pending_prefix",
+      "value": "TDLib 请求挂起(离线): "
+    },
+    {
+      "name": "td_request_timeout_prefix",
+      "value": "TDLib 请求超时: "
+    },
+    {
+      "name": "td_send_failed",
+      "value": "TDLib 请求发送失败: "
+    },
+    {
+      "name": "thursday",
+      "value": "周四"
+    },
+    {
+      "name": "tuesday",
+      "value": "周二"
+    },
+    {
+      "name": "unknown_chat",
+      "value": "未知会话"
+    },
+    {
+      "name": "voice_call",
+      "value": "语音通话"
+    },
+    {
+      "name": "voice_chat",
+      "value": "语音聊天"
+    },
+    {
+      "name": "wednesday",
+      "value": "周三"
+    },
+    {
+      "name": "groupcall_mic_denied",
+      "value": "麦克风权限被拒"
+    },
+    {
+      "name": "media_replace_failed",
+      "value": "媒体替换失败"
+    },
+    {
+      "name": "media_replace_failed_prefix",
+      "value": "媒体替换失败: "
+    },
+    {
+      "name": "db_open_failed_prefix",
+      "value": "数据库打开失败: "
+    },
+    {
+      "name": "action_failed",
+      "value": "操作失败"
+    },
+    {
+      "name": "audio",
+      "value": "音频"
+    },
+    {
+      "name": "call_declined",
+      "value": "已拒接"
+    },
+    {
+      "name": "call_start_failed",
+      "value": "通话发起失败"
+    },
+    {
+      "name": "calls_title",
+      "value": "通话"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "contacts_title",
+      "value": "联系人"
+    },
+    {
+      "name": "draft_prefix",
+      "value": "草稿:"
+    },
+    {
+      "name": "file",
+      "value": "文件"
+    },
+    {
+      "name": "game",
+      "value": "游戏"
+    },
+    {
+      "name": "groupcall_ended",
+      "value": "通话已结束"
+    },
+    {
+      "name": "history_msg_gone",
+      "value": "消息不存在或已删除"
+    },
+    {
+      "name": "last_seen",
+      "value": "最近上线"
+    },
+    {
+      "name": "last_seen_hour",
+      "value": "%1$d 小时前上线"
+    },
+    {
+      "name": "last_seen_min",
+      "value": "%1$d 分钟前上线"
+    },
+    {
+      "name": "location",
+      "value": "位置"
+    },
+    {
+      "name": "me_prefix",
+      "value": "我: "
+    },
+    {
+      "name": "media",
+      "value": "媒体"
+    },
+    {
+      "name": "members_count",
+      "value": "%1$d 成员"
+    },
+    {
+      "name": "offline",
+      "value": "离线"
+    },
+    {
+      "name": "online",
+      "value": "在线"
+    },
+    {
+      "name": "perm_denied_go_settings",
+      "value": "去设置开启"
+    },
+    {
+      "name": "perm_denied_settings_hint",
+      "value": "，请在系统设置中开启"
+    },
+    {
+      "name": "perm_denied_title",
+      "value": "权限已被拒绝"
+    },
+    {
+      "name": "photo",
+      "value": "照片"
+    },
+    {
+      "name": "placeholder_file",
+      "value": "[文件]"
+    },
+    {
+      "name": "placeholder_image",
+      "value": "[图]"
+    },
+    {
+      "name": "placeholder_media",
+      "value": "[媒体]"
+    },
+    {
+      "name": "placeholder_photo",
+      "value": "[照片]"
+    },
+    {
+      "name": "placeholder_video",
+      "value": "[视频]"
+    },
+    {
+      "name": "placeholder_voice",
+      "value": "[语音]"
+    },
+    {
+      "name": "poll",
+      "value": "投票"
+    },
+    {
+      "name": "read",
+      "value": "已读"
+    },
+    {
+      "name": "reply",
+      "value": "回复"
+    },
+    {
+      "name": "report_failed",
+      "value": "举报失败"
+    },
+    {
+      "name": "report_need_multiple",
+      "value": "该会话需要选择多条消息一起举报"
+    },
+    {
+      "name": "report_text_hint",
+      "value": "请描述举报原因..."
+    },
+    {
+      "name": "report_text_required",
+      "value": "请输入补充说明"
+    },
+    {
+      "name": "report_text_submit",
+      "value": "提交"
+    },
+    {
+      "name": "report_text_title",
+      "value": "举报补充说明"
+    },
+    {
+      "name": "resend_failed",
+      "value": "重发失败"
+    },
+    {
+      "name": "save_failed_short",
+      "value": "保存失败"
+    },
+    {
+      "name": "saved_messages",
+      "value": "收藏的消息"
+    },
+    {
+      "name": "scope_channel",
+      "value": "频道"
+    },
+    {
+      "name": "share_failed",
+      "value": "分享失败"
+    },
+    {
+      "name": "stickers",
+      "value": "贴纸"
+    },
+    {
+      "name": "subscribers_count",
+      "value": "%1$d 订阅者"
+    },
+    {
+      "name": "typing_group",
+      "value": "%1$s 等%2$d人 正在输入…"
+    },
+    {
+      "name": "typing_single",
+      "value": "%1$s 正在输入…"
+    },
+    {
+      "name": "unknown_user",
+      "value": "未知用户"
+    },
+    {
+      "name": "user",
+      "value": "用户"
+    },
+    {
+      "name": "video",
+      "value": "视频"
+    },
+    {
+      "name": "video_call",
+      "value": "视频通话"
+    },
+    {
+      "name": "voice",
+      "value": "语音"
+    },
+    {
+      "name": "voice_message",
+      "value": "语音消息"
+    },
+    {
+      "name": "yesterday",
+      "value": "昨天"
+    }
+  ]
+}

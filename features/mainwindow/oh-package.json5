@@ -1,0 +1,21 @@
+{
+  "name": "@tgoh/mainwindow",
+  "version": "1.0.0",
+  "description": "tg-oh feature: 主窗口/登录/路由编排",
+  "main": "Index.ets",
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@tgoh/core": "file:../../commons/core",
+    "@tgoh/utils": "file:../../commons/utils",
+    "@tgoh/uicomponents": "file:../../commons/uicomponents",
+    // R64-V3: 音视频播放引擎模块 (MainWindow 消费 MediaViewerSession/ViewerItem)
+    "@tgoh/video": "file:../../commons/video",
+    // mainwindow 为编排层, 允许引用 feature 面板 (TGSidebarHeader→SearchOverlay, LoginScreen→ProxySettingsPanel,
+    // MainWindow*/Overlays→ChatScreen/DialogsScreen/SharedMediaPanel/ContactsPanel/NewChatPanel 等)
+    "@tgoh/dialogs": "file:../dialogs",
+    "@tgoh/history": "file:../history",
+    "@tgoh/search": "file:../search",
+    "@tgoh/settings": "file:../settings"
+  }
+}

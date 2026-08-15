@@ -1,0 +1,13 @@
+{
+  "name": "@tgoh/search",
+  "version": "1.0.0",
+  "description": "tg-oh feature: 全局搜索/聊天内搜索",
+  "main": "Index.ets",
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@tgoh/core": "file:../../commons/core",
+    "@tgoh/utils": "file:../../commons/utils",
+    "@tgoh/uicomponents": "file:../../commons/uicomponents"
+  }
+}

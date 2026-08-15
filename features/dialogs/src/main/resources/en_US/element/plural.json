@@ -1,0 +1,160 @@
+{
+  "plural": [
+    {
+      "name": "batch_archived_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Archived %1$d chat"
+        },
+        {
+          "quantity": "other",
+          "value": "Archived %1$d chats"
+        }
+      ]
+    },
+    {
+      "name": "batch_deleted_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Deleted %1$d chat"
+        },
+        {
+          "quantity": "other",
+          "value": "Deleted %1$d chats"
+        }
+      ]
+    },
+    {
+      "name": "batch_muted_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Muted %1$d chat"
+        },
+        {
+          "quantity": "other",
+          "value": "Muted %1$d chats"
+        }
+      ]
+    },
+    {
+      "name": "batch_read_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Marked %1$d chat as read"
+        },
+        {
+          "quantity": "other",
+          "value": "Marked %1$d chats as read"
+        }
+      ]
+    },
+    {
+      "name": "batch_unarchived_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Unarchived %1$d chat"
+        },
+        {
+          "quantity": "other",
+          "value": "Unarchived %1$d chats"
+        }
+      ]
+    },
+    {
+      "name": "batch_unmuted_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Unmuted %1$d chat"
+        },
+        {
+          "quantity": "other",
+          "value": "Unmuted %1$d chats"
+        }
+      ]
+    },
+    {
+      "name": "delete_chats_confirm",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Delete the selected %1$d chat?"
+        },
+        {
+          "quantity": "other",
+          "value": "Delete the selected %1$d chats?"
+        }
+      ]
+    },
+    {
+      "name": "group_member_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d member"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d members"
+        }
+      ]
+    },
+    {
+      "name": "group_selected_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d member selected"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d members selected"
+        }
+      ]
+    },
+    {
+      "name": "read_all_archived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Marked %1$d chat as read (including archived)"
+        },
+        {
+          "quantity": "other",
+          "value": "Marked %1$d chats as read (including archived)"
+        }
+      ]
+    },
+    {
+      "name": "selected_chats_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d chat selected"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d chats selected"
+        }
+      ]
+    },
+    {
+      "name": "selected_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d selected"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d selected"
+        }
+      ]
+    }
+  ]
+}

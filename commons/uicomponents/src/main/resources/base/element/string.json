@@ -1,0 +1,1256 @@
+{
+  "string": [
+    {
+      "name": "lock_bio_retry_later",
+      "value": "验证失败，请稍后再试"
+    },
+    {
+      "name": "lock_bio_title",
+      "value": "解锁 TGOH"
+    },
+    {
+      "name": "lock_bio_failed_hint",
+      "value": "验证未通过, 请输入密码"
+    },
+    {
+      "name": "lock_bio_unavailable",
+      "value": "生物识别不可用"
+    },
+    {
+      "name": "lock_too_many_retry",
+      "value": "错误次数过多，请 %1$d 秒后再试"
+    },
+    {
+      "name": "lock_locked_secs",
+      "value": "错误次数过多，锁定 %1$d 秒"
+    },
+    {
+      "name": "lock_wrong_pin",
+      "value": "密码错误"
+    },
+    {
+      "name": "lock_logout_confirm",
+      "value": "确定要退出当前账号吗？退出后需重新登录。"
+    },
+    {
+      "name": "lock_enter_pin_hint",
+      "value": "请输入密码"
+    },
+    {
+      "name": "lock_pin_placeholder",
+      "value": "输入密码"
+    },
+    {
+      "name": "lock_hide",
+      "value": "隐藏"
+    },
+    {
+      "name": "lock_show",
+      "value": "显示"
+    },
+    {
+      "name": "lock_backspace",
+      "value": "退格"
+    },
+    {
+      "name": "lock_unlocking",
+      "value": "解锁中…"
+    },
+    {
+      "name": "lock_unlock",
+      "value": "解锁"
+    },
+    {
+      "name": "lock_face_unlock",
+      "value": "点击面容解锁"
+    },
+    {
+      "name": "lock_finger_unlock",
+      "value": "点击指纹解锁"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "premium_limit_hint",
+      "value": "已达上限"
+    },
+    {
+      "name": "premium_limit_reached",
+      "value": "已达上限（%1$d 个）"
+    },
+    {
+      "name": "premium_limit_upgrade_hint",
+      "value": "升级 Telegram Premium 后上限提升至 %1$d 个"
+    },
+    {
+      "name": "upgrade_premium",
+      "value": "升级 Premium"
+    },
+    {
+      "name": "logout_confirm",
+      "value": "退出"
+    },
+    {
+      "name": "clear_btn",
+      "value": "清除"
+    },
+    {
+      "name": "logout",
+      "value": "退出登录"
+    },
+    {
+      "name": "avatar",
+      "value": "头像"
+    },
+    {
+      "name": "bot",
+      "value": "机器人"
+    },
+    {
+      "name": "buffering",
+      "value": "缓冲中…"
+    },
+    {
+      "name": "call_accept_failed",
+      "value": "接听失败"
+    },
+    {
+      "name": "call_answer",
+      "value": "接听"
+    },
+    {
+      "name": "call_blur_off",
+      "value": "关闭背景虚化"
+    },
+    {
+      "name": "call_blur_on",
+      "value": "开启背景虚化"
+    },
+    {
+      "name": "call_calling",
+      "value": "正在呼叫…"
+    },
+    {
+      "name": "call_connecting",
+      "value": "正在连接…"
+    },
+    {
+      "name": "call_e2e_encrypted",
+      "value": "此通话是端到端加密的"
+    },
+    {
+      "name": "call_ended",
+      "value": "通话已结束"
+    },
+    {
+      "name": "call_hangup",
+      "value": "挂断"
+    },
+    {
+      "name": "call_incoming",
+      "value": "来电…"
+    },
+    {
+      "name": "call_mute",
+      "value": "静音"
+    },
+    {
+      "name": "call_noise_suppression",
+      "value": "噪音消除"
+    },
+    {
+      "name": "call_noise_suppression_off",
+      "value": "关闭噪音消除"
+    },
+    {
+      "name": "call_noise_suppression_on",
+      "value": "开启噪音消除"
+    },
+    {
+      "name": "call_redial",
+      "value": "再呼"
+    },
+    {
+      "name": "call_redial_failed",
+      "value": "当前无法重新呼叫"
+    },
+    {
+      "name": "call_speaker",
+      "value": "扬声器"
+    },
+    {
+      "name": "call_speaker_failed",
+      "value": "扬声器切换失败"
+    },
+    {
+      "name": "call_switch_camera",
+      "value": "切换摄像头"
+    },
+    {
+      "name": "call_switch_camera_failed",
+      "value": "切换摄像头失败"
+    },
+    {
+      "name": "call_unmute",
+      "value": "取消静音"
+    },
+    {
+      "name": "call_video_incoming",
+      "value": "📹 视频通话来电…"
+    },
+    {
+      "name": "call_video_off",
+      "value": "关闭摄像头"
+    },
+    {
+      "name": "call_video_on",
+      "value": "开启摄像头"
+    },
+    {
+      "name": "call_video_talking",
+      "value": "📹 视频通话中 · "
+    },
+    {
+      "name": "comment",
+      "value": "评论"
+    },
+    {
+      "name": "contact_add_failed",
+      "value": "无法添加该用户"
+    },
+    {
+      "name": "contact_need_phone",
+      "value": "请输入手机号"
+    },
+    {
+      "name": "contact_need_username",
+      "value": "请输入用户名"
+    },
+    {
+      "name": "contact_not_on_tg",
+      "value": "该号码未加入 Telegram, 请核对后重试"
+    },
+    {
+      "name": "contact_not_private",
+      "value": "该用户名是群组或频道，无法添加为联系人"
+    },
+    {
+      "name": "contact_phone_placeholder",
+      "value": "手机号 (含国家区号)"
+    },
+    {
+      "name": "contact_username_placeholder",
+      "value": "输入用户名 (如 @username)"
+    },
+    {
+      "name": "doc_need_download_save",
+      "value": "文件未下载, 无法保存"
+    },
+    {
+      "name": "doc_need_download_saveas",
+      "value": "文件未下载, 无法另存"
+    },
+    {
+      "name": "doc_not_ready",
+      "value": "文件尚未就绪，请先下载"
+    },
+    {
+      "name": "doc_pdf_need_download",
+      "value": "无法打开 PDF，请先下载后查看"
+    },
+    {
+      "name": "doc_save_as",
+      "value": "另存为…"
+    },
+    {
+      "name": "forward_comment",
+      "value": "附加评论"
+    },
+    {
+      "name": "forward_comment_add",
+      "value": "➕ 评论"
+    },
+    {
+      "name": "forward_comment_edit",
+      "value": "✎ 评论"
+    },
+    {
+      "name": "forward_comment_failed",
+      "value": "评论发送失败"
+    },
+    {
+      "name": "forward_comment_hint",
+      "value": "添加评论…"
+    },
+    {
+      "name": "forward_crosschat_unavail",
+      "value": "跨会话转发: 隐藏发送者 / 去除媒体标题选项不可用"
+    },
+    {
+      "name": "forward_done",
+      "value": "已转发到 %1$d 个会话"
+    },
+    {
+      "name": "forward_failed",
+      "value": "转发失败"
+    },
+    {
+      "name": "forward_hide_sender",
+      "value": "隐藏发送者名称"
+    },
+    {
+      "name": "forward_icon",
+      "value": "↪ 转发"
+    },
+    {
+      "name": "forward_need_target",
+      "value": "请选择要转发的会话"
+    },
+    {
+      "name": "forward_no_msg",
+      "value": "转发失败: 无消息"
+    },
+    {
+      "name": "forward_remove_caption",
+      "value": "去除媒体标题"
+    },
+    {
+      "name": "forward_to_n",
+      "value": "转发到 %1$d 个会话"
+    },
+    {
+      "name": "groupcall_rec_notice",
+      "value": "内容可被录制"
+    },
+    {
+      "name": "groupcall_rec_rtmp_push",
+      "value": "主播端推流后置：请使用 OBS 等外部工具推流（客户端不实现推流器）"
+    },
+    {
+      "name": "groupcall_rec_rtmp_unavail",
+      "value": "服务端录制仅限视频聊天，RTMP 直播不提供录制"
+    },
+    {
+      "name": "groupcall_recording",
+      "value": "%1$s录制中"
+    },
+    {
+      "name": "note_cleared",
+      "value": "备注已清除"
+    },
+    {
+      "name": "note_saved",
+      "value": "备注已保存"
+    },
+    {
+      "name": "note_too_long",
+      "value": "备注过长 (上限 %1$d 字符)"
+    },
+    {
+      "name": "photo_close_editor",
+      "value": "关闭编辑器"
+    },
+    {
+      "name": "photo_decode_failed",
+      "value": "图片解码失败"
+    },
+    {
+      "name": "photo_edit_failed",
+      "value": "编辑失败"
+    },
+    {
+      "name": "photo_edit_title",
+      "value": "编辑图片"
+    },
+    {
+      "name": "photo_rotate_90",
+      "value": "旋转90度"
+    },
+    {
+      "name": "photo_rotate_failed",
+      "value": "旋转失败"
+    },
+    {
+      "name": "photo_selection_small",
+      "value": "选区过小"
+    },
+    {
+      "name": "pip",
+      "value": "画中画"
+    },
+    {
+      "name": "play_pause",
+      "value": "播放/暂停"
+    },
+    {
+      "name": "profile_add_note",
+      "value": "添加备注"
+    },
+    {
+      "name": "profile_block_confirm",
+      "value": "拉黑"
+    },
+    {
+      "name": "profile_block_confirm_msg",
+      "value": "拉黑后该用户将无法再联系你，确定拉黑？"
+    },
+    {
+      "name": "profile_block_title",
+      "value": "拉黑用户"
+    },
+    {
+      "name": "profile_blocked",
+      "value": "已拉黑该用户"
+    },
+    {
+      "name": "profile_blocked_badge",
+      "value": "已拉黑"
+    },
+    {
+      "name": "profile_call",
+      "value": "📞 通话"
+    },
+    {
+      "name": "profile_common_groups",
+      "value": "共同群组"
+    },
+    {
+      "name": "profile_contact_removed",
+      "value": "已从联系人中移除"
+    },
+    {
+      "name": "profile_edit_note",
+      "value": "编辑备注"
+    },
+    {
+      "name": "profile_mutual_contact",
+      "value": "互为联系人"
+    },
+    {
+      "name": "profile_need_mic",
+      "value": "需要麦克风权限才能通话"
+    },
+    {
+      "name": "profile_no_common_groups",
+      "value": "暂无共同群组"
+    },
+    {
+      "name": "profile_note_hint",
+      "value": "输入备注…"
+    },
+    {
+      "name": "profile_remove_contact",
+      "value": "从联系人移除"
+    },
+    {
+      "name": "profile_remove_contact_msg",
+      "value": "确定将该用户从联系人中移除？"
+    },
+    {
+      "name": "profile_remove_contact_title",
+      "value": "移除联系人"
+    },
+    {
+      "name": "profile_report",
+      "value": "⚠ 举报"
+    },
+    {
+      "name": "profile_stop_bot",
+      "value": "⏹ 停止机器人"
+    },
+    {
+      "name": "profile_unblock",
+      "value": "取消拉黑"
+    },
+    {
+      "name": "profile_unblocked",
+      "value": "已取消拉黑"
+    },
+    {
+      "name": "report_photo",
+      "value": "举报照片"
+    },
+    {
+      "name": "report_reason_copyright",
+      "value": "版权"
+    },
+    {
+      "name": "report_reason_porn",
+      "value": "色情内容"
+    },
+    {
+      "name": "report_reason_spam",
+      "value": "垃圾信息"
+    },
+    {
+      "name": "report_reason_title",
+      "value": "选择举报原因"
+    },
+    {
+      "name": "report_reason_violence",
+      "value": "暴力"
+    },
+    {
+      "name": "report_text_hint_optional",
+      "value": "请描述举报原因（可不填）..."
+    },
+    {
+      "name": "reported",
+      "value": "已举报"
+    },
+    {
+      "name": "saved_to",
+      "value": "已保存到 "
+    },
+    {
+      "name": "schedule_cancel",
+      "value": "取消定时"
+    },
+    {
+      "name": "schedule_in_1h",
+      "value": "1 小时后"
+    },
+    {
+      "name": "schedule_in_2h",
+      "value": "2 小时后"
+    },
+    {
+      "name": "schedule_in_30m",
+      "value": "30 分钟后"
+    },
+    {
+      "name": "schedule_label_prefix",
+      "value": "定时 · "
+    },
+    {
+      "name": "schedule_tomorrow_now",
+      "value": "明天此刻"
+    },
+    {
+      "name": "search_chat_hint",
+      "value": "搜索会话"
+    },
+    {
+      "name": "share_done",
+      "value": "已分享"
+    },
+    {
+      "name": "share_file_done",
+      "value": "已分享文件"
+    },
+    {
+      "name": "share_file_failed",
+      "value": "文件分享失败"
+    },
+    {
+      "name": "share_to",
+      "value": "分享到..."
+    },
+    {
+      "name": "story_auto_next",
+      "value": "自动跳到下一条"
+    },
+    {
+      "name": "story_caption_hint",
+      "value": "写点什么…"
+    },
+    {
+      "name": "story_close_friends",
+      "value": "仅密友"
+    },
+    {
+      "name": "story_contacts_empty",
+      "value": "暂无联系人"
+    },
+    {
+      "name": "story_contacts_no_match",
+      "value": "无匹配联系人"
+    },
+    {
+      "name": "story_everyone",
+      "value": "所有人"
+    },
+    {
+      "name": "story_forward",
+      "value": "转发"
+    },
+    {
+      "name": "story_forwarded",
+      "value": "已转发"
+    },
+    {
+      "name": "story_need_media",
+      "value": "请先选择照片或视频"
+    },
+    {
+      "name": "story_need_users",
+      "value": "请选择至少一位联系人"
+    },
+    {
+      "name": "story_pick_hint",
+      "value": "选择照片或视频，发布为故事"
+    },
+    {
+      "name": "story_pick_photo",
+      "value": "选照片"
+    },
+    {
+      "name": "story_pick_photo_failed",
+      "value": "选择照片失败"
+    },
+    {
+      "name": "story_pick_video",
+      "value": "选视频"
+    },
+    {
+      "name": "story_pick_video_failed",
+      "value": "选择视频失败"
+    },
+    {
+      "name": "story_pin_profile",
+      "value": "置顶到资料页"
+    },
+    {
+      "name": "story_pinned",
+      "value": "已置顶到资料页"
+    },
+    {
+      "name": "story_post_failed",
+      "value": "发布失败，请重试"
+    },
+    {
+      "name": "story_post_failed_active_limit",
+      "value": "发布失败：活动故事已达上限"
+    },
+    {
+      "name": "story_post_failed_boost",
+      "value": "发布失败：该会话需要更多 Boost"
+    },
+    {
+      "name": "story_post_failed_live",
+      "value": "发布失败：直播故事进行中"
+    },
+    {
+      "name": "story_post_failed_monthly",
+      "value": "发布失败：本月故事发布已达上限"
+    },
+    {
+      "name": "story_post_failed_premium",
+      "value": "发布失败：需要 Telegram Premium"
+    },
+    {
+      "name": "story_post_failed_weekly",
+      "value": "发布失败：本周故事发布已达上限"
+    },
+    {
+      "name": "story_post_timeout",
+      "value": "发布超时，请重试"
+    },
+    {
+      "name": "story_posted",
+      "value": "故事已发布"
+    },
+    {
+      "name": "story_posting",
+      "value": "发布中…"
+    },
+    {
+      "name": "story_read_photo_failed",
+      "value": "无法读取所选照片"
+    },
+    {
+      "name": "story_read_video_failed",
+      "value": "无法读取所选视频"
+    },
+    {
+      "name": "story_retry",
+      "value": "重试"
+    },
+    {
+      "name": "story_unpin_profile",
+      "value": "取消置顶"
+    },
+    {
+      "name": "story_unpinned",
+      "value": "已取消置顶"
+    },
+    {
+      "name": "story_unsupported",
+      "value": "暂不支持的故事"
+    },
+    {
+      "name": "story_video_load_failed",
+      "value": "视频加载失败"
+    },
+    {
+      "name": "story_viewers_empty",
+      "value": "暂无查看者"
+    },
+    {
+      "name": "story_viewers_kind_forward",
+      "value": "转发"
+    },
+    {
+      "name": "story_viewers_kind_repost",
+      "value": "转载"
+    },
+    {
+      "name": "story_viewers_load_failed",
+      "value": "获取查看者失败"
+    },
+    {
+      "name": "story_viewers_load_more_failed",
+      "value": "加载更多查看者失败"
+    },
+    {
+      "name": "story_viewers_loading",
+      "value": "加载中…"
+    },
+    {
+      "name": "story_viewers_retry",
+      "value": "重试"
+    },
+    {
+      "name": "story_viewers_title",
+      "value": "查看者"
+    },
+    {
+      "name": "story_viewers_unknown_name",
+      "value": "未知用户"
+    },
+    {
+      "name": "story_visibility",
+      "value": "可见性:"
+    },
+    {
+      "name": "story_delete",
+      "value": "删除我的故事"
+    },
+    {
+      "name": "story_delete_confirm_title",
+      "value": "删除故事"
+    },
+    {
+      "name": "story_delete_confirm_message",
+      "value": "删除后，故事将从你的个人页和所有联系人的视图中移除，且无法恢复。"
+    },
+    {
+      "name": "story_deleted",
+      "value": "故事已删除"
+    },
+    {
+      "name": "story_delete_failed",
+      "value": "删除失败，请重试"
+    },
+    {
+      "name": "story_edit",
+      "value": "编辑说明"
+    },
+    {
+      "name": "story_edit_caption_title",
+      "value": "编辑说明"
+    },
+    {
+      "name": "story_edit_submit",
+      "value": "保存"
+    },
+    {
+      "name": "story_edit_saved",
+      "value": "已保存"
+    },
+    {
+      "name": "story_edit_failed",
+      "value": "保存失败，请重试"
+    },
+    {
+      "name": "tag_add_failed",
+      "value": "添加标签失败"
+    },
+    {
+      "name": "tag_add_to_saved",
+      "value": "添加到收藏夹标签"
+    },
+    {
+      "name": "tag_added",
+      "value": "已添加标签"
+    },
+    {
+      "name": "tag_create_failed",
+      "value": "创建标签失败"
+    },
+    {
+      "name": "tag_created",
+      "value": "已创建标签"
+    },
+    {
+      "name": "tag_name_hint",
+      "value": "标签名称 (≤12 字符)"
+    },
+    {
+      "name": "tag_none_premium",
+      "value": "暂无标签 (标签为 Premium 功能)"
+    },
+    {
+      "name": "tag_placeholder",
+      "value": "#标签"
+    },
+    {
+      "name": "viewer_copied_image",
+      "value": "已复制图片"
+    },
+    {
+      "name": "viewer_copied_video_frame",
+      "value": "已复制视频帧"
+    },
+    {
+      "name": "viewer_msg_update_failed",
+      "value": "更新消息失败"
+    },
+    {
+      "name": "viewer_msg_updated",
+      "value": "已更新消息"
+    },
+    {
+      "name": "viewer_next",
+      "value": "下一张"
+    },
+    {
+      "name": "viewer_prev",
+      "value": "上一张"
+    },
+    {
+      "name": "viewer_thumb_no_edit",
+      "value": "缩略图不可编辑"
+    },
+    {
+      "name": "viewer_thumb_suffix",
+      "value": "缩略图"
+    },
+    {
+      "name": "viewer_video_frame_copy_ns",
+      "value": "暂不支持视频帧复制"
+    },
+    {
+      "name": "zoom_in",
+      "value": "放大"
+    },
+    {
+      "name": "zoom_out",
+      "value": "缩小"
+    },
+    {
+      "name": "photo_ratio_free",
+      "value": "自由"
+    },
+    {
+      "name": "a11y_more",
+      "value": "更多"
+    },
+    {
+      "name": "action_failed",
+      "value": "操作失败"
+    },
+    {
+      "name": "add",
+      "value": "添加"
+    },
+    {
+      "name": "add_contact",
+      "value": "添加联系人"
+    },
+    {
+      "name": "add_failed",
+      "value": "添加失败"
+    },
+    {
+      "name": "add_to_contacts",
+      "value": "添加到联系人"
+    },
+    {
+      "name": "adding",
+      "value": "添加中…"
+    },
+    {
+      "name": "audio",
+      "value": "音频"
+    },
+    {
+      "name": "back",
+      "value": "返回"
+    },
+    {
+      "name": "call_start_failed",
+      "value": "通话发起失败"
+    },
+    {
+      "name": "cancel_download",
+      "value": "取消下载"
+    },
+    {
+      "name": "chatheader_copied",
+      "value": "已复制"
+    },
+    {
+      "name": "chatheader_seen_hour_ago",
+      "value": "小时前上线"
+    },
+    {
+      "name": "chatheader_seen_min_ago",
+      "value": "分钟前上线"
+    },
+    {
+      "name": "click_to_reveal",
+      "value": "点击揭示"
+    },
+    {
+      "name": "close",
+      "value": "关闭"
+    },
+    {
+      "name": "collapse",
+      "value": "收起"
+    },
+    {
+      "name": "confirm",
+      "value": "确认"
+    },
+    {
+      "name": "contact_added",
+      "value": "已添加联系人"
+    },
+    {
+      "name": "contact_first_name",
+      "value": "名字"
+    },
+    {
+      "name": "contact_last_name",
+      "value": "姓氏"
+    },
+    {
+      "name": "contact_phone_hint",
+      "value": "手机号"
+    },
+    {
+      "name": "contact_save",
+      "value": "保存"
+    },
+    {
+      "name": "copy",
+      "value": "复制"
+    },
+    {
+      "name": "copy_failed",
+      "value": "复制失败"
+    },
+    {
+      "name": "create",
+      "value": "创建"
+    },
+    {
+      "name": "delete",
+      "value": "删除"
+    },
+    {
+      "name": "delete_failed",
+      "value": "删除失败"
+    },
+    {
+      "name": "delete_local_btn",
+      "value": "仅本端"
+    },
+    {
+      "name": "delete_msg_confirm",
+      "value": "「撤回」将对所有会话成员可见并删除;「仅本端」只影响本地显示"
+    },
+    {
+      "name": "delete_msg_title",
+      "value": "删除消息"
+    },
+    {
+      "name": "download",
+      "value": "下载"
+    },
+    {
+      "name": "download_failed",
+      "value": "下载失败"
+    },
+    {
+      "name": "download_original",
+      "value": "下载原图"
+    },
+    {
+      "name": "edit",
+      "value": "编辑"
+    },
+    {
+      "name": "export_retry",
+      "value": "重试"
+    },
+    {
+      "name": "forward_to",
+      "value": "转发到..."
+    },
+    {
+      "name": "load_fail",
+      "value": "加载失败"
+    },
+    {
+      "name": "loading",
+      "value": "加载中…"
+    },
+    {
+      "name": "more_ellipsis",
+      "value": "更多…"
+    },
+    {
+      "name": "offline",
+      "value": "离线"
+    },
+    {
+      "name": "online",
+      "value": "在线"
+    },
+    {
+      "name": "open_btn",
+      "value": "打开"
+    },
+    {
+      "name": "open_chat_failed",
+      "value": "无法打开会话"
+    },
+    {
+      "name": "reaction",
+      "value": "反应"
+    },
+    {
+      "name": "remove",
+      "value": "移除"
+    },
+    {
+      "name": "report",
+      "value": "举报"
+    },
+    {
+      "name": "report_failed",
+      "value": "举报失败"
+    },
+    {
+      "name": "report_text_hint",
+      "value": "请描述举报原因..."
+    },
+    {
+      "name": "report_text_required",
+      "value": "请输入补充说明"
+    },
+    {
+      "name": "report_text_submit",
+      "value": "提交"
+    },
+    {
+      "name": "report_text_title",
+      "value": "举报补充说明"
+    },
+    {
+      "name": "revoke_btn",
+      "value": "撤回"
+    },
+    {
+      "name": "revoke_failed",
+      "value": "撤回失败, 消息可能已超时或无权限"
+    },
+    {
+      "name": "ring_off",
+      "value": "静音"
+    },
+    {
+      "name": "rotate",
+      "value": "旋转"
+    },
+    {
+      "name": "save_failed_short",
+      "value": "保存失败"
+    },
+    {
+      "name": "schedule_custom",
+      "value": "自定义时间"
+    },
+    {
+      "name": "schedule_future_only",
+      "value": "请选择未来时间"
+    },
+    {
+      "name": "schedule_send",
+      "value": "定时发送"
+    },
+    {
+      "name": "schedule_silent",
+      "value": "静音发送"
+    },
+    {
+      "name": "search_hint",
+      "value": "搜索"
+    },
+    {
+      "name": "searching",
+      "value": "搜索中…"
+    },
+    {
+      "name": "send_message",
+      "value": "发消息"
+    },
+    {
+      "name": "sending",
+      "value": "发送中…"
+    },
+    {
+      "name": "share",
+      "value": "分享"
+    },
+    {
+      "name": "share_failed",
+      "value": "分享失败"
+    },
+    {
+      "name": "shared_delete_no_ctx",
+      "value": "无法删除: 缺少消息上下文"
+    },
+    {
+      "name": "story_post",
+      "value": "发布"
+    },
+    {
+      "name": "story_post_desc",
+      "value": "发布故事"
+    },
+    {
+      "name": "time_day_ago",
+      "value": "%1$d 天前"
+    },
+    {
+      "name": "time_hour_ago",
+      "value": "%1$d 小时前"
+    },
+    {
+      "name": "time_just_now",
+      "value": "刚刚"
+    },
+    {
+      "name": "time_min_ago",
+      "value": "%1$d 分钟前"
+    },
+    {
+      "name": "today",
+      "value": "今天"
+    },
+    {
+      "name": "tomorrow",
+      "value": "明天"
+    },
+    {
+      "name": "unit_day",
+      "value": "日"
+    },
+    {
+      "name": "unit_month",
+      "value": "月"
+    },
+    {
+      "name": "unknown_user",
+      "value": "未知用户"
+    },
+    {
+      "name": "user_not_found",
+      "value": "未找到该用户"
+    },
+    {
+      "name": "username",
+      "value": "用户名"
+    },
+    {
+      "name": "video",
+      "value": "视频"
+    },
+    {
+      "name": "video_play_failed",
+      "value": "视频播放失败"
+    },
+    {
+      "name": "video_unsupported_webm",
+      "value": "当前系统不支持 WebM 视频"
+    },
+    {
+      "name": "video_unsupported_container",
+      "value": "不支持的视频格式"
+    },
+    {
+      "name": "video_unsupported_opus",
+      "value": "当前系统不支持该音频编码"
+    },
+    {
+      "name": "video_play_timeout",
+      "value": "播放器准备超时，请重试"
+    },
+    {
+      "name": "open_with_other_app",
+      "value": "用其他应用打开"
+    },
+    {
+      "name": "voice_speed",
+      "value": "倍速"
+    },
+    {
+      "name": "story_selected_users",
+      "value": "自定义名单"
+    },
+    {
+      "name": "story_choose_users",
+      "value": "选择联系人"
+    },
+    {
+      "name": "story_users_selected",
+      "value": "已选 %1$d 人"
+    },
+    {
+      "name": "story_contacts_failed",
+      "value": "联系人加载失败"
+    },
+    {
+      "name": "story_choose_retry",
+      "value": "重试"
+    },
+    {
+      "name": "copy_link",
+      "value": "复制链接"
+    },
+    {
+      "name": "link_copied",
+      "value": "链接已复制"
+    },
+    {
+      "name": "story_share_private_only",
+      "value": "仅公开故事可分享链接"
+    },
+    {
+      "name": "video_stream_fallback",
+      "value": "网络较慢，改为下载后播放"
+    },
+    {
+      "name": "video_duration_loading",
+      "value": "加载时长…"
+    },
+    {
+      "name": "viewer_surface_timeout",
+      "value": "无法创建播放画面，请重试"
+    },
+    {
+      "name": "video_download_failed",
+      "value": "视频下载失败"
+    },
+    {
+      "name": "media_viewer_file_unavailable",
+      "value": "文件不可用"
+    }
+  ]
+}

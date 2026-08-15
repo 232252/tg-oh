@@ -1,0 +1,72 @@
+{
+  "app": {
+    // 开源仓库不带任何个人签名材料 — 本地开发请在 DevEco Studio:
+    //   File > Project Structure > Signing Configs > 勾选 "Automatically generate signature"
+    // 自动生成调试签名后, 此处会回填本机签名配置 (不要提交回仓库)。
+    // CLI 出未签名包: hvigorw --mode project -p product=default -p buildMode=release assembleApp
+    "signingConfigs": [],
+    "products": [
+      {
+        "name": "default",
+        // API 基线: 编译/目标 API 26 (最新 SDK 全能力编译), 兼容 API 22 (6.0.2)
+        //  - compileSdkVersion=26.0.0: 用最新 SDK 编译
+        //  - targetSdkVersion=26.0.0: 针对 API 26 优化
+        //  - compatibleSdkVersion=6.0.2(22): 从 26.0.0 降到 API 22, 覆盖 API 22+ 设备
+        //    代价: 独有能力需运行时守卫 — overlayIcon 为 API 23 字段;
+        //    bannerEnabled/lockScreenEnabled/openNotificationSettingsWithResult
+        //    为 @since 26.0.0 字段, 见 system/Notifier 等适配层。
+        "compileSdkVersion": "26.0.0",
+        "targetSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "6.0.2(22)",
+        // lazy import 在 API 26 默认可用, 无需额外配置
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": false
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    // ========================================================================
+    // 三层架构迁移 (B0): commons/features 九模块 (HAR)
+    // 依赖方向: products -> features -> commons; commons 内 core 被 utils/uicomponents 依赖
+    // ========================================================================
+    { "name": "core", "srcPath": "./commons/core" },
+    { "name": "utils", "srcPath": "./commons/utils" },
+    { "name": "uicomponents", "srcPath": "./commons/uicomponents" },
+    // R64 域A: 播放引擎自 core 重建迁出 (MediaPlayer/AvPlayerSink/PiP/MediaViewerSession);
+    // 依赖方向 video → core, 被上层依赖; core 侧暂 re-export 兼容调用方
+    { "name": "video", "srcPath": "./commons/video" },
+    { "name": "dialogs", "srcPath": "./features/dialogs" },
+    { "name": "history", "srcPath": "./features/history" },
+    { "name": "settings", "srcPath": "./features/settings" },
+    { "name": "search", "srcPath": "./features/search" },
+    { "name": "mainwindow", "srcPath": "./features/mainwindow" },
+    // R52 X04: @ohos_webrtc 自 entry/thirdparty 上移为公共依赖 (根级 thirdparty/),
+    // 注册为独立 HAR 模块供 core/uicomponents/entry 解析 (三层架构合规)
+    { "name": "ohos_webrtc", "srcPath": "./thirdparty/@ohos_webrtc" }
+  ]
+}

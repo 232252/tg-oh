@@ -1,0 +1,11 @@
+{
+  "name": "@tgoh/video",
+  "version": "1.0.0",
+  "description": "tg-oh video: 音视频播放引擎 (AVPlayer 状态机/流式字节源/查看器会话/PiP) — R64 自 core 重建",
+  "main": "Index.ets",
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@tgoh/core": "file:../core"
+  }
+}

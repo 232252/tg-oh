@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "ohos_webrtc",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ]
+  }
+}

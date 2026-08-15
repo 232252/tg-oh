@@ -1,0 +1,1108 @@
+{
+  "string": [
+    {
+      "name": "added_prefix",
+      "value": "Added: "
+    },
+    {
+      "name": "adding_chat_folder",
+      "value": "Adding chat folder…"
+    },
+    {
+      "name": "adding_sticker_set",
+      "value": "Adding sticker set…"
+    },
+    {
+      "name": "adding_sticker_set_emoji",
+      "value": "Adding emoji set…"
+    },
+    {
+      "name": "animated_sticker",
+      "value": "Animated sticker"
+    },
+    {
+      "name": "auth_chat_gone",
+      "value": "Chat not found"
+    },
+    {
+      "name": "auth_code_expired",
+      "value": "The code has expired, please request a new one"
+    },
+    {
+      "name": "auth_code_invalid",
+      "value": "Invalid code"
+    },
+    {
+      "name": "auth_password_wrong",
+      "value": "Incorrect two-step verification password"
+    },
+    {
+      "name": "auth_phone_invalid",
+      "value": "Invalid phone number"
+    },
+    {
+      "name": "auth_session_expired",
+      "value": "Session expired, please log in again"
+    },
+    {
+      "name": "auth_username_invalid",
+      "value": "Invalid username"
+    },
+    {
+      "name": "auth_username_not_found",
+      "value": "Username not found"
+    },
+    {
+      "name": "auth_username_taken",
+      "value": "Username already taken"
+    },
+    {
+      "name": "call_accept_failed",
+      "value": "Could not accept the call"
+    },
+    {
+      "name": "call_answer",
+      "value": "Answer"
+    },
+    {
+      "name": "call_decline",
+      "value": "Decline"
+    },
+    {
+      "name": "call_failed",
+      "value": "Call failed"
+    },
+    {
+      "name": "call_media_silent",
+      "value": "Connection failed, the call may be silent"
+    },
+    {
+      "name": "call_network_lost",
+      "value": "Network disconnected"
+    },
+    {
+      "name": "call_network_reconnect_failed",
+      "value": "Network restored, the call may have been interrupted. Please call again"
+    },
+    {
+      "name": "call_pip_hangup",
+      "value": "Call ended from picture-in-picture"
+    },
+    {
+      "name": "call_reaction",
+      "value": "Reaction"
+    },
+    {
+      "name": "call_rejected",
+      "value": "Declined"
+    },
+    {
+      "name": "call_ring_timeout",
+      "value": "No answer"
+    },
+    {
+      "name": "call_screen_share_unsupported",
+      "value": "Screen sharing is not supported on this device"
+    },
+    {
+      "name": "call_unsupported",
+      "value": "This device does not support calls"
+    },
+    {
+      "name": "chat_folder_added",
+      "value": "Chat folder added"
+    },
+    {
+      "name": "clear",
+      "value": "Clear"
+    },
+    {
+      "name": "date_md",
+      "value": "%1$d/%2$d"
+    },
+    {
+      "name": "db_unlock_failed",
+      "value": "Could not unlock the database with the saved key or an empty key. Please retry; if it still fails, clear local data and log in again"
+    },
+    {
+      "name": "dlink_game_incomplete",
+      "value": "Game link is incomplete"
+    },
+    {
+      "name": "dlink_invalid",
+      "value": "Link is invalid or expired"
+    },
+    {
+      "name": "dlink_login_confirm_btn",
+      "value": "Confirm"
+    },
+    {
+      "name": "dlink_login_confirm_fail",
+      "value": "Confirmation failed, the link may have expired"
+    },
+    {
+      "name": "dlink_login_confirm_msg",
+      "value": "Sign in to your account on another device? Continue?"
+    },
+    {
+      "name": "dlink_login_confirm_ok",
+      "value": "Confirmed, the other device can complete sign-in"
+    },
+    {
+      "name": "dlink_login_confirm_title",
+      "value": "Confirm sign-in on another device"
+    },
+    {
+      "name": "dlink_login_need_auth",
+      "value": "Log in first, then confirm sign-in on another device"
+    },
+    {
+      "name": "dlink_proxy_confirm_msg",
+      "value": "Switch all traffic to proxy %1$s:%2$d?"
+    },
+    {
+      "name": "dlink_proxy_confirm_title",
+      "value": "Apply Proxy"
+    },
+    {
+      "name": "edit_failed",
+      "value": "Edit failed"
+    },
+    {
+      "name": "edit_failed_prefix",
+      "value": "Edit failed: "
+    },
+    {
+      "name": "edit_time_expired",
+      "value": "The message can no longer be edited"
+    },
+    {
+      "name": "file_need_download_save",
+      "value": "File is not ready, please download it first"
+    },
+    {
+      "name": "file_need_download_share",
+      "value": "File is not ready, please download it before sharing"
+    },
+    {
+      "name": "flood_wait_generic",
+      "value": "Too many requests, please try again later"
+    },
+    {
+      "name": "flood_wait_min",
+      "value": "Too many requests, please try again in %1$d minutes"
+    },
+    {
+      "name": "flood_wait_sec",
+      "value": "Too many requests, please try again in %1$d seconds"
+    },
+    {
+      "name": "friday",
+      "value": "Fri"
+    },
+    {
+      "name": "gif_bot_unavailable",
+      "value": "GIF bot unavailable"
+    },
+    {
+      "name": "groupcall_left",
+      "value": "You left the voice chat"
+    },
+    {
+      "name": "groupcall_media_silent",
+      "value": "Connection failed, you may not be able to hear"
+    },
+    {
+      "name": "groupcall_op_failed",
+      "value": "Voice chat operation failed"
+    },
+    {
+      "name": "groupcall_reaction_failed",
+      "value": "Failed to send the reaction"
+    },
+    {
+      "name": "groupcall_reaction_forbidden",
+      "value": "You can't send messages in this call"
+    },
+    {
+      "name": "groupcall_reconnecting",
+      "value": "Connection lost, reconnecting…"
+    },
+    {
+      "name": "groupcall_voice_forbidden",
+      "value": "Cannot start a voice chat in this chat"
+    },
+    {
+      "name": "history_msg_deleted",
+      "value": "Message deleted"
+    },
+    {
+      "name": "invoice",
+      "value": "Invoice"
+    },
+    {
+      "name": "join_request_sent",
+      "value": "Join request sent, awaiting admin approval"
+    },
+    {
+      "name": "jump_msg_failed",
+      "value": "Could not jump to the message"
+    },
+    {
+      "name": "last_seen_day",
+      "value": "last seen %1$d days ago"
+    },
+    {
+      "name": "last_seen_just",
+      "value": "last seen just now"
+    },
+    {
+      "name": "last_seen_long",
+      "value": "last seen a long time ago"
+    },
+    {
+      "name": "last_seen_month",
+      "value": "last seen within a month"
+    },
+    {
+      "name": "last_seen_week",
+      "value": "last seen within a week"
+    },
+    {
+      "name": "lv_call_active",
+      "value": "Call in progress"
+    },
+    {
+      "name": "lv_member_one",
+      "value": "1 member"
+    },
+    {
+      "name": "lv_member_count",
+      "value": "%1$d members"
+    },
+    {
+      "name": "lv_mic_muted",
+      "value": "Microphone muted"
+    },
+    {
+      "name": "missed_call",
+      "value": "Missed call"
+    },
+    {
+      "name": "monday",
+      "value": "Mon"
+    },
+    {
+      "name": "more_ellipsis",
+      "value": "More…"
+    },
+    {
+      "name": "notif_call_answer_hint",
+      "value": "Answer or decline the call"
+    },
+    {
+      "name": "notif_group_default",
+      "value": "Notifications"
+    },
+    {
+      "name": "notif_new_message",
+      "value": "New message"
+    },
+    {
+      "name": "notif_new_secret",
+      "value": "New secret message"
+    },
+    {
+      "name": "opening_chat",
+      "value": "Opening chat…"
+    },
+    {
+      "name": "placeholder_contact",
+      "value": "[Contact]"
+    },
+    {
+      "name": "placeholder_gif",
+      "value": "[GIF]"
+    },
+    {
+      "name": "placeholder_location",
+      "value": "[Location]"
+    },
+    {
+      "name": "placeholder_music",
+      "value": "[Music]"
+    },
+    {
+      "name": "placeholder_poll",
+      "value": "[Poll]"
+    },
+    {
+      "name": "placeholder_sticker",
+      "value": "[Sticker]"
+    },
+    {
+      "name": "proxy_enabled",
+      "value": "Proxy enabled"
+    },
+    {
+      "name": "proxy_apply",
+      "value": "Apply"
+    },
+    {
+      "name": "quiz",
+      "value": "Quiz"
+    },
+    {
+      "name": "report_reason_title",
+      "value": "Choose reason for reporting"
+    },
+    {
+      "name": "report_text_hint_optional",
+      "value": "Describe the reason (optional)..."
+    },
+    {
+      "name": "reported",
+      "value": "Reported"
+    },
+    {
+      "name": "saturday",
+      "value": "Sat"
+    },
+    {
+      "name": "saved_to_download",
+      "value": "Saved to Downloads"
+    },
+    {
+      "name": "saved_to_gallery",
+      "value": "Saved to gallery"
+    },
+    {
+      "name": "saved_to_tg_dir",
+      "value": "Saved to Download/TG/"
+    },
+    {
+      "name": "save_cancelled",
+      "value": "Save cancelled"
+    },
+    {
+      "name": "saved_to_path",
+      "value": "Saved to "
+    },
+    {
+      "name": "service",
+      "value": "Service message"
+    },
+    {
+      "name": "sunday",
+      "value": "Sun"
+    },
+    {
+      "name": "svc_auth_data_received",
+      "value": "🛂 received the verification data"
+    },
+    {
+      "name": "svc_auth_data_sent",
+      "value": "🛂 sent the verification data"
+    },
+    {
+      "name": "svc_autodelete_changed",
+      "value": "changed the auto-delete timer"
+    },
+    {
+      "name": "svc_bot_allowed",
+      "value": "🤖 allowed this bot to send messages"
+    },
+    {
+      "name": "svc_call_cancelled",
+      "value": "Cancelled"
+    },
+    {
+      "name": "svc_call_declined",
+      "value": "📵 Declined"
+    },
+    {
+      "name": "svc_call_declined_plain",
+      "value": "Declined"
+    },
+    {
+      "name": "svc_call_ended",
+      "value": "📹 Call ended"
+    },
+    {
+      "name": "svc_call_missed",
+      "value": "📵 Missed call"
+    },
+    {
+      "name": "svc_call_missed_plain",
+      "value": "Missed call"
+    },
+    {
+      "name": "svc_call_started",
+      "value": "📹 Call started"
+    },
+    {
+      "name": "svc_call_video",
+      "value": "📹 Video call"
+    },
+    {
+      "name": "svc_call_voice",
+      "value": "📞 Call"
+    },
+    {
+      "name": "svc_chat_boost",
+      "value": "⚡️ boosted the chat %1$d times"
+    },
+    {
+      "name": "svc_chat_owner_changed",
+      "value": "the chat owner changed"
+    },
+    {
+      "name": "svc_chat_owner_left",
+      "value": "the chat owner left"
+    },
+    {
+      "name": "svc_chat_shared",
+      "value": "👥 shared a group"
+    },
+    {
+      "name": "svc_chat_title_changed",
+      "value": "changed the group name"
+    },
+    {
+      "name": "svc_checklist",
+      "value": "📋 Checklist"
+    },
+    {
+      "name": "svc_direct_message_price_disabled",
+      "value": "💳 direct messages are free now"
+    },
+    {
+      "name": "svc_direct_message_price_enabled",
+      "value": "💳 direct messages now cost %1$d Stars"
+    },
+    {
+      "name": "svc_game_score",
+      "value": "🎮 scored: %1$d"
+    },
+    {
+      "name": "svc_gift_purchase_offer",
+      "value": "💎 upgraded gift purchase offer"
+    },
+    {
+      "name": "svc_gift_purchase_offer_expired",
+      "value": "💎 gift purchase offer expired"
+    },
+    {
+      "name": "svc_gift_purchase_offer_rejected",
+      "value": "💎 gift purchase offer rejected"
+    },
+    {
+      "name": "svc_gift_received",
+      "value": "🎁 received a gift"
+    },
+    {
+      "name": "svc_gift_refunded",
+      "value": "🎁 gift refunded"
+    },
+    {
+      "name": "svc_gift_upgraded",
+      "value": "🎁 upgraded the gift"
+    },
+    {
+      "name": "svc_gifted_premium",
+      "value": "🎁 gifted Telegram Premium"
+    },
+    {
+      "name": "svc_gifted_stars",
+      "value": "⭐️ gifted %1$d Stars"
+    },
+    {
+      "name": "svc_gifted_ton_received",
+      "value": "💎 received %1$s TON"
+    },
+    {
+      "name": "svc_gifted_ton_sent",
+      "value": "💎 gifted %1$s TON"
+    },
+    {
+      "name": "svc_giveaway_draw",
+      "value": "🎁 Giveaway: %1$d winners"
+    },
+    {
+      "name": "svc_giveaway_ended",
+      "value": "🎁 Giveaway ended (%1$d winners)"
+    },
+    {
+      "name": "svc_giveaway_prize_stars",
+      "value": "⭐️ received %1$d Stars from a giveaway"
+    },
+    {
+      "name": "svc_giveaway_prize_stars_unclaimed",
+      "value": "⭐️ giveaway unclaimed; %1$d Stars returned"
+    },
+    {
+      "name": "svc_giveaway_started",
+      "value": "🎁 started a giveaway"
+    },
+    {
+      "name": "svc_giveaway_winners",
+      "value": "🎁 Giveaway results: %1$d winners"
+    },
+    {
+      "name": "svc_group_created",
+      "value": "created the group"
+    },
+    {
+      "name": "svc_group_video_chat",
+      "value": "📹 Group video call"
+    },
+    {
+      "name": "svc_group_voice_chat",
+      "value": "🎙️ Group voice chat"
+    },
+    {
+      "name": "svc_invited_to_chat",
+      "value": "📹 invited you to a group call"
+    },
+    {
+      "name": "svc_invoice_bill",
+      "value": "Invoice"
+    },
+    {
+      "name": "svc_join_request",
+      "value": "requested to join the group"
+    },
+    {
+      "name": "svc_joined_by_link",
+      "value": "joined the group via invite link"
+    },
+    {
+      "name": "svc_joined_community",
+      "value": "🌐 joined the community"
+    },
+    {
+      "name": "svc_joined_group",
+      "value": "joined the group"
+    },
+    {
+      "name": "svc_joined_telegram",
+      "value": "joined Telegram"
+    },
+    {
+      "name": "svc_left_community",
+      "value": "🌐 left the community"
+    },
+    {
+      "name": "svc_live_location",
+      "value": "Live location sharing"
+    },
+    {
+      "name": "svc_managed_bot_created",
+      "value": "🤖 managed bot created"
+    },
+    {
+      "name": "svc_member_added",
+      "value": "added a member to the group"
+    },
+    {
+      "name": "svc_member_removed",
+      "value": "removed a member from the group"
+    },
+    {
+      "name": "svc_message_pinned",
+      "value": "pinned a message"
+    },
+    {
+      "name": "svc_no_forward_disable_request_expired",
+      "value": "🔓 request to disable protected content expired"
+    },
+    {
+      "name": "svc_no_forward_disable_requested",
+      "value": "🔒 requested to disable protected content"
+    },
+    {
+      "name": "svc_no_forward_off",
+      "value": "🔓 disabled message forwarding"
+    },
+    {
+      "name": "svc_no_forward_on",
+      "value": "🔒 enabled message forwarding restrictions"
+    },
+    {
+      "name": "svc_paid_content_unit",
+      "value": "paid items"
+    },
+    {
+      "name": "svc_paid_locked",
+      "value": "🔒 %1$d %2$s\nPrice: %3$s\n(TGOH cannot unlock this yet, please view it in another client)"
+    },
+    {
+      "name": "svc_paid_media_unit",
+      "value": "paid media"
+    },
+    {
+      "name": "svc_paid_message_price_changed",
+      "value": "💳 paid message price changed to %1$d Stars"
+    },
+    {
+      "name": "svc_paid_messages_refunded",
+      "value": "💳 %1$d paid messages refunded (%2$d Stars)"
+    },
+    {
+      "name": "svc_payment_received",
+      "value": "💳 received payment: %1$s %2$s"
+    },
+    {
+      "name": "svc_payment_refund",
+      "value": "💳 refund: %1$s %2$s"
+    },
+    {
+      "name": "svc_payment_success",
+      "value": "💳 payment succeeded: %1$s %2$s"
+    },
+    {
+      "name": "svc_photo_changed",
+      "value": "changed the group photo"
+    },
+    {
+      "name": "svc_photo_expired",
+      "value": "🕐 Photo expired"
+    },
+    {
+      "name": "svc_photo_removed",
+      "value": "removed the group photo"
+    },
+    {
+      "name": "svc_poll_ended",
+      "value": "(ended) "
+    },
+    {
+      "name": "svc_poll_option_added",
+      "value": "🗳 Poll option added: %1$s"
+    },
+    {
+      "name": "svc_poll_option_deleted",
+      "value": "🗳 Poll option removed: %1$s"
+    },
+    {
+      "name": "svc_poll_votes",
+      "value": " votes"
+    },
+    {
+      "name": "svc_premium_gift_code",
+      "value": "🎁 Premium gift code"
+    },
+    {
+      "name": "svc_proximity_alert",
+      "value": "📢 Distance alert: you are %1$d meters apart"
+    },
+    {
+      "name": "svc_rich_message",
+      "value": "📎 Rich message"
+    },
+    {
+      "name": "svc_screenshot_taken",
+      "value": "took a screenshot"
+    },
+    {
+      "name": "svc_story",
+      "value": "📱 Story"
+    },
+    {
+      "name": "svc_suggest_birthday",
+      "value": "🎂 suggested setting a birthday"
+    },
+    {
+      "name": "svc_suggest_photo",
+      "value": "📸 suggested setting a profile photo"
+    },
+    {
+      "name": "svc_suggested_post_approval_failed",
+      "value": "📝 suggested post approval failed"
+    },
+    {
+      "name": "svc_suggested_post_approved",
+      "value": "📝 suggested post approved"
+    },
+    {
+      "name": "svc_suggested_post_declined",
+      "value": "📝 suggested post declined"
+    },
+    {
+      "name": "svc_suggested_post_paid",
+      "value": "📝 suggested post published; %1$d Stars received"
+    },
+    {
+      "name": "svc_suggested_post_refunded",
+      "value": "📝 suggested post refunded"
+    },
+    {
+      "name": "svc_tasks_added",
+      "value": "✅ added %1$d checklist items"
+    },
+    {
+      "name": "svc_tasks_done",
+      "value": "✅ completed checklist items"
+    },
+    {
+      "name": "svc_theme_changed",
+      "value": "🎨 changed the chat theme"
+    },
+    {
+      "name": "svc_topic_closed",
+      "value": "🔒 closed the topic"
+    },
+    {
+      "name": "svc_topic_created",
+      "value": "created the topic"
+    },
+    {
+      "name": "svc_topic_edited",
+      "value": "✏️ edited the topic “"
+    },
+    {
+      "name": "svc_topic_edited_close",
+      "value": "”"
+    },
+    {
+      "name": "svc_topic_hidden",
+      "value": "🙈 hid the topic"
+    },
+    {
+      "name": "svc_topic_reopened",
+      "value": "🔓 reopened the topic"
+    },
+    {
+      "name": "svc_topic_shown",
+      "value": "👁️ showed the topic"
+    },
+    {
+      "name": "svc_unsupported",
+      "value": "This message is not supported"
+    },
+    {
+      "name": "svc_upgraded_from_basic",
+      "value": "⬆️ supergroup created from the group «%1$s»"
+    },
+    {
+      "name": "svc_upgraded_supergroup",
+      "value": "upgraded the group to a supergroup"
+    },
+    {
+      "name": "svc_users_shared",
+      "value": "👤 shared %1$d contacts"
+    },
+    {
+      "name": "svc_video_chat_scheduled",
+      "value": "📹 scheduled a video call"
+    },
+    {
+      "name": "svc_video_expired",
+      "value": "🕐 Video expired"
+    },
+    {
+      "name": "svc_video_note_expired",
+      "value": "🕐 Video message expired"
+    },
+    {
+      "name": "svc_voice_expired",
+      "value": "🕐 Voice message expired"
+    },
+    {
+      "name": "svc_wallpaper_changed",
+      "value": "🖼️ changed the chat wallpaper"
+    },
+    {
+      "name": "svc_webapp_data_received",
+      "value": "🤖 received WebApp data"
+    },
+    {
+      "name": "svc_webapp_data_sent",
+      "value": "📤 sent WebApp data"
+    },
+    {
+      "name": "td_client_closed",
+      "value": "TDLib closed"
+    },
+    {
+      "name": "td_not_loaded",
+      "value": "TDLib not loaded"
+    },
+    {
+      "name": "td_request_pending_prefix",
+      "value": "TDLib request pending (offline): "
+    },
+    {
+      "name": "td_request_timeout_prefix",
+      "value": "TDLib request timed out: "
+    },
+    {
+      "name": "td_send_failed",
+      "value": "TDLib request failed to send: "
+    },
+    {
+      "name": "thursday",
+      "value": "Thu"
+    },
+    {
+      "name": "tuesday",
+      "value": "Tue"
+    },
+    {
+      "name": "unknown_chat",
+      "value": "Unknown chat"
+    },
+    {
+      "name": "voice_call",
+      "value": "Voice call"
+    },
+    {
+      "name": "voice_chat",
+      "value": "Voice chat"
+    },
+    {
+      "name": "wednesday",
+      "value": "Wed"
+    },
+    {
+      "name": "groupcall_mic_denied",
+      "value": "Microphone permission denied"
+    },
+    {
+      "name": "media_replace_failed",
+      "value": "Could not replace the media"
+    },
+    {
+      "name": "media_replace_failed_prefix",
+      "value": "Could not replace the media: "
+    },
+    {
+      "name": "db_open_failed_prefix",
+      "value": "Failed to open database: "
+    },
+    {
+      "name": "action_failed",
+      "value": "Action failed"
+    },
+    {
+      "name": "audio",
+      "value": "Audio"
+    },
+    {
+      "name": "call_declined",
+      "value": "Declined"
+    },
+    {
+      "name": "call_start_failed",
+      "value": "Failed to start the call"
+    },
+    {
+      "name": "calls_title",
+      "value": "Calls"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "contacts_title",
+      "value": "Contacts"
+    },
+    {
+      "name": "draft_prefix",
+      "value": "Draft:"
+    },
+    {
+      "name": "file",
+      "value": "File"
+    },
+    {
+      "name": "game",
+      "value": "Game"
+    },
+    {
+      "name": "groupcall_ended",
+      "value": "Call ended"
+    },
+    {
+      "name": "history_msg_gone",
+      "value": "Message no longer exists or was deleted"
+    },
+    {
+      "name": "last_seen",
+      "value": "last seen"
+    },
+    {
+      "name": "last_seen_hour",
+      "value": "last seen %1$d hours ago"
+    },
+    {
+      "name": "last_seen_min",
+      "value": "last seen %1$d minutes ago"
+    },
+    {
+      "name": "location",
+      "value": "Location"
+    },
+    {
+      "name": "me_prefix",
+      "value": "You: "
+    },
+    {
+      "name": "media",
+      "value": "Media"
+    },
+    {
+      "name": "members_count",
+      "value": "%1$d members"
+    },
+    {
+      "name": "offline",
+      "value": "offline"
+    },
+    {
+      "name": "online",
+      "value": "online"
+    },
+    {
+      "name": "perm_denied_go_settings",
+      "value": "Open settings"
+    },
+    {
+      "name": "perm_denied_settings_hint",
+      "value": ". Please enable it in system settings"
+    },
+    {
+      "name": "perm_denied_title",
+      "value": "Permission denied"
+    },
+    {
+      "name": "photo",
+      "value": "Photo"
+    },
+    {
+      "name": "placeholder_file",
+      "value": "[File]"
+    },
+    {
+      "name": "placeholder_image",
+      "value": "[Image]"
+    },
+    {
+      "name": "placeholder_media",
+      "value": "[Media]"
+    },
+    {
+      "name": "placeholder_photo",
+      "value": "[Photo]"
+    },
+    {
+      "name": "placeholder_video",
+      "value": "[Video]"
+    },
+    {
+      "name": "placeholder_voice",
+      "value": "[Voice]"
+    },
+    {
+      "name": "poll",
+      "value": "Poll"
+    },
+    {
+      "name": "read",
+      "value": "Read"
+    },
+    {
+      "name": "reply",
+      "value": "Reply"
+    },
+    {
+      "name": "report_failed",
+      "value": "Failed to report"
+    },
+    {
+      "name": "report_need_multiple",
+      "value": "This chat requires selecting multiple messages to report together"
+    },
+    {
+      "name": "report_text_hint",
+      "value": "Describe the reason…"
+    },
+    {
+      "name": "report_text_required",
+      "value": "Enter additional details"
+    },
+    {
+      "name": "report_text_submit",
+      "value": "Submit"
+    },
+    {
+      "name": "report_text_title",
+      "value": "Report details"
+    },
+    {
+      "name": "resend_failed",
+      "value": "Failed to resend"
+    },
+    {
+      "name": "save_failed_short",
+      "value": "Failed to save"
+    },
+    {
+      "name": "saved_messages",
+      "value": "Saved Messages"
+    },
+    {
+      "name": "scope_channel",
+      "value": "Channels"
+    },
+    {
+      "name": "share_failed",
+      "value": "Share failed"
+    },
+    {
+      "name": "stickers",
+      "value": "Stickers"
+    },
+    {
+      "name": "subscribers_count",
+      "value": "%1$d subscribers"
+    },
+    {
+      "name": "typing_group",
+      "value": "%1$s and %2$d more are typing…"
+    },
+    {
+      "name": "typing_single",
+      "value": "%1$s is typing…"
+    },
+    {
+      "name": "unknown_user",
+      "value": "Unknown user"
+    },
+    {
+      "name": "user",
+      "value": "User"
+    },
+    {
+      "name": "video",
+      "value": "Video"
+    },
+    {
+      "name": "video_call",
+      "value": "Video call"
+    },
+    {
+      "name": "voice",
+      "value": "Voice"
+    },
+    {
+      "name": "voice_message",
+      "value": "Voice message"
+    },
+    {
+      "name": "yesterday",
+      "value": "Yesterday"
+    }
+  ]
+}

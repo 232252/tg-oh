@@ -1,0 +1,8 @@
+{
+  // 注意: 以下 @ohos/hvigor-ohos-plugin 为 DevEco Studio 本机绝对路径 (DevEco 同步工程时自动写入,
+  // 换机/CI 环境需重新同步或改用 hvigor 环境变量指向的插件); 团队协作注意此文件不入库或个人化。
+  "modelVersion": "5.0.0",
+  "dependencies": {
+    "@ohos/hvigor-ohos-plugin": "file:C:/Program Files/Huawei/DevEco Studio/tools/hvigor/hvigor-ohos-plugin"
+  }
+}

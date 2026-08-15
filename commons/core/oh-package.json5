@@ -1,0 +1,14 @@
+{
+  "name": "@tgoh/core",
+  "version": "1.0.0",
+  "description": "tg-oh commons: 数据/模型/服务/网络层与共享系统服务",
+  "main": "Index.ets",
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    // R52 X04: @ohos/webrtc 工程公共依赖 (根级 thirdparty/, 原 entry/thirdparty 上移, F043/16/31/46 报告)。
+    // 编译期类型来自声明包; 运行时 .so 由 entry HAP 打包 (单副本原则, report-B4-D-native-libs.md)。
+    // 不再跨层依赖 products(entry): entry 改名/拆分/独立构建不再断链。
+    "@ohos/webrtc": "file:../../thirdparty/@ohos_webrtc"
+  }
+}

@@ -1,0 +1,988 @@
+{
+  "string": [
+    {
+      "name": "account",
+      "value": "Account"
+    },
+    {
+      "name": "added",
+      "value": "Added"
+    },
+    {
+      "name": "app_starting",
+      "value": "Starting…"
+    },
+    {
+      "name": "approx",
+      "value": "≈"
+    },
+    {
+      "name": "audio_download_failed",
+      "value": "Failed to download audio"
+    },
+    {
+      "name": "auto_delete_messages",
+      "value": "Auto-delete messages"
+    },
+    {
+      "name": "avatar_update_failed",
+      "value": "Failed to update profile photo"
+    },
+    {
+      "name": "back_press_exit_hint",
+      "value": "Press back again to exit"
+    },
+    {
+      "name": "blocked_count_prefix",
+      "value": "Blocked users ("
+    },
+    {
+      "name": "call_join_failed",
+      "value": "Couldn't join the call"
+    },
+    {
+      "name": "cancelled",
+      "value": "Cancelled"
+    },
+    {
+      "name": "chat_secret_encrypted",
+      "value": "Encrypted"
+    },
+    {
+      "name": "chat_secret_encrypted_ttl",
+      "value": "Encrypted · %1$s"
+    },
+    {
+      "name": "chatedit_show_message_sender",
+      "value": "Show sender"
+    },
+    {
+      "name": "chatedit_show_message_sender_hint",
+      "value": "Show sender information in channel posts"
+    },
+    {
+      "name": "chatedit_sign_messages",
+      "value": "Sign messages"
+    },
+    {
+      "name": "chatedit_sign_messages_hint",
+      "value": "Show the author's name in channel posts"
+    },
+    {
+      "name": "chatedit_signature_title",
+      "value": "Signature"
+    },
+    {
+      "name": "chatheader_copy_link",
+      "value": "🔗 Copy Link"
+    },
+    {
+      "name": "chatheader_members",
+      "value": "Members"
+    },
+    {
+      "name": "chatsettings_auto_download",
+      "value": "Auto-download media"
+    },
+    {
+      "name": "chatsettings_auto_download_desc",
+      "value": "Manage in Settings → Data and Storage, configurable per chat type and media type"
+    },
+    {
+      "name": "chatsettings_auto_download_go",
+      "value": "Configure auto-download in Settings → Data and Storage"
+    },
+    {
+      "name": "chatsettings_chat_bg",
+      "value": "Chat background"
+    },
+    {
+      "name": "chatsettings_drafts",
+      "value": "Drafts"
+    },
+    {
+      "name": "chatsettings_drafts_desc",
+      "value": "Input is saved as a draft automatically and restored when you switch back"
+    },
+    {
+      "name": "chatsettings_enter_newline_desc",
+      "value": "Enter for a new line, Shift+Enter to send"
+    },
+    {
+      "name": "chatsettings_enter_send",
+      "value": "Enter to send"
+    },
+    {
+      "name": "chatsettings_enter_send_desc",
+      "value": "Enter to send, Shift+Enter for a new line"
+    },
+    {
+      "name": "chatsettings_font_size",
+      "value": "Message font size"
+    },
+    {
+      "name": "clear_history_revoke_group",
+      "value": "Delete for all members"
+    },
+    {
+      "name": "clear_history_revoke_user",
+      "value": "Delete for the other person"
+    },
+    {
+      "name": "click_retry",
+      "value": "Tap to retry"
+    },
+    {
+      "name": "confirm_transfer",
+      "value": "Confirm transfer"
+    },
+    {
+      "name": "connecting",
+      "value": "Connecting…"
+    },
+    {
+      "name": "custom_emoji",
+      "value": "Custom emoji"
+    },
+    {
+      "name": "delete_account",
+      "value": "Delete Account"
+    },
+    {
+      "name": "delete_account_btn",
+      "value": "Delete Account"
+    },
+    {
+      "name": "delete_account_deleting",
+      "value": "Deleting…"
+    },
+    {
+      "name": "delete_account_failed",
+      "value": "Failed to delete account"
+    },
+    {
+      "name": "delete_account_pwd",
+      "value": "Two-step verification password"
+    },
+    {
+      "name": "delete_account_pwd_required",
+      "value": "Enter your two-step verification password"
+    },
+    {
+      "name": "delete_account_reason",
+      "value": "Reason (optional)"
+    },
+    {
+      "name": "delete_account_reason_ph",
+      "value": "Tell us why you are leaving"
+    },
+    {
+      "name": "delete_account_warn",
+      "value": "Deleting your account permanently removes your Telegram account, including all messages, contacts and groups. This cannot be undone. Continue?"
+    },
+    {
+      "name": "discussion_candidates_empty",
+      "value": "No groups available (you need supergroups you can edit)"
+    },
+    {
+      "name": "discussion_channel_hint",
+      "value": "Everything you post in the channel will be forwarded to this group"
+    },
+    {
+      "name": "discussion_current",
+      "value": "Current discussion group"
+    },
+    {
+      "name": "discussion_group_linked_hint",
+      "value": "This group is the discussion board of %1$s"
+    },
+    {
+      "name": "discussion_link_confirm",
+      "value": "Make %1$s the discussion board for %2$s?"
+    },
+    {
+      "name": "discussion_link_confirm_private",
+      "value": "Make %1$s the discussion board for %2$s? Any member of this group will be able to see messages in the channel. \"Chat history for new members\" will be switched to Visible."
+    },
+    {
+      "name": "discussion_link_failed",
+      "value": "Failed to link discussion group"
+    },
+    {
+      "name": "discussion_link_group",
+      "value": "Link group"
+    },
+    {
+      "name": "discussion_linked_done",
+      "value": "Discussion group linked"
+    },
+    {
+      "name": "discussion_none",
+      "value": "Not linked"
+    },
+    {
+      "name": "discussion_title",
+      "value": "Discussion"
+    },
+    {
+      "name": "discussion_unlink",
+      "value": "Unlink"
+    },
+    {
+      "name": "discussion_unlink_confirm",
+      "value": "Are you sure you want to unlink %1$s from %2$s?"
+    },
+    {
+      "name": "discussion_unlinked_done",
+      "value": "Discussion group unlinked"
+    },
+    {
+      "name": "download_selected",
+      "value": "Download selected"
+    },
+    {
+      "name": "download_selected_none",
+      "value": "No downloadable media in the selection"
+    },
+    {
+      "name": "download_selected_skipped",
+      "value": "%1$d non-media messages skipped"
+    },
+    {
+      "name": "download_selected_unavailable",
+      "value": "Download selected unavailable"
+    },
+    {
+      "name": "downloading",
+      "value": "Downloading "
+    },
+    {
+      "name": "downloading_dots",
+      "value": "Downloading…"
+    },
+    {
+      "name": "duration_3d",
+      "value": "3 days"
+    },
+    {
+      "name": "emoji",
+      "value": "Emoji"
+    },
+    {
+      "name": "enter_current_password",
+      "value": "Enter your current password"
+    },
+    {
+      "name": "export_progress",
+      "value": "Progress"
+    },
+    {
+      "name": "favorited",
+      "value": "Favorited"
+    },
+    {
+      "name": "file_download_failed",
+      "value": "Failed to download file"
+    },
+    {
+      "name": "forumtopic_count_prefix",
+      "value": "Topic management ("
+    },
+    {
+      "name": "groupcall_join",
+      "value": "Join call"
+    },
+    {
+      "name": "groupcall_mute_participant",
+      "value": "Mute"
+    },
+    {
+      "name": "groupcall_start_now",
+      "value": "Start now"
+    },
+    {
+      "name": "groupcall_unmute_participant",
+      "value": "Unmute"
+    },
+    {
+      "name": "groupcall_volume",
+      "value": "Volume"
+    },
+    {
+      "name": "history_read_at",
+      "value": "Read at "
+    },
+    {
+      "name": "infopanel_forum_disabled",
+      "value": "Forum disabled"
+    },
+    {
+      "name": "infopanel_forum_enabled",
+      "value": "Forum enabled"
+    },
+    {
+      "name": "infopanel_upgrade_done",
+      "value": "Upgraded to supergroup"
+    },
+    {
+      "name": "infopanel_upgrade_to_supergroup",
+      "value": "Upgrade to supergroup"
+    },
+    {
+      "name": "invite",
+      "value": "Invite"
+    },
+    {
+      "name": "invite_link",
+      "value": "Invite link"
+    },
+    {
+      "name": "invite_members_count_prefix",
+      "value": "Joined users ("
+    },
+    {
+      "name": "invite_members_joined_prefix",
+      "value": "Joined"
+    },
+    {
+      "name": "jump_failed",
+      "value": "Couldn't jump to message"
+    },
+    {
+      "name": "link_name",
+      "value": "Link name"
+    },
+    {
+      "name": "link_preview",
+      "value": "Link preview"
+    },
+    {
+      "name": "login_bot_token",
+      "value": "Log in with a Bot Token"
+    },
+    {
+      "name": "login_bot_token_back",
+      "value": "Back to phone number login"
+    },
+    {
+      "name": "login_bot_token_desc",
+      "value": "Log in as a bot using only its Bot Token"
+    },
+    {
+      "name": "login_bot_token_hint",
+      "value": "Enter the Bot Token (123456789:xxxx)"
+    },
+    {
+      "name": "login_bot_token_title",
+      "value": "Bot Token login"
+    },
+    {
+      "name": "login_code_resend",
+      "value": "Resend"
+    },
+    {
+      "name": "login_code_resend_in",
+      "value": "Resend in %1$ss"
+    },
+    {
+      "name": "login_password",
+      "value": "Two-Step Verification"
+    },
+    {
+      "name": "login_qr",
+      "value": "Log in by QR Code"
+    },
+    {
+      "name": "login_register",
+      "value": "Sign Up"
+    },
+    {
+      "name": "media_ts_failed",
+      "value": "Couldn't locate this media timestamp"
+    },
+    {
+      "name": "mute_tiny_days",
+      "value": "%1$dd"
+    },
+    {
+      "name": "mute_tiny_hours",
+      "value": "%1$dh"
+    },
+    {
+      "name": "mute_tiny_min",
+      "value": "%1$dm"
+    },
+    {
+      "name": "new_message",
+      "value": "New message"
+    },
+    {
+      "name": "no_invite_link",
+      "value": "No invite links yet"
+    },
+    {
+      "name": "no_send_permission",
+      "value": "You have no permission to send messages"
+    },
+    {
+      "name": "not_set",
+      "value": "Not set"
+    },
+    {
+      "name": "pause",
+      "value": "Pause"
+    },
+    {
+      "name": "pinned_message",
+      "value": "Pinned message"
+    },
+    {
+      "name": "play",
+      "value": "Play"
+    },
+    {
+      "name": "play_failed",
+      "value": "Failed to play"
+    },
+    {
+      "name": "poll_add_option_hint",
+      "value": "Enter a new option"
+    },
+    {
+      "name": "poll_add_option_ok",
+      "value": "Add"
+    },
+    {
+      "name": "poll_results_hidden",
+      "value": "Results will be shown after the poll ends"
+    },
+    {
+      "name": "pollopt_added_by_prefix",
+      "value": "Added by "
+    },
+    {
+      "name": "pollopt_added_by_suffix",
+      "value": ""
+    },
+    {
+      "name": "pollopt_added_other",
+      "value": "Added by another user"
+    },
+    {
+      "name": "pollopt_cannot_delete",
+      "value": "This option cannot be deleted"
+    },
+    {
+      "name": "pollopt_copy_link",
+      "value": "Copy link"
+    },
+    {
+      "name": "pollopt_copy_text",
+      "value": "Copy text"
+    },
+    {
+      "name": "pollopt_delete",
+      "value": "Delete option"
+    },
+    {
+      "name": "pollopt_deleted",
+      "value": "Option deleted"
+    },
+    {
+      "name": "pollopt_delete_failed",
+      "value": "Failed to delete option"
+    },
+    {
+      "name": "pollopt_link_copied",
+      "value": "Option link copied"
+    },
+    {
+      "name": "pollopt_link_failed",
+      "value": "Cannot generate option link"
+    },
+    {
+      "name": "pollopt_reply",
+      "value": "Reply to this option"
+    },
+    {
+      "name": "pollopt_text_copied",
+      "value": "Option text copied"
+    },
+    {
+      "name": "pollcomp_allow_add_option",
+      "value": "Allow adding options"
+    },
+    {
+      "name": "pollcomp_country_add",
+      "value": "Add"
+    },
+    {
+      "name": "pollcomp_country_input_placeholder",
+      "value": "Enter ISO country code (e.g. US)"
+    },
+    {
+      "name": "pollcomp_country_invalid",
+      "value": "Invalid country code, enter 2 letters"
+    },
+    {
+      "name": "pollcomp_country_max",
+      "value": "Up to %1$d countries"
+    },
+    {
+      "name": "pollcomp_country_popular",
+      "value": "Popular countries"
+    },
+    {
+      "name": "pollcomp_country_selected",
+      "value": "%1$d countries selected"
+    },
+    {
+      "name": "pollcomp_hide_results",
+      "value": "Hide results until closes"
+    },
+    {
+      "name": "pollcomp_hide_timed_only",
+      "value": "Only for timed polls"
+    },
+    {
+      "name": "pollcomp_limit_country",
+      "value": "Limit by country"
+    },
+    {
+      "name": "pollcomp_limit_country_hint",
+      "value": "All users can vote if empty"
+    },
+    {
+      "name": "pollcomp_limit_country_info",
+      "value": "Only users from chosen countries can vote"
+    },
+    {
+      "name": "pollcomp_members_channel_only",
+      "value": "Only works in channels"
+    },
+    {
+      "name": "pollcomp_members_only",
+      "value": "Only subscribers can vote"
+    },
+    {
+      "name": "pollcomp_quiz_no_add_option",
+      "value": "Not available in quiz polls"
+    },
+    {
+      "name": "pollcomp_quiz_no_revoting",
+      "value": "Not available in quiz polls"
+    },
+    {
+      "name": "pollcomp_revoting",
+      "value": "Allow changing vote"
+    },
+    {
+      "name": "pollcomp_shuffle",
+      "value": "Shuffle options"
+    },
+    {
+      "name": "pollcomp_timed",
+      "value": "Time limit"
+    },
+    {
+      "name": "pollpanel_anonymous",
+      "value": "Anonymous voting"
+    },
+    {
+      "name": "pollpanel_multiple",
+      "value": "Allow multiple answers"
+    },
+    {
+      "name": "pollpanel_quiz",
+      "value": "Quiz mode"
+    },
+    {
+      "name": "preset_colors",
+      "value": "Preset colors"
+    },
+    {
+      "name": "proxy_10s",
+      "value": "10 seconds"
+    },
+    {
+      "name": "proxy_5s",
+      "value": "5 seconds"
+    },
+    {
+      "name": "proxy_add",
+      "value": "Add proxy"
+    },
+    {
+      "name": "proxy_added",
+      "value": "Proxy added"
+    },
+    {
+      "name": "proxy_added_from_clipboard",
+      "value": "Proxy added from clipboard"
+    },
+    {
+      "name": "proxy_all_deleted",
+      "value": "All proxies deleted"
+    },
+    {
+      "name": "proxy_applied_from_link",
+      "value": "Proxy applied from link"
+    },
+    {
+      "name": "proxy_auto_switch",
+      "value": "Auto switch"
+    },
+    {
+      "name": "proxy_auto_switching",
+      "value": "Auto switching · "
+    },
+    {
+      "name": "proxy_clipboard_denied",
+      "value": "Clipboard access is not granted"
+    },
+    {
+      "name": "proxy_clipboard_empty",
+      "value": "No proxy link in clipboard (tg://proxy...)"
+    },
+    {
+      "name": "proxy_clipboard_read_failed",
+      "value": "Failed to read clipboard"
+    },
+    {
+      "name": "proxy_connected",
+      "value": "Connected"
+    },
+    {
+      "name": "proxy_connecting",
+      "value": "Connecting"
+    },
+    {
+      "name": "proxy_custom",
+      "value": "Custom proxy"
+    },
+    {
+      "name": "proxy_delete_all",
+      "value": "Delete all proxies"
+    },
+    {
+      "name": "proxy_delete_all_short",
+      "value": "Delete all"
+    },
+    {
+      "name": "proxy_direct_conn",
+      "value": " · Direct connection (no proxy)"
+    },
+    {
+      "name": "proxy_disable",
+      "value": "Disable proxy"
+    },
+    {
+      "name": "proxy_disconnected",
+      "value": "Disconnected"
+    },
+    {
+      "name": "proxy_exists",
+      "value": "This proxy already exists"
+    },
+    {
+      "name": "proxy_footnote",
+      "value": "Proxy is only used to connect to Telegram servers · IPv6 toggle is stored as a local preference"
+    },
+    {
+      "name": "proxy_http_no_share",
+      "value": "HTTP proxies can't be shared as links"
+    },
+    {
+      "name": "proxy_latency",
+      "value": " · latency "
+    },
+    {
+      "name": "proxy_link_copied",
+      "value": "Proxy link copied"
+    },
+    {
+      "name": "proxy_link_invalid",
+      "value": "Invalid proxy link"
+    },
+    {
+      "name": "proxy_list",
+      "value": "Proxy list"
+    },
+    {
+      "name": "proxy_mode",
+      "value": "Proxy mode"
+    },
+    {
+      "name": "proxy_need_server_port",
+      "value": "Please enter the server and port"
+    },
+    {
+      "name": "proxy_none",
+      "value": "No proxies"
+    },
+    {
+      "name": "proxy_nothing_to_share",
+      "value": "No proxies to share (SOCKS5/MTProto only)"
+    },
+    {
+      "name": "proxy_port_range",
+      "value": "Port range 1-65535"
+    },
+    {
+      "name": "proxy_qr",
+      "value": "Proxy QR code"
+    },
+    {
+      "name": "proxy_saved_sync_failed",
+      "value": "Proxy saved, failed to sync with TDLib"
+    },
+    {
+      "name": "proxy_secret_invalid",
+      "value": "Invalid secret: Base64Url, 16 bytes after decoding or 17 bytes with dd/ee prefix"
+    },
+    {
+      "name": "proxy_settings",
+      "value": "Proxy settings"
+    },
+    {
+      "name": "proxy_share",
+      "value": "Share proxy"
+    },
+    {
+      "name": "proxy_share_all",
+      "value": "Share all"
+    },
+    {
+      "name": "proxy_share_all_proxies",
+      "value": "Share all proxies"
+    },
+    {
+      "name": "proxy_switch_interval",
+      "value": "Switch interval"
+    },
+    {
+      "name": "proxy_syncing",
+      "value": "Syncing"
+    },
+    {
+      "name": "proxy_try_ipv6",
+      "value": "Try IPv6 connection"
+    },
+    {
+      "name": "proxy_updated",
+      "value": "Proxy updated"
+    },
+    {
+      "name": "react_failed",
+      "value": "Failed to react, please try again"
+    },
+    {
+      "name": "remaining",
+      "value": "Remaining"
+    },
+    {
+      "name": "removed",
+      "value": "Removed"
+    },
+    {
+      "name": "rights_updated",
+      "value": "Rights updated"
+    },
+    {
+      "name": "ring_global",
+      "value": "Global notification sound"
+    },
+    {
+      "name": "ring_global_title",
+      "value": "Choose global notification sound"
+    },
+    {
+      "name": "ring_preview",
+      "value": "Preview"
+    },
+    {
+      "name": "ring_system_default",
+      "value": "System default"
+    },
+    {
+      "name": "save_failed_retry",
+      "value": "Failed to save, please try again"
+    },
+    {
+      "name": "saved",
+      "value": "Saved"
+    },
+    {
+      "name": "send",
+      "value": "Send"
+    },
+    {
+      "name": "send_failed",
+      "value": "Failed to send"
+    },
+    {
+      "name": "attach_file_read_failed",
+      "value": "Failed to read file"
+    },
+    {
+      "name": "send_silently",
+      "value": "Send silently"
+    },
+    {
+      "name": "set_status_emoji",
+      "value": "Set status emoji"
+    },
+    {
+      "name": "setting_failed",
+      "value": "Failed to set"
+    },
+    {
+      "name": "sticker_set_open_failed",
+      "value": "Couldn't open the sticker set"
+    },
+    {
+      "name": "storage_exports_cleared",
+      "value": "Exported files cleared"
+    },
+    {
+      "name": "storage_exports_clearing",
+      "value": "Clearing…"
+    },
+    {
+      "name": "storage_exports_confirm",
+      "value": "This will delete all exported files (JSON and media copies) in the app sandbox. This cannot be undone. Continue?"
+    },
+    {
+      "name": "storage_exports_size",
+      "value": "Exported files"
+    },
+    {
+      "name": "storage_clear_exports",
+      "value": "Clear exported files"
+    },
+    {
+      "name": "story_reply_fail",
+      "value": "Couldn't send the reply"
+    },
+    {
+      "name": "story_reply_ph",
+      "value": "Reply to story…"
+    },
+    {
+      "name": "subscribed",
+      "value": "Subscribed"
+    },
+    {
+      "name": "tdlib_libs_hint",
+      "value": "Please check that libtdlib.so / libtdjson.so are packaged into entry/libs"
+    },
+    {
+      "name": "tdlib_load_failed",
+      "value": "Failed to load the TDLib engine"
+    },
+    {
+      "name": "transfer_ownership",
+      "value": "Transfer ownership"
+    },
+    {
+      "name": "unit_min",
+      "value": "min"
+    },
+    {
+      "name": "unit_people",
+      "value": "people"
+    },
+    {
+      "name": "unit_sec",
+      "value": "s"
+    },
+    {
+      "name": "unknown",
+      "value": "Unknown"
+    },
+    {
+      "name": "unmute_remain",
+      "value": "Unmute (%1$s left)"
+    },
+    {
+      "name": "unread_count_card_desc",
+      "value": "TGOH unread count and latest chat preview"
+    },
+    {
+      "name": "video_too_short",
+      "value": "Video is too short"
+    },
+    {
+      "name": "voice_too_short",
+      "value": "Voice message is too short"
+    },
+    {
+      "name": "wallpaper_set_failed",
+      "value": "Failed to set wallpaper"
+    },
+    {
+      "name": "win_close_failed",
+      "value": "Failed to close window"
+    },
+    {
+      "name": "win_minimize_failed",
+      "value": "Failed to minimize window"
+    },
+    {
+      "name": "duration_1w",
+      "value": "1 week"
+    },
+    {
+      "name": "duration_1m",
+      "value": "1 month"
+    },
+    {
+      "name": "ringtone_chime",
+      "value": "Chime"
+    },
+    {
+      "name": "ringtone_classic",
+      "value": "Classic"
+    },
+    {
+      "name": "ringtone_soft",
+      "value": "Soft"
+    },
+    {
+      "name": "ringtone_pulse",
+      "value": "Pulse"
+    },
+    {
+      "name": "module_desc",
+      "value": "TGOH - HarmonyOS Telegram client"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Unofficial Telegram client for HarmonyOS"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "TGOH"
+    },
+    {
+      "name": "keep_bg_reason",
+      "value": "Used to keep the connection alive in the background to receive messages in real time"
+    },
+    {
+      "name": "mic_reason",
+      "value": "Used for voice messages and calls"
+    },
+    {
+      "name": "camera_reason",
+      "value": "Used for photos, videos and video calls"
+    },
+    {
+      "name": "location_reason",
+      "value": "Used to send current location and share live location"
+    },
+    {
+      "name": "unread_messages",
+      "value": "Unread messages"
+    }
+  ]
+}

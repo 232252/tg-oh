@@ -1,0 +1,56 @@
+{
+  "color": [
+    {
+      "name": "pc_accent",
+      "value": "#2295E8"
+    },
+    {
+      "name": "pc_bg",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "pc_divider",
+      "value": "#E0E2E5"
+    },
+    {
+      "name": "pc_header",
+      "value": "#F0F2F5"
+    },
+    {
+      "name": "pc_header_glass",
+      "value": "#F0FFFFFF"
+    },
+    {
+      "name": "pc_hover",
+      "value": "#EDF4FA"
+    },
+    {
+      "name": "pc_online",
+      "value": "#34C759"
+    },
+    {
+      "name": "pc_overlay",
+      "value": "#66000000"
+    },
+    {
+      "name": "pc_red",
+      "value": "#E53935"
+    },
+    {
+      "name": "pc_text",
+      "value": "#111111"
+    },
+    {
+      "name": "pc_text_hint",
+      "value": "#9AA0A6"
+    },
+    {
+      "name": "pc_text_secondary",
+      "value": "#555555"
+    },
+    {
+      "name": "pc_warning",
+      "value": "#757575"
+    }
+  ]
+}

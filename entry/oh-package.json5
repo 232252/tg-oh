@@ -1,0 +1,29 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Unofficial Telegram client for HarmonyOS",
+  "main": "",
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    // V10 (V7) + X04: @ohos/webrtc 本地依赖 (ohpm CLI 网络超时, 手动下载 HAR 解包)
+    //   - 包内自带 libohos_webrtc.so (WebRTC M120+, arm64-v8a 11MB)
+    //   - 通话媒体层: RTPPeerConnection/DataChannel/AudioCapture/Camera/VideoRender
+    //   - 版本 1.0.0-rc2 (compatibleSdkVersion 15, 项目 compileSdk 26 编译无碍;
+    //     运行门控由 CallController.isWebRtcSupported() 兜底: cpuAbi 须含 arm64 (native 库仅 arm64-v8a) 且 sdkApiVersion >= 15)
+    //   - R52 X04: 上移至工程根 thirdparty/ (工程公共依赖), entry/core/uicomponents 同指,
+    //     消除 commons→entry 三层反向依赖 (F043/16/31/46 报告); .so 仍由 entry HAP 单副本打包
+    "@ohos/webrtc": "file:../thirdparty/@ohos_webrtc",
+    // 三层架构迁移 (B0): 9 个本地模块依赖 (file: 相对路径)
+    "@tgoh/core": "file:../commons/core",
+    "@tgoh/utils": "file:../commons/utils",
+    "@tgoh/uicomponents": "file:../commons/uicomponents",
+    // R64-V3: 音视频播放引擎模块 (EntryAbility 消费 MediaPlayer/PlayerState/PiPService)
+    "@tgoh/video": "file:../commons/video",
+    "@tgoh/dialogs": "file:../features/dialogs",
+    "@tgoh/history": "file:../features/history",
+    "@tgoh/settings": "file:../features/settings",
+    "@tgoh/search": "file:../features/search",
+    "@tgoh/mainwindow": "file:../features/mainwindow"
+  }
+}

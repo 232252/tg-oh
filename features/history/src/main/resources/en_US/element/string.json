@@ -1,0 +1,3152 @@
+{
+  "string": [
+    {
+      "name": "empty_chat_pc",
+      "value": "← Select a chat from the left"
+    },
+    {
+      "name": "empty_messages",
+      "value": "No messages"
+    },
+    {
+      "name": "empty_messages_hint",
+      "value": "Send your first message in the input box below"
+    },
+    {
+      "name": "jump_to_date",
+      "value": "Jump to date"
+    },
+    {
+      "name": "load_failed",
+      "value": "Failed to load messages"
+    },
+    {
+      "name": "retry",
+      "value": "Retry"
+    },
+    {
+      "name": "download_video",
+      "value": "Download video"
+    },
+    {
+      "name": "select_chat",
+      "value": "Select a chat"
+    },
+    {
+      "name": "unread_messages",
+      "value": "Unread messages"
+    },
+    {
+      "name": "notif_enable",
+      "value": "Enable notifications"
+    },
+    {
+      "name": "notif_messages",
+      "value": "Message notifications"
+    },
+    {
+      "name": "notif_messages_desc",
+      "value": "Show a system notification when new messages arrive"
+    },
+    {
+      "name": "notif_sound",
+      "value": "Sound"
+    },
+    {
+      "name": "notif_sound_desc",
+      "value": "Play a sound when notifications arrive"
+    },
+    {
+      "name": "notif_events",
+      "value": "Event notifications"
+    },
+    {
+      "name": "notif_events_desc",
+      "value": "Notify about system events such as joining groups"
+    },
+    {
+      "name": "notif_calls",
+      "value": "Call notifications"
+    },
+    {
+      "name": "notif_calls_desc",
+      "value": "Notify about incoming voice/video calls in the background"
+    },
+    {
+      "name": "notif_badge",
+      "value": "Unread badge"
+    },
+    {
+      "name": "notif_badge_desc",
+      "value": "Show the unread message count on the app icon"
+    },
+    {
+      "name": "notif_exceptions",
+      "value": "Exceptions"
+    },
+    {
+      "name": "settings_search_premium",
+      "value": "Telegram Premium Subscribe Upgrade Advanced Features Member Perks Star"
+    },
+    {
+      "name": "settings_search_clear_recent",
+      "value": "Clear Recent Searches Search History Privacy Cleanup"
+    },
+    {
+      "name": "settings_search_passcode",
+      "value": "Passcode Local Password Lock Unlock"
+    },
+    {
+      "name": "settings_search_downloads",
+      "value": "Downloads Download Path Tasks"
+    },
+    {
+      "name": "settings_search_scale",
+      "value": "Interface Scale Zoom Display Font Size Follow System 0.85x 1.3x"
+    },
+    {
+      "name": "settings_search_stickers",
+      "value": "Stickers Sticker Packs"
+    },
+    {
+      "name": "settings_search_wallpapers",
+      "value": "Wallpapers Chat Backgrounds"
+    },
+    {
+      "name": "settings_search_appearance",
+      "value": "Appearance Theme Dark Light Follow System"
+    },
+    {
+      "name": "settings_search_advanced",
+      "value": "Advanced Settings Proxy Experimental Optimization"
+    },
+    {
+      "name": "settings_search_faq",
+      "value": "Telegram FAQ Help Common Questions"
+    },
+    {
+      "name": "settings_search_edit_profile",
+      "value": "Edit Profile Name Avatar Username Bio"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "copy_failed",
+      "value": "Copy failed"
+    },
+    {
+      "name": "lang_zh_hans",
+      "value": "Simplified Chinese"
+    },
+    {
+      "name": "copy",
+      "value": "Copy"
+    },
+    {
+      "name": "copy_game_link",
+      "value": "Copy game link"
+    },
+    {
+      "name": "delete",
+      "value": "Delete"
+    },
+    {
+      "name": "edit",
+      "value": "Edit"
+    },
+    {
+      "name": "forward",
+      "value": "Forward"
+    },
+    {
+      "name": "start_secret_chat",
+      "value": "Start Secret Chat"
+    },
+    {
+      "name": "secret_chat_exists",
+      "value": "A secret chat with this user already exists. Opening it."
+    },
+    {
+      "name": "secret_chat_created",
+      "value": "Secret chat created"
+    },
+    {
+      "name": "secret_chat_create_failed",
+      "value": "Failed to create secret chat"
+    },
+    {
+      "name": "secret_state_pending",
+      "value": "Setting up secret chat, waiting for the other party…"
+    },
+    {
+      "name": "secret_state_closed",
+      "value": "This secret chat is closed, you can only view history"
+    },
+    {
+      "name": "game_link_copied",
+      "value": "Game link copied"
+    },
+    {
+      "name": "game_unsupported",
+      "value": "TGOH does not support games yet. Open it in another client"
+    },
+    {
+      "name": "open_btn",
+      "value": "Open"
+    },
+    {
+      "name": "open_game",
+      "value": "Open game"
+    },
+    {
+      "name": "open_game_confirm_msg",
+      "value": "\"%1$s\" will open the game page:\n%2$s"
+    },
+    {
+      "name": "open_game_confirm_title",
+      "value": "Open game?"
+    },
+    {
+      "name": "pin",
+      "value": "Pin"
+    },
+    {
+      "name": "quote",
+      "value": "Quote"
+    },
+    {
+      "name": "readers",
+      "value": "Who read it"
+    },
+    {
+      "name": "readers_unsupported",
+      "value": "Read details are not available for this message"
+    },
+    {
+      "name": "reply",
+      "value": "Reply"
+    },
+    {
+      "name": "report",
+      "value": "Report"
+    },
+    {
+      "name": "resend",
+      "value": "Resend"
+    },
+    {
+      "name": "save",
+      "value": "Save"
+    },
+    {
+      "name": "select",
+      "value": "Select"
+    },
+    {
+      "name": "share",
+      "value": "Share"
+    },
+    {
+      "name": "share_game",
+      "value": "Share game"
+    },
+    {
+      "name": "show_original",
+      "value": "Show original"
+    },
+    {
+      "name": "speech_re_recognize",
+      "value": "Recognize again"
+    },
+    {
+      "name": "speech_recognizing",
+      "value": "Recognizing…"
+    },
+    {
+      "name": "speech_retry",
+      "value": "To text (retry)"
+    },
+    {
+      "name": "speech_transcribe",
+      "value": "To text"
+    },
+    {
+      "name": "translate",
+      "value": "Translate"
+    },
+    {
+      "name": "unpin",
+      "value": "Unpin"
+    },
+    {
+      "name": "copied_selected",
+      "value": "Selected messages copied"
+    },
+    {
+      "name": "copy_selected_unavailable",
+      "value": "Copying selected messages is currently unavailable"
+    },
+    {
+      "name": "delete_failed",
+      "value": "Failed to delete"
+    },
+    {
+      "name": "delete_local_btn",
+      "value": "Delete for me"
+    },
+    {
+      "name": "delete_msg_confirm",
+      "value": "\"Delete for everyone\" will remove the message for all members; \"Delete for me\" only affects your device"
+    },
+    {
+      "name": "delete_msg_title",
+      "value": "Delete message"
+    },
+    {
+      "name": "link_public_only",
+      "value": "Only public chats support copying links"
+    },
+    {
+      "name": "message_link_copied",
+      "value": "Message link copied"
+    },
+    {
+      "name": "no_link",
+      "value": "This message cannot generate a link"
+    },
+    {
+      "name": "open_premium_failed",
+      "value": "Failed to open the Premium page"
+    },
+    {
+      "name": "pin_failed",
+      "value": "Failed to pin"
+    },
+    {
+      "name": "premium_unlock_hint",
+      "value": "Upgrade to Telegram Premium to unlock"
+    },
+    {
+      "name": "protected_no_copy",
+      "value": "This message is protected and cannot be copied"
+    },
+    {
+      "name": "read_at",
+      "value": "Read at %1$s"
+    },
+    {
+      "name": "read_time_failed",
+      "value": "Failed to get the read time"
+    },
+    {
+      "name": "read_time_my_privacy",
+      "value": "[Show] Go to settings to enable showing read time"
+    },
+    {
+      "name": "read_time_privacy",
+      "value": "The user's privacy settings do not allow viewing read time"
+    },
+    {
+      "name": "read_time_too_old",
+      "value": "The message is too old to get its read time"
+    },
+    {
+      "name": "read_time_unread",
+      "value": "Not read yet"
+    },
+    {
+      "name": "report_failed",
+      "value": "Failed to report"
+    },
+    {
+      "name": "report_message_confirm",
+      "value": "Report this message?"
+    },
+    {
+      "name": "report_message_title",
+      "value": "Report message"
+    },
+    {
+      "name": "report_multi_required",
+      "value": "This chat requires selecting multiple messages to report together"
+    },
+    {
+      "name": "report_selected_title",
+      "value": "Report selected messages"
+    },
+    {
+      "name": "report_selected_unavailable",
+      "value": "Reporting selected messages is currently unavailable"
+    },
+    {
+      "name": "report_text_required",
+      "value": "Enter additional details"
+    },
+    {
+      "name": "retry_in_secs",
+      "value": "Try again in %1$d seconds"
+    },
+    {
+      "name": "retry_later",
+      "value": "Please try again later"
+    },
+    {
+      "name": "revoke_btn",
+      "value": "Delete for everyone"
+    },
+    {
+      "name": "revoke_failed",
+      "value": "Failed to delete for everyone. The message may be too old or you lack permission"
+    },
+    {
+      "name": "save_failed_short",
+      "value": "Failed to save"
+    },
+    {
+      "name": "select_messages_first",
+      "value": "Select messages first"
+    },
+    {
+      "name": "selected_no_text",
+      "value": "No copyable text in the selected messages"
+    },
+    {
+      "name": "share_failed",
+      "value": "Share failed"
+    },
+    {
+      "name": "speech_failed",
+      "value": "Recognition failed. Try again later"
+    },
+    {
+      "name": "speech_premium_required",
+      "value": "Speech-to-text requires a Telegram Premium subscription"
+    },
+    {
+      "name": "speech_recognizing_toast",
+      "value": "Recognizing speech…"
+    },
+    {
+      "name": "speech_recognizing_video_toast",
+      "value": "Transcribing video message…"
+    },
+    {
+      "name": "speech_too_long",
+      "value": "Voice message too long to transcribe"
+    },
+    {
+      "name": "speech_too_long_with_limit",
+      "value": "Voice message too long to transcribe (trial: up to %1$d seconds)"
+    },
+    {
+      "name": "speech_transcribe_name",
+      "value": "Speech-to-text"
+    },
+    {
+      "name": "too_frequent",
+      "value": "Too many requests, "
+    },
+    {
+      "name": "translate_failed_no_support",
+      "value": "Translation failed or is not supported for this message"
+    },
+    {
+      "name": "translate_failed_service",
+      "value": "Translation failed (a translation service may be required)"
+    },
+    {
+      "name": "translate_lang_title",
+      "value": "Choose translation language"
+    },
+    {
+      "name": "translate_no_text",
+      "value": "No text to translate in this message"
+    },
+    {
+      "name": "trial_duration_suffix",
+      "value": " (up to %1$d seconds per message)"
+    },
+    {
+      "name": "trial_exhausted",
+      "value": "You have used up your free speech-to-text trials this week. Upgrade to Premium for unlimited transcription"
+    },
+    {
+      "name": "trial_left_full",
+      "value": "You have %1$d free speech-to-text trials left this week%2$s. Upgrade to Premium for unlimited transcription"
+    },
+    {
+      "name": "upgrade_premium",
+      "value": "Upgrade Premium"
+    },
+    {
+      "name": "download_original",
+      "value": "Download original"
+    },
+    {
+      "name": "composer_admin_only",
+      "value": "Only admins can send messages"
+    },
+    {
+      "name": "composer_you_muted",
+      "value": "You are muted"
+    },
+    {
+      "name": "composer_slow_mode_wait",
+      "value": "Slow mode: please wait a moment"
+    },
+    {
+      "name": "composer_uploading",
+      "value": "Uploading"
+    },
+    {
+      "name": "composer_msg_too_long",
+      "value": "Message exceeds 4096 characters, send it as a file"
+    },
+    {
+      "name": "composer_file_read_failed",
+      "value": "Failed to read file"
+    },
+    {
+      "name": "composer_files_partial_skipped",
+      "value": "Some files failed to read and were skipped"
+    },
+    {
+      "name": "composer_file_read_skipped",
+      "value": "Failed to read file, skipped"
+    },
+    {
+      "name": "composer_mic_permission",
+      "value": "Microphone permission is required to record"
+    },
+    {
+      "name": "composer_voice_send_failed",
+      "value": "Failed to send voice message"
+    },
+    {
+      "name": "composer_voice_cancelled",
+      "value": "Recording cancelled"
+    },
+    {
+      "name": "composer_voice_chat_switched",
+      "value": "Chat switched, recording cancelled"
+    },
+    {
+      "name": "composer_video_chat_switched",
+      "value": "Chat switched, video recording cancelled"
+    },
+    {
+      "name": "composer_voice_stopped_bg",
+      "value": "Recording stopped"
+    },
+    {
+      "name": "composer_voice_aborted",
+      "value": "Recording interrupted, discarded"
+    },
+    {
+      "name": "composer_camera_not_ready",
+      "value": "Camera not ready"
+    },
+    {
+      "name": "composer_video_cancelled",
+      "value": "Video recording cancelled"
+    },
+    {
+      "name": "composer_camera_permission",
+      "value": "Camera permission is required to record video messages"
+    },
+    {
+      "name": "composer_video_send_failed",
+      "value": "Failed to send video message"
+    },
+    {
+      "name": "composer_video_max_duration",
+      "value": "60-second limit reached, video sent automatically"
+    },
+    {
+      "name": "composer_edit_msg",
+      "value": "Edit message…"
+    },
+    {
+      "name": "composer_clear_input",
+      "value": "Clear input"
+    },
+    {
+      "name": "composer_scheduled",
+      "value": "Scheduled"
+    },
+    {
+      "name": "composer_schedule_failed",
+      "value": "Failed to schedule message"
+    },
+    {
+      "name": "composer_auto_delete_timer",
+      "value": "Auto-delete timer"
+    },
+    {
+      "name": "record_ttl_timer",
+      "value": "Message timer"
+    },
+    {
+      "name": "record_ttl_1s",
+      "value": "1 second"
+    },
+    {
+      "name": "record_ttl_5s",
+      "value": "5 seconds"
+    },
+    {
+      "name": "record_ttl_1m",
+      "value": "1 minute"
+    },
+    {
+      "name": "attach_temp_write_failed",
+      "value": "Failed to write temporary file"
+    },
+    {
+      "name": "attach_sent_as_file",
+      "value": "Sent as file"
+    },
+    {
+      "name": "attach_pick_failed",
+      "value": "Failed to pick file"
+    },
+    {
+      "name": "attach_capture_failed",
+      "value": "Capture failed or cancelled"
+    },
+    {
+      "name": "attach_contacts_empty",
+      "value": "Contacts are empty"
+    },
+    {
+      "name": "attach_pick_contact",
+      "value": "Select a contact to share"
+    },
+    {
+      "name": "attach_contact_sent",
+      "value": "Contact sent"
+    },
+    {
+      "name": "attach_contact_send_failed",
+      "value": "Failed to send contact"
+    },
+    {
+      "name": "attach_contacts_load_failed",
+      "value": "Failed to load contacts"
+    },
+    {
+      "name": "location_invalid_coords",
+      "value": "Enter valid coordinates (latitude -90~90, longitude -180~180)"
+    },
+    {
+      "name": "location_send_lat_prefix",
+      "value": "Send location: latitude"
+    },
+    {
+      "name": "location_lng_suffix",
+      "value": ", longitude"
+    },
+    {
+      "name": "location_sent",
+      "value": "Location sent"
+    },
+    {
+      "name": "duration_1d",
+      "value": "1 day"
+    },
+    {
+      "name": "autodelete_off",
+      "value": "Auto-delete is off"
+    },
+    {
+      "name": "autodelete_on",
+      "value": "New messages will be auto-deleted"
+    },
+    {
+      "name": "premium_required",
+      "value": "Telegram Premium required"
+    },
+    {
+      "name": "toggle_failed",
+      "value": "Failed to toggle"
+    },
+    {
+      "name": "slow_mode_wait",
+      "value": "Slow mode: please wait"
+    },
+    {
+      "name": "silent_on",
+      "value": "Silent send enabled"
+    },
+    {
+      "name": "silent_off",
+      "value": "Silent send disabled"
+    },
+    {
+      "name": "linkpreview_off",
+      "value": "Link preview disabled"
+    },
+    {
+      "name": "linkpreview_on",
+      "value": "Link preview enabled"
+    },
+    {
+      "name": "emoji_dur_1h",
+      "value": "1 hour"
+    },
+    {
+      "name": "emoji_dur_1d",
+      "value": "1 day"
+    },
+    {
+      "name": "emoji_dur_7d",
+      "value": "7 days"
+    },
+    {
+      "name": "emoji_dur_30d",
+      "value": "30 days"
+    },
+    {
+      "name": "emoji_status_set",
+      "value": "Status emoji set"
+    },
+    {
+      "name": "emoji_status_cleared",
+      "value": "Status emoji cleared"
+    },
+    {
+      "name": "emoji_status_expired",
+      "value": "Expired"
+    },
+    {
+      "name": "emoji_status_mins_left",
+      "value": "minutes left"
+    },
+    {
+      "name": "emoji_status_hours_left",
+      "value": "hours left"
+    },
+    {
+      "name": "emoji_status_days_left",
+      "value": "days left"
+    },
+    {
+      "name": "emoji_send_custom",
+      "value": "Send custom emoji"
+    },
+    {
+      "name": "emoji_clear_status",
+      "value": "Clear status"
+    },
+    {
+      "name": "emoji_clear_status_emoji",
+      "value": "Clear status emoji"
+    },
+    {
+      "name": "emoji_current_status",
+      "value": "Current status"
+    },
+    {
+      "name": "emoji_status_duration",
+      "value": "Status duration"
+    },
+    {
+      "name": "emoji_status_none",
+      "value": "No status emojis available"
+    },
+    {
+      "name": "emoji_status_tap_hint",
+      "value": "Tap to choose a status emoji"
+    },
+    {
+      "name": "emoji_status_premium",
+      "value": "Status emojis are a Telegram Premium feature. Upgrade to set one"
+    },
+    {
+      "name": "emoji_search_hint",
+      "value": "Search emoji (e.g. 笑/love/coffee)"
+    },
+    {
+      "name": "emoji_send_dice",
+      "value": "Send dice"
+    },
+    {
+      "name": "emoji_dice_stake",
+      "value": "Stake dice"
+    },
+    {
+      "name": "tab_recent",
+      "value": "Recent"
+    },
+    {
+      "name": "tab_emoji",
+      "value": "Emoji"
+    },
+    {
+      "name": "tab_animals",
+      "value": "Animals"
+    },
+    {
+      "name": "tab_food",
+      "value": "Food"
+    },
+    {
+      "name": "tab_activities",
+      "value": "Activities"
+    },
+    {
+      "name": "tab_travel",
+      "value": "Travel"
+    },
+    {
+      "name": "tab_objects",
+      "value": "Objects"
+    },
+    {
+      "name": "tab_symbols",
+      "value": "Symbols"
+    },
+    {
+      "name": "tab_flags",
+      "value": "Flags"
+    },
+    {
+      "name": "emoji_no_match",
+      "value": "No matching emoji found"
+    },
+    {
+      "name": "game_open_suffix",
+      "value": "」 will open the game page:\n"
+    },
+    {
+      "name": "game_start",
+      "value": "▶ Start game"
+    },
+    {
+      "name": "gif_unfavorite_btn",
+      "value": "★ Remove from favorites"
+    },
+    {
+      "name": "gif_favorite_btn",
+      "value": "☆ Favorite"
+    },
+    {
+      "name": "gif_no_match",
+      "value": "No matching GIFs found"
+    },
+    {
+      "name": "gif_no_favorites",
+      "value": "No favorite GIFs yet"
+    },
+    {
+      "name": "gif_fav_hint",
+      "value": "Right-click or long-press a GIF to favorite it here"
+    },
+    {
+      "name": "gif_unfavorited",
+      "value": "Removed from favorites"
+    },
+    {
+      "name": "gif_search_results",
+      "value": "Search results"
+    },
+    {
+      "name": "gif_search_hint",
+      "value": "Search GIFs…"
+    },
+    {
+      "name": "groupcall_starting",
+      "value": "Starting…"
+    },
+    {
+      "name": "groupcall_in_prefix",
+      "value": "in "
+    },
+    {
+      "name": "groupcall_mins_start",
+      "value": "minutes to start"
+    },
+    {
+      "name": "groupcall_start",
+      "value": "Start"
+    },
+    {
+      "name": "groupcall_start_failed",
+      "value": "Could not start voice chat"
+    },
+    {
+      "name": "groupcall_live",
+      "value": "Live"
+    },
+    {
+      "name": "groupcall_ended",
+      "value": "Call ended"
+    },
+    {
+      "name": "groupcall_live_badge",
+      "value": "🔴 Live ·"
+    },
+    {
+      "name": "groupcall_voice_badge",
+      "value": "Voice chat ·"
+    },
+    {
+      "name": "groupcall_speaker_failed",
+      "value": "Failed to switch speaker"
+    },
+    {
+      "name": "groupcall_record_failed",
+      "value": "Recording operation failed"
+    },
+    {
+      "name": "groupcall_invite_copied",
+      "value": "Invite link copied"
+    },
+    {
+      "name": "groupcall_invite_failed",
+      "value": "Failed to get invite link"
+    },
+    {
+      "name": "groupcall_speaking",
+      "value": "Speaking"
+    },
+    {
+      "name": "groupcall_raise_hand",
+      "value": "Raise hand"
+    },
+    {
+      "name": "groupcall_lower_hand",
+      "value": "Lower hand"
+    },
+    {
+      "name": "groupcall_me",
+      "value": "Me"
+    },
+    {
+      "name": "groupcall_participants",
+      "value": "Participants"
+    },
+    {
+      "name": "groupcall_live_short",
+      "value": "🔴 Live"
+    },
+    {
+      "name": "groupcall_voice_short",
+      "value": "🎙️ Voice chat"
+    },
+    {
+      "name": "groupcall_joining",
+      "value": "Joining call…"
+    },
+    {
+      "name": "groupcall_mute_hint",
+      "value": "Mute or press-and-hold to talk"
+    },
+    {
+      "name": "groupcall_speaker",
+      "value": "Speaker"
+    },
+    {
+      "name": "groupcall_stop_rec",
+      "value": "Stop recording"
+    },
+    {
+      "name": "groupcall_start_rec",
+      "value": "Start recording"
+    },
+    {
+      "name": "groupcall_copy_invite",
+      "value": "Copy invite link"
+    },
+    {
+      "name": "groupcall_leave",
+      "value": "Leave"
+    },
+    {
+      "name": "groupcall_end",
+      "value": "End call"
+    },
+    {
+      "name": "history_report_switched",
+      "value": "Chat switched, please report again"
+    },
+    {
+      "name": "history_report_select_first",
+      "value": "Select the messages to report first"
+    },
+    {
+      "name": "history_report_reselect",
+      "value": "Select messages again, then tap \"Report selected\""
+    },
+    {
+      "name": "history_my_notes",
+      "value": "My Notes"
+    },
+    {
+      "name": "history_hide_author",
+      "value": "Hide author"
+    },
+    {
+      "name": "history_from",
+      "value": "from"
+    },
+    {
+      "name": "history_topic_actions",
+      "value": "Topic actions"
+    },
+    {
+      "name": "history_pin_action_failed",
+      "value": "Failed to pin"
+    },
+    {
+      "name": "history_clear_topic",
+      "value": "Clear topic history"
+    },
+    {
+      "name": "history_clear_topic_confirm",
+      "value": "Delete all saved messages in this topic?"
+    },
+    {
+      "name": "history_clear_failed",
+      "value": "Failed to clear"
+    },
+    {
+      "name": "history_search_input",
+      "value": "Enter search text"
+    },
+    {
+      "name": "history_search_failed",
+      "value": "Search failed"
+    },
+    {
+      "name": "placeholder_photo",
+      "value": "[Photo]"
+    },
+    {
+      "name": "placeholder_message",
+      "value": "[Message]"
+    },
+    {
+      "name": "history_no_msg_date",
+      "value": "No messages on this date"
+    },
+    {
+      "name": "history_chat_info_failed",
+      "value": "Could not get chat info"
+    },
+    {
+      "name": "history_call_back_failed",
+      "value": "Could not call back"
+    },
+    {
+      "name": "history_media_not_downloaded",
+      "value": "Media not downloaded yet"
+    },
+    {
+      "name": "history_topic_no_msgs",
+      "value": "No messages for this topic in the chat"
+    },
+    {
+      "name": "history_topic_search_failed",
+      "value": "Topic search failed"
+    },
+    {
+      "name": "history_select_max_100",
+      "value": "Select up to 100 messages"
+    },
+    {
+      "name": "history_msg_count_suffix",
+      "value": "messages"
+    },
+    {
+      "name": "history_delete_confirm_detail",
+      "value": "\"Revoke\" is visible to all members and deletes it; \"Delete for me\" only affects your device"
+    },
+    {
+      "name": "history_revoke_partial_failed",
+      "value": "Failed to revoke, some messages may have expired or lack permission"
+    },
+    {
+      "name": "history_msg_gone",
+      "value": "Message no longer exists or was deleted"
+    },
+    {
+      "name": "history_saved_search_hint",
+      "value": "Search saved messages…"
+    },
+    {
+      "name": "history_saved_search_label",
+      "value": "Search saved messages"
+    },
+    {
+      "name": "tag_label",
+      "value": "Tag"
+    },
+    {
+      "name": "history_unread_99plus",
+      "value": "↓ 99+ unread"
+    },
+    {
+      "name": "history_unread_suffix",
+      "value": "unread"
+    },
+    {
+      "name": "history_back_arrow",
+      "value": "← Back"
+    },
+    {
+      "name": "history_back_to_source",
+      "value": "Back to jump source"
+    },
+    {
+      "name": "history_clear_mentions",
+      "value": "Clear all unread @"
+    },
+    {
+      "name": "history_jump_unread",
+      "value": "Jump to unread"
+    },
+    {
+      "name": "history_total_prefix",
+      "value": "Total "
+    },
+    {
+      "name": "history_results_suffix",
+      "value": "results"
+    },
+    {
+      "name": "history_no_match_msg",
+      "value": "No matching messages"
+    },
+    {
+      "name": "history_load_more",
+      "value": "Load more"
+    },
+    {
+      "name": "edit_history_last_edit",
+      "value": "Latest edit"
+    },
+    {
+      "name": "edit_history_edit_time",
+      "value": "Edit time"
+    },
+    {
+      "name": "edit_history_from",
+      "value": "Before"
+    },
+    {
+      "name": "edit_history_to",
+      "value": "After"
+    },
+    {
+      "name": "edit_history_no_snapshot",
+      "value": "No content change observed on this device (the message was edited on another device)"
+    },
+    {
+      "name": "edit_history_title",
+      "value": "Edit history"
+    },
+    {
+      "name": "edit_history_times",
+      "value": "Edited"
+    },
+    {
+      "name": "edit_history_times_suffix",
+      "value": " times"
+    },
+    {
+      "name": "edit_history_current",
+      "value": "Current content"
+    },
+    {
+      "name": "edit_history_no_text",
+      "value": "[No text]"
+    },
+    {
+      "name": "edit_history_empty",
+      "value": "No edit history yet"
+    },
+    {
+      "name": "edit_history_note",
+      "value": "The server-side edit history API is deprecated; only edits observed on this device can be recorded"
+    },
+    {
+      "name": "edit_history_media_thumb",
+      "value": "Media thumbnail"
+    },
+    {
+      "name": "media_no_discussion",
+      "value": "This channel has no linked discussion group"
+    },
+    {
+      "name": "media_comments_failed",
+      "value": "Could not open comments"
+    },
+    {
+      "name": "media_comments_btn",
+      "value": "💬 Comments"
+    },
+    {
+      "name": "msgmenu_gif_unavailable",
+      "value": "GIF file unavailable"
+    },
+    {
+      "name": "msgmenu_gif_favorited",
+      "value": "GIF favorited"
+    },
+    {
+      "name": "msgmenu_gif_favorite_failed",
+      "value": "Failed to favorite GIF"
+    },
+    {
+      "name": "msgmenu_save_gif",
+      "value": "Save GIF"
+    },
+    {
+      "name": "placeholder_image_full",
+      "value": "[Image]"
+    },
+    {
+      "name": "placeholder_audio",
+      "value": "[Audio]"
+    },
+    {
+      "name": "msground_new_reaction",
+      "value": "New reaction"
+    },
+    {
+      "name": "msground_new_poll_votes",
+      "value": "NEW"
+    },
+    {
+      "name": "msground_bot_reply_req",
+      "value": "🤖 Bot requests a reply"
+    },
+    {
+      "name": "msground_open_link_q",
+      "value": "Open link?"
+    },
+    {
+      "name": "msground_ext_link_suffix",
+      "value": "」 requests to open an external link:\n"
+    },
+    {
+      "name": "msground_notice",
+      "value": "Notice"
+    },
+    {
+      "name": "msground_request_failed",
+      "value": "Request failed"
+    },
+    {
+      "name": "msground_btn_pwd_confirm",
+      "value": "This button requires password confirmation in a Telegram client"
+    },
+    {
+      "name": "msground_pay_unsupported",
+      "value": "TGOH does not support in-app payments yet, please complete it in another client"
+    },
+    {
+      "name": "msground_share_phone",
+      "value": "Share phone number"
+    },
+    {
+      "name": "msground_phone_req_suffix",
+      "value": "」 requests your phone number. It will be sent to them after you confirm"
+    },
+    {
+      "name": "msground_phone_not_bound",
+      "value": "This account has no phone number to share"
+    },
+    {
+      "name": "msground_phone_sent",
+      "value": "Phone number sent"
+    },
+    {
+      "name": "msground_btn_invalid",
+      "value": "Invalid button data"
+    },
+    {
+      "name": "msground_btn_unsupported",
+      "value": "This button type is not supported yet"
+    },
+    {
+      "name": "msground_invalid_coords",
+      "value": "Enter valid coordinates"
+    },
+    {
+      "name": "msground_send_location",
+      "value": "Send location"
+    },
+    {
+      "name": "msground_lat_hint",
+      "value": "Latitude (-90 ~ 90)"
+    },
+    {
+      "name": "msground_lng_hint",
+      "value": "Longitude (-180 ~ 180)"
+    },
+    {
+      "name": "msground_contact_shared",
+      "value": "Contact shared"
+    },
+    {
+      "name": "msground_contact_share_failed",
+      "value": "Share failed, the contact may not qualify"
+    },
+    {
+      "name": "msground_pick_contact",
+      "value": "Select contact"
+    },
+    {
+      "name": "msground_sharing",
+      "value": "Sharing…"
+    },
+    {
+      "name": "msground_chat_shared",
+      "value": "Chat shared"
+    },
+    {
+      "name": "msground_chat_share_failed",
+      "value": "Share failed, the chat may not qualify"
+    },
+    {
+      "name": "msground_pick_chat",
+      "value": "Select chat"
+    },
+    {
+      "name": "msground_no_share_chat",
+      "value": "No chats to share"
+    },
+    {
+      "name": "msground_story",
+      "value": "Story"
+    },
+    {
+      "name": "msground_mentioned",
+      "value": "Mentioned you"
+    },
+    {
+      "name": "msground_view_story",
+      "value": "View story"
+    },
+    {
+      "name": "service_title_change_tpl",
+      "value": "✏️ Group renamed to 「"
+    },
+    {
+      "name": "service_group_create_tpl",
+      "value": "🎉 Group created 「"
+    },
+    {
+      "name": "service_actor_prefix",
+      "value": ""
+    },
+    {
+      "name": "service_added_suffix",
+      "value": " added to the group"
+    },
+    {
+      "name": "service_removed_suffix",
+      "value": " removed from the group"
+    },
+    {
+      "name": "service_pin_tpl",
+      "value": "📌 Pinned message: 「"
+    },
+    {
+      "name": "service_revoked",
+      "value": "↩️ Message revoked"
+    },
+    {
+      "name": "service_system",
+      "value": "System message"
+    },
+    {
+      "name": "text_expand_all",
+      "value": "Expand all"
+    },
+    {
+      "name": "poll_no_stats",
+      "value": "No statistics yet"
+    },
+    {
+      "name": "poll_stats_load_failed",
+      "value": "Failed to load statistics chart"
+    },
+    {
+      "name": "poll_add_option_disabled",
+      "value": "This poll cannot add options"
+    },
+    {
+      "name": "poll_option_added",
+      "value": "Option added"
+    },
+    {
+      "name": "poll_option_add_failed",
+      "value": "Failed to add option"
+    },
+    {
+      "name": "poll_view_options",
+      "value": "View options"
+    },
+    {
+      "name": "poll_voters",
+      "value": "Voters"
+    },
+    {
+      "name": "poll_stats_tab",
+      "value": "📈 Statistics"
+    },
+    {
+      "name": "poll_view_stats",
+      "value": "View poll statistics"
+    },
+    {
+      "name": "poll_anon_hint",
+      "value": "Anonymous polls do not show voters"
+    },
+    {
+      "name": "poll_load_retry",
+      "value": "Load failed, please retry"
+    },
+    {
+      "name": "poll_no_voters",
+      "value": "No voters yet"
+    },
+    {
+      "name": "poll_stats_chart_label",
+      "value": "Vote counts over time (simplified bar chart)"
+    },
+    {
+      "name": "poll_add_option",
+      "value": "+ Add option"
+    },
+    {
+      "name": "poll_add_option_btn",
+      "value": "Add option"
+    },
+    {
+      "name": "poll_option_placeholder",
+      "value": "New option text"
+    },
+    {
+      "name": "poll_option_send",
+      "value": "Send new option"
+    },
+    {
+      "name": "poll_option_add_cancel",
+      "value": "Cancel adding option"
+    },
+    {
+      "name": "poll_ended",
+      "value": "Poll ended"
+    },
+    {
+      "name": "poll_ended_add_option",
+      "value": "This poll can no longer accept options"
+    },
+    {
+      "name": "reaction_delete",
+      "value": "Remove reaction"
+    },
+    {
+      "name": "reaction_delete_confirm",
+      "value": "Remove this user's reaction?"
+    },
+    {
+      "name": "reaction_delete_failed",
+      "value": "Failed to remove reaction"
+    },
+    {
+      "name": "reaction_no_users",
+      "value": "No reactions yet"
+    },
+    {
+      "name": "reaction_search_hint",
+      "value": "Search reactions"
+    },
+    {
+      "name": "reaction_no_match",
+      "value": "No matching reactions found"
+    },
+    {
+      "name": "reaction_no_recent",
+      "value": "No recent reactions"
+    },
+    {
+      "name": "reaction_recent",
+      "value": "Recently used"
+    },
+    {
+      "name": "reaction_server",
+      "value": "Server reactions"
+    },
+    {
+      "name": "reaction_tab_gestures",
+      "value": "Gestures"
+    },
+    {
+      "name": "reaction_tab_hearts",
+      "value": "Hearts"
+    },
+    {
+      "name": "today",
+      "value": "Today"
+    },
+    {
+      "name": "schedule_custom",
+      "value": "Custom time"
+    },
+    {
+      "name": "schedule_silent",
+      "value": "Send silently"
+    },
+    {
+      "name": "remind_me",
+      "value": "Remind me"
+    },
+    {
+      "name": "remind_title",
+      "value": "Set reminder"
+    },
+    {
+      "name": "remind_in_1h",
+      "value": "In 1 hour"
+    },
+    {
+      "name": "remind_in_3h",
+      "value": "In 3 hours"
+    },
+    {
+      "name": "remind_in_1d",
+      "value": "In 1 day"
+    },
+    {
+      "name": "remind_in_3d",
+      "value": "In 3 days"
+    },
+    {
+      "name": "remind_custom",
+      "value": "Custom"
+    },
+    {
+      "name": "scheduled_sent_now",
+      "value": "Sent now"
+    },
+    {
+      "name": "scheduled_rescheduled",
+      "value": "Rescheduled"
+    },
+    {
+      "name": "scheduled_empty_content",
+      "value": "Content cannot be empty"
+    },
+    {
+      "name": "scheduled_edited",
+      "value": "Edited"
+    },
+    {
+      "name": "scheduled_delete",
+      "value": "Delete scheduled message"
+    },
+    {
+      "name": "scheduled_delete_confirm",
+      "value": "Cancel this scheduled message?"
+    },
+    {
+      "name": "scheduled_title",
+      "value": "Scheduled messages"
+    },
+    {
+      "name": "scheduled_count_prefix",
+      "value": "Scheduled messages ("
+    },
+    {
+      "name": "scheduled_hint",
+      "value": "Press and hold the send button to schedule"
+    },
+    {
+      "name": "scheduled_reschedule",
+      "value": "Reschedule"
+    },
+    {
+      "name": "scheduled_send_now",
+      "value": "Send now"
+    },
+    {
+      "name": "scheduled_edit",
+      "value": "Edit scheduled message"
+    },
+    {
+      "name": "scheduled_input_hint",
+      "value": "Enter new content…"
+    },
+    {
+      "name": "sendbox_send_photo",
+      "value": "Send photo"
+    },
+    {
+      "name": "sendbox_send_file",
+      "value": "Send file"
+    },
+    {
+      "name": "sendbox_photo",
+      "value": "Photo"
+    },
+    {
+      "name": "sendbox_size_unknown",
+      "value": "Size unknown"
+    },
+    {
+      "name": "sendbox_as_photo_on",
+      "value": "Send as photo ✓"
+    },
+    {
+      "name": "sendbox_as_photo",
+      "value": "Send as photo"
+    },
+    {
+      "name": "sendbox_compress_on",
+      "value": "Compress ✓"
+    },
+    {
+      "name": "sendbox_compress",
+      "value": "Compress"
+    },
+    {
+      "name": "sendbox_compress_photo",
+      "value": "Compress photo"
+    },
+    {
+      "name": "sendbox_mask_on",
+      "value": "Add mask ✓"
+    },
+    {
+      "name": "sendbox_mask",
+      "value": "Add mask"
+    },
+    {
+      "name": "sendbox_silent_on",
+      "value": "Send silently ✓"
+    },
+    {
+      "name": "sendbox_caption_hint",
+      "value": "Add a caption…"
+    },
+    {
+      "name": "sharegame_chat_denied",
+      "value": "This chat does not allow sharing games"
+    },
+    {
+      "name": "sharegame_incomplete",
+      "value": "Game info is incomplete, cannot share"
+    },
+    {
+      "name": "sharegame_sent",
+      "value": "Game message sent"
+    },
+    {
+      "name": "send_failed_retry",
+      "value": "Send failed, please retry"
+    },
+    {
+      "name": "sharegame_copy_incomplete",
+      "value": "Game info is incomplete, cannot copy link"
+    },
+    {
+      "name": "sharegame_link_failed",
+      "value": "Could not get game link"
+    },
+    {
+      "name": "sharegame_link_copied",
+      "value": "Game link copied"
+    },
+    {
+      "name": "sharegame_send_denied",
+      "value": "This chat does not allow sending games"
+    },
+    {
+      "name": "sticker_copy",
+      "value": "Copy sticker"
+    },
+    {
+      "name": "sticker_open_set",
+      "value": "Open sticker set"
+    },
+    {
+      "name": "sticker_remove_pack",
+      "value": "Remove sticker pack"
+    },
+    {
+      "name": "sticker_remove_confirm_tpl",
+      "value": "Remove 「"
+    },
+    {
+      "name": "sticker_delete_set",
+      "value": "Delete sticker set"
+    },
+    {
+      "name": "sticker_delete_confirm_tpl",
+      "value": "Permanently delete 「"
+    },
+    {
+      "name": "sticker_delete_confirm_suffix",
+      "value": "」? This cannot be undone."
+    },
+    {
+      "name": "sticker_animated_copy_unsupported",
+      "value": "Animated stickers cannot be copied yet"
+    },
+    {
+      "name": "sticker_copied",
+      "value": "Sticker copied"
+    },
+    {
+      "name": "sticker_set_not_found",
+      "value": "Sticker set not found"
+    },
+    {
+      "name": "sticker_refresh_trending",
+      "value": "Refresh trending stickers"
+    },
+    {
+      "name": "sticker_no_favorites",
+      "value": "No favorite stickers"
+    },
+    {
+      "name": "sticker_no_recent",
+      "value": "No recently used stickers"
+    },
+    {
+      "name": "sticker_no_archived",
+      "value": "No archived stickers"
+    },
+    {
+      "name": "sticker_none",
+      "value": "No stickers"
+    },
+    {
+      "name": "sticker_fav_hint",
+      "value": "Long-press or right-click a sticker to favorite it here"
+    },
+    {
+      "name": "sticker_favorites",
+      "value": "Favorite stickers"
+    },
+    {
+      "name": "sticker_item_hint",
+      "value": "Tap to send, right-click or long-press for more"
+    },
+    {
+      "name": "sticker_recent_hint",
+      "value": "Stickers you send are recorded here"
+    },
+    {
+      "name": "stickersearch_hint",
+      "value": "Search sticker packs…"
+    },
+    {
+      "name": "stickersearch_trending_title",
+      "value": "🔥 Trending stickers"
+    },
+    {
+      "name": "stickersearch_failed",
+      "value": "Search failed, try again later"
+    },
+    {
+      "name": "stickersearch_trending",
+      "value": "🔥 Trending"
+    },
+    {
+      "name": "stickersearch_no_match",
+      "value": "No matching stickers"
+    },
+    {
+      "name": "stickersearch_no_pack",
+      "value": "No sticker packs found"
+    },
+    {
+      "name": "stickersearch_input_hint",
+      "value": "Type keywords to search sticker packs"
+    },
+    {
+      "name": "stickertabs_move_up",
+      "value": "Move up"
+    },
+    {
+      "name": "stickertabs_move_down",
+      "value": "Move down"
+    },
+    {
+      "name": "stickertabs_fav",
+      "value": "Favorites"
+    },
+    {
+      "name": "entity_code",
+      "value": "Code"
+    },
+    {
+      "name": "entity_pick_open",
+      "value": "Choose what to open"
+    },
+    {
+      "name": "entity_open_ext_link",
+      "value": "Open external link?"
+    },
+    {
+      "name": "entity_email",
+      "value": "Email"
+    },
+    {
+      "name": "entity_card_number",
+      "value": "Card number"
+    },
+    {
+      "name": "entity_card_not_found",
+      "value": "Card info not found"
+    },
+    {
+      "name": "entity_card_info",
+      "value": "Bank card info"
+    },
+    {
+      "name": "entity_query_failed",
+      "value": "Query failed"
+    },
+    {
+      "name": "shared_music_tab",
+      "value": "Music"
+    },
+    {
+      "name": "player_now_playing",
+      "value": "Now playing"
+    },
+    {
+      "name": "player_close",
+      "value": "Close player"
+    },
+    {
+      "name": "player_prev",
+      "value": "Previous track"
+    },
+    {
+      "name": "player_next",
+      "value": "Next track"
+    },
+    {
+      "name": "player_current_prefix",
+      "value": "Now playing:"
+    },
+    {
+      "name": "player_progress",
+      "value": "Playback progress"
+    },
+    {
+      "name": "player_mode_sequence",
+      "value": "Sequential"
+    },
+    {
+      "name": "player_mode_list_loop",
+      "value": "List loop"
+    },
+    {
+      "name": "player_mode_single_loop",
+      "value": "Repeat one"
+    },
+    {
+      "name": "pollcontroller_select_option",
+      "value": "Select an option first"
+    },
+    {
+      "name": "pollcontroller_vote_failed",
+      "value": "Vote failed, please retry"
+    },
+    {
+      "name": "pollcontroller_no_votes",
+      "value": "No one voted for this option yet"
+    },
+    {
+      "name": "pollcontroller_voters_failed",
+      "value": "Failed to get voters"
+    },
+    {
+      "name": "webpreview_remove",
+      "value": "Remove preview"
+    },
+    {
+      "name": "loading_dots",
+      "value": "Loading…"
+    },
+    {
+      "name": "upload_sent",
+      "value": "Sent"
+    },
+    {
+      "name": "upload_failed_retry",
+      "value": "Upload failed, tap to retry"
+    },
+    {
+      "name": "upload_retry",
+      "value": "Retry upload"
+    },
+    {
+      "name": "upload_cancel",
+      "value": "Cancel upload"
+    },
+    {
+      "name": "readers_other",
+      "value": "The other user"
+    },
+    {
+      "name": "readers_my_privacy",
+      "value": "Your privacy settings hide read time"
+    },
+    {
+      "name": "readers_privacy_hint",
+      "value": "[Show] Go to Settings → Privacy to show read time"
+    },
+    {
+      "name": "readers_detail_title",
+      "value": "Read details"
+    },
+    {
+      "name": "readers_none",
+      "value": "No read records yet"
+    },
+    {
+      "name": "mjump_by_date",
+      "value": "Jump to date"
+    },
+    {
+      "name": "yesterday",
+      "value": "Yesterday"
+    },
+    {
+      "name": "mjump_7d",
+      "value": "Last 7 days"
+    },
+    {
+      "name": "mjump_30d",
+      "value": "Last 30 days"
+    },
+    {
+      "name": "mjump_go",
+      "value": "Jump to this date"
+    },
+    {
+      "name": "shared_open_link",
+      "value": "Open link"
+    },
+    {
+      "name": "shared_jump_msg",
+      "value": "Jump to message"
+    },
+    {
+      "name": "shared_load_failed_prefix",
+      "value": "Load failed:"
+    },
+    {
+      "name": "shared_no_match",
+      "value": "No matching content"
+    },
+    {
+      "name": "shared_none_after_date",
+      "value": "No shared media after this date"
+    },
+    {
+      "name": "shared_no_music",
+      "value": "No music"
+    },
+    {
+      "name": "shared_none",
+      "value": "No shared media"
+    },
+    {
+      "name": "shared_early_date_note",
+      "value": "That date is too far back, jumped to the earliest loadable range"
+    },
+    {
+      "name": "shared_jump_failed_prefix",
+      "value": "Jump failed:"
+    },
+    {
+      "name": "shared_media_download_failed",
+      "value": "Media download failed"
+    },
+    {
+      "name": "shared_downloaded",
+      "value": "Downloaded to local cache"
+    },
+    {
+      "name": "shared_open_link_failed",
+      "value": "Could not open link"
+    },
+    {
+      "name": "shared_delete_no_ctx",
+      "value": "Cannot delete: message context missing"
+    },
+    {
+      "name": "shared_share_download_failed",
+      "value": "Download failed, cannot share"
+    },
+    {
+      "name": "shared_voice_download_failed",
+      "value": "Voice download failed"
+    },
+    {
+      "name": "shared_title",
+      "value": "Shared media"
+    },
+    {
+      "name": "shared_search_hint",
+      "value": "Search shared media"
+    },
+    {
+      "name": "shared_calendar",
+      "value": "Calendar"
+    },
+    {
+      "name": "shared_voice_resume",
+      "value": "Resume"
+    },
+    {
+      "name": "webapp_tos_title",
+      "value": "Terms of Service"
+    },
+    {
+      "name": "webapp_tos_text",
+      "value": "Before opening a WebApp, confirm you understand and agree to Telegram's third-party app Terms of Service."
+    },
+    {
+      "name": "webapp_tos_agree",
+      "value": "Agree and continue"
+    },
+    {
+      "name": "webapp_unverified_title",
+      "value": "Open unverified WebApp?"
+    },
+    {
+      "name": "webapp_unverified_text",
+      "value": "」 is not verified by Telegram and may contain malicious content or collect your personal information. Open anyway?"
+    },
+    {
+      "name": "webapp_open_anyway",
+      "value": "Open anyway"
+    },
+    {
+      "name": "webapp_back",
+      "value": "Back to WebApp"
+    },
+    {
+      "name": "webapp_open_browser",
+      "value": "Open in browser"
+    },
+    {
+      "name": "webapp_refresh",
+      "value": "Refresh"
+    },
+    {
+      "name": "webapp_ssl_error",
+      "value": "SSL certificate error, blocked"
+    },
+    {
+      "name": "webapp_securing",
+      "value": "Confirming securely…"
+    },
+    {
+      "name": "location_geo_failed",
+      "value": "Location failed, check location permission and retry"
+    },
+    {
+      "name": "location_pick_chat_first",
+      "value": "Select a chat first"
+    },
+    {
+      "name": "location_venue_name_req",
+      "value": "Enter a venue name"
+    },
+    {
+      "name": "location_venue_sent",
+      "value": "Venue sent"
+    },
+    {
+      "name": "location_live_started",
+      "value": "Live location sharing started"
+    },
+    {
+      "name": "location_stopped",
+      "value": "Sharing stopped"
+    },
+    {
+      "name": "location_stop_failed",
+      "value": "Failed to stop, please retry"
+    },
+    {
+      "name": "location_venue",
+      "value": "Venue"
+    },
+    {
+      "name": "location_live",
+      "value": "Live location"
+    },
+    {
+      "name": "location_live_badge",
+      "value": "📍 Sharing live location"
+    },
+    {
+      "name": "location_live_note",
+      "value": "Sharing continues after closing this panel; you can stop it anytime"
+    },
+    {
+      "name": "location_stop_share",
+      "value": "Stop sharing"
+    },
+    {
+      "name": "location_lat",
+      "value": "Latitude"
+    },
+    {
+      "name": "location_lng",
+      "value": "Longitude"
+    },
+    {
+      "name": "location_locating",
+      "value": "Locating…"
+    },
+    {
+      "name": "location_locate_btn",
+      "value": "📡 Locate"
+    },
+    {
+      "name": "location_open_map",
+      "value": "Open map"
+    },
+    {
+      "name": "location_map_hint",
+      "value": "Enter coordinates or tap locate to preview the map"
+    },
+    {
+      "name": "location_venue_name",
+      "value": "Venue name"
+    },
+    {
+      "name": "location_address_opt",
+      "value": "Address (optional)"
+    },
+    {
+      "name": "location_send_venue",
+      "value": "Send venue"
+    },
+    {
+      "name": "location_start_live",
+      "value": "Start live location"
+    },
+    {
+      "name": "location_live_15m",
+      "value": "15 minutes"
+    },
+    {
+      "name": "location_live_8h",
+      "value": "8 hours"
+    },
+    {
+      "name": "attach_btn",
+      "value": "Attach"
+    },
+    {
+      "name": "attach_restrict_photo",
+      "value": "Admins have restricted sending photos"
+    },
+    {
+      "name": "attach_restrict_file",
+      "value": "Admins have restricted sending files"
+    },
+    {
+      "name": "attach_restrict_capture",
+      "value": "Admins have restricted taking photos"
+    },
+    {
+      "name": "attach_restrict_poll",
+      "value": "Admins have restricted starting polls"
+    },
+    {
+      "name": "attach_restrict_contact",
+      "value": "Admins have restricted sending contacts"
+    },
+    {
+      "name": "attach_restrict_location",
+      "value": "Admins have restricted sending locations"
+    },
+    {
+      "name": "attach_restrict_format",
+      "value": "Admins have restricted formatted text"
+    },
+    {
+      "name": "attach_no_permission",
+      "value": "No permission for this action"
+    },
+    {
+      "name": "attach_album",
+      "value": "Album"
+    },
+    {
+      "name": "attach_capture",
+      "value": "Take photo"
+    },
+    {
+      "name": "attach_format",
+      "value": "Formatting"
+    },
+    {
+      "name": "bot_commands_menu",
+      "value": "Commands menu"
+    },
+    {
+      "name": "status_views_suffix",
+      "value": "views"
+    },
+    {
+      "name": "status_forwards_suffix",
+      "value": "forwards"
+    },
+    {
+      "name": "call_missed",
+      "value": "Missed call"
+    },
+    {
+      "name": "call_voice",
+      "value": "Voice call"
+    },
+    {
+      "name": "call_duration",
+      "value": "Duration"
+    },
+    {
+      "name": "caption_pick_link",
+      "value": "Choose a link to open"
+    },
+    {
+      "name": "conn_reconnecting",
+      "value": "Reconnecting…"
+    },
+    {
+      "name": "conn_connecting",
+      "value": "Connecting…"
+    },
+    {
+      "name": "composer_pick_sender",
+      "value": "Select sender"
+    },
+    {
+      "name": "link_preview_checked",
+      "value": "Link preview ✓"
+    },
+    {
+      "name": "webpreview_switch",
+      "value": "Switch preview link"
+    },
+    {
+      "name": "webpreview_picker",
+      "value": "Open link picker"
+    },
+    {
+      "name": "webpreview_picker_title",
+      "value": "Choose preview link"
+    },
+    {
+      "name": "webpreview_picker_close",
+      "value": "Close link picker"
+    },
+    {
+      "name": "webpreview_picker_current",
+      "value": "Current preview"
+    },
+    {
+      "name": "webpreview_picker_failed",
+      "value": "No preview"
+    },
+    {
+      "name": "webpreview_instant_view",
+      "value": "Instant View"
+    },
+    {
+      "name": "file_open",
+      "value": "Open file"
+    },
+    {
+      "name": "file_danger_prefix",
+      "value": "This file ("
+    },
+    {
+      "name": "file_danger_suffix",
+      "value": ") may be an executable or script file and could harm your device."
+    },
+    {
+      "name": "file_open_anyway",
+      "value": "Open anyway"
+    },
+    {
+      "name": "file_no_app",
+      "value": "No app found to open this file"
+    },
+    {
+      "name": "file_save_as",
+      "value": "Save as"
+    },
+    {
+      "name": "file_open_system",
+      "value": "Open with system app"
+    },
+    {
+      "name": "file_save_to",
+      "value": "Save to file"
+    },
+    {
+      "name": "file_dl_failed",
+      "value": "Could not download file"
+    },
+    {
+      "name": "format_url_required",
+      "value": "Enter a link URL"
+    },
+    {
+      "name": "format_insert_link",
+      "value": "Insert link"
+    },
+    {
+      "name": "format_markdown_help",
+      "value": "Markdown applies when sending: **bold** __italic__ ~~strikethrough~~ `code` <u>underline</u> ||spoiler|| [link](url)"
+    },
+    {
+      "name": "format_url_hint",
+      "value": "Link URL, e.g. https://t.me/"
+    },
+    {
+      "name": "inline_load_more",
+      "value": "Load more…"
+    },
+    {
+      "name": "longtext_send_as_file",
+      "value": "Send as file"
+    },
+    {
+      "name": "mediacard_dial_failed",
+      "value": "Could not dial"
+    },
+    {
+      "name": "mediacard_phone_copied",
+      "value": "Phone number copied"
+    },
+    {
+      "name": "mediacard_dial",
+      "value": "Call"
+    },
+    {
+      "name": "mediacard_copy_phone",
+      "value": "Copy phone number"
+    },
+    {
+      "name": "mediacard_open_chat",
+      "value": "Open chat"
+    },
+    {
+      "name": "mediacard_live_stopped",
+      "value": "Live location stopped"
+    },
+    {
+      "name": "mediacard_stop_failed",
+      "value": "Failed to stop"
+    },
+    {
+      "name": "mediacard_coords_copied",
+      "value": "Coordinates copied"
+    },
+    {
+      "name": "mediacard_copy_coords",
+      "value": "Copy coordinates"
+    },
+    {
+      "name": "music_opus_unsupported",
+      "value": "This device cannot play Opus audio; use the right-click menu to open with the system player"
+    },
+    {
+      "name": "music_audio_file",
+      "value": "Audio file"
+    },
+    {
+      "name": "music_played",
+      "value": "Played"
+    },
+    {
+      "name": "photo_load_failed_retry",
+      "value": "Load failed, tap to retry"
+    },
+    {
+      "name": "pinned_prev",
+      "value": "Previous"
+    },
+    {
+      "name": "pinned_next",
+      "value": "Next"
+    },
+    {
+      "name": "poll_finished",
+      "value": "Finished"
+    },
+    {
+      "name": "poll_restrict_unsent",
+      "value": "This message is not sent yet, voting unavailable"
+    },
+    {
+      "name": "poll_restrict_scheduled",
+      "value": "Scheduled messages cannot be voted on"
+    },
+    {
+      "name": "poll_restrict_country_tpl",
+      "value": "Your region ("
+    },
+    {
+      "name": "poll_restrict_country_suffix",
+      "value": ") cannot vote in this poll"
+    },
+    {
+      "name": "poll_restrict_country",
+      "value": "Your region cannot vote in this poll"
+    },
+    {
+      "name": "poll_restrict_channel",
+      "value": "Join the specified channel to vote"
+    },
+    {
+      "name": "poll_restrict_other",
+      "value": "Cannot vote in this poll"
+    },
+    {
+      "name": "poll_votes_people",
+      "value": "votes"
+    },
+    {
+      "name": "poll_open_badge",
+      "value": "· Public"
+    },
+    {
+      "name": "poll_anon_badge",
+      "value": "· Anonymous"
+    },
+    {
+      "name": "poll_quiz_badge",
+      "value": "· Quiz"
+    },
+    {
+      "name": "poll_ended_badge",
+      "value": "· Closed"
+    },
+    {
+      "name": "voice_trial_left_prefix",
+      "value": "· "
+    },
+    {
+      "name": "poll_votes_suffix",
+      "value": "votes"
+    },
+    {
+      "name": "poll_view_voters",
+      "value": "View voters"
+    },
+    {
+      "name": "poll_results",
+      "value": "Poll results"
+    },
+    {
+      "name": "poll_select_option",
+      "value": "Select an option"
+    },
+    {
+      "name": "poll_submitting",
+      "value": "Submitting…"
+    },
+    {
+      "name": "poll_submit_vote",
+      "value": "Submit vote"
+    },
+    {
+      "name": "poll_stop",
+      "value": "Stop poll"
+    },
+    {
+      "name": "poll_retract",
+      "value": "Retract vote"
+    },
+    {
+      "name": "poll_restricted",
+      "value": "Voting restricted"
+    },
+    {
+      "name": "poll_view_answer",
+      "value": "View answer"
+    },
+    {
+      "name": "poll_hide_answer",
+      "value": "Hide answer"
+    },
+    {
+      "name": "pollcomp_time_min_1m",
+      "value": "Pick a time at least 1 minute from now"
+    },
+    {
+      "name": "pollcomp_image_read_failed",
+      "value": "Failed to read image"
+    },
+    {
+      "name": "pollcomp_image_pick_failed",
+      "value": "Failed to pick image"
+    },
+    {
+      "name": "pollcomp_question_required",
+      "value": "Enter a poll question"
+    },
+    {
+      "name": "pollcomp_min_options",
+      "value": "At least 2 options required"
+    },
+    {
+      "name": "pollcomp_deadline_min",
+      "value": "Pick a deadline at least 1 minute from now"
+    },
+    {
+      "name": "pollcomp_limit_min_1m",
+      "value": "Time limit must be at least 1 minute"
+    },
+    {
+      "name": "pollcomp_hide_quiz_only",
+      "value": "Hidden results are only available for scheduled polls"
+    },
+    {
+      "name": "pollcomp_pick_correct",
+      "value": "Select the correct answer"
+    },
+    {
+      "name": "pollcomp_description_opt",
+      "value": "Description (optional)"
+    },
+    {
+      "name": "pollcomp_change_image",
+      "value": "Change image"
+    },
+    {
+      "name": "pollcomp_attach_media",
+      "value": "+ Add media"
+    },
+    {
+      "name": "pollcomp_image_opt",
+      "value": "Poll image (optional)"
+    },
+    {
+      "name": "pollcomp_custom_prefix",
+      "value": "Custom:"
+    },
+    {
+      "name": "pollpanel_create",
+      "value": "Create poll"
+    },
+    {
+      "name": "pollpanel_question",
+      "value": "Poll question"
+    },
+    {
+      "name": "pollpanel_mark_correct",
+      "value": "Mark correct answer"
+    },
+    {
+      "name": "pollpanel_options",
+      "value": "Options"
+    },
+    {
+      "name": "pollpanel_option_up",
+      "value": "Move option up"
+    },
+    {
+      "name": "pollpanel_option_down",
+      "value": "Move option down"
+    },
+    {
+      "name": "pollpanel_option_delete",
+      "value": "Delete option"
+    },
+    {
+      "name": "pollpanel_description_opt",
+      "value": "Description (optional)"
+    },
+    {
+      "name": "pollpanel_mark_hint",
+      "value": "Tap the ● before an option to mark the correct answer"
+    },
+    {
+      "name": "pollpanel_send",
+      "value": "Send poll"
+    },
+    {
+      "name": "record_video_msg",
+      "value": "Video message"
+    },
+    {
+      "name": "record_tap_send",
+      "value": "Tap to send"
+    },
+    {
+      "name": "record_lock_hint",
+      "value": "Swipe up to lock"
+    },
+    {
+      "name": "record_video_recording",
+      "value": "Video message recording"
+    },
+    {
+      "name": "record_voice_recording",
+      "value": "Voice message recording"
+    },
+    {
+      "name": "replybar_locate",
+      "value": "Locate replied message"
+    },
+    {
+      "name": "report_text_title",
+      "value": "Report details"
+    },
+    {
+      "name": "report_text_hint",
+      "value": "Describe the reason…"
+    },
+    {
+      "name": "report_text_submit",
+      "value": "Submit"
+    },
+    {
+      "name": "schedbanner_hint",
+      "value": "Scheduled messages pending"
+    },
+    {
+      "name": "schedbanner_view",
+      "value": "View scheduled messages"
+    },
+    {
+      "name": "schedbanner_view_arrow",
+      "value": "View ›"
+    },
+    {
+      "name": "selectbar_count",
+      "value": "Selected %1$d"
+    },
+    {
+      "name": "selectbar_clear_all",
+      "value": "Clear selection"
+    },
+    {
+      "name": "selectbar_select_all",
+      "value": "Select all"
+    },
+    {
+      "name": "selectbar_more",
+      "value": "More actions"
+    },
+    {
+      "name": "sender_forwarded_from",
+      "value": "Forwarded from"
+    },
+    {
+      "name": "stickerset_title",
+      "value": "Sticker set"
+    },
+    {
+      "name": "stickerset_load_failed",
+      "value": "Could not load sticker set"
+    },
+    {
+      "name": "stickerset_remove",
+      "value": "Remove sticker set"
+    },
+    {
+      "name": "stickerset_this",
+      "value": "this sticker set"
+    },
+    {
+      "name": "stickerset_installed",
+      "value": "Sticker set installed"
+    },
+    {
+      "name": "stickerset_link_copied_hint",
+      "value": "Link copied, you can paste it to share"
+    },
+    {
+      "name": "stickerset_added_checked",
+      "value": "✓ Added"
+    },
+    {
+      "name": "stickerset_add",
+      "value": "＋ Add"
+    },
+    {
+      "name": "stickerset_tap_emoji",
+      "value": "Tap an emoji to send it"
+    },
+    {
+      "name": "stickerset_tap_sticker",
+      "value": "Tap a sticker to send it"
+    },
+    {
+      "name": "stickerset_copy_link",
+      "value": "Copy sticker set link"
+    },
+    {
+      "name": "stickerset_share",
+      "value": "Share sticker set"
+    },
+    {
+      "name": "stickergrid_unavailable",
+      "value": "Sticker unavailable"
+    },
+    {
+      "name": "video_download_failed",
+      "value": "Video download failed"
+    },
+    {
+      "name": "video_play_failed_retry",
+      "value": "Playback failed, tap to retry"
+    },
+    {
+      "name": "video_fullscreen",
+      "value": "Fullscreen"
+    },
+    {
+      "name": "video_secret_hold",
+      "value": "Touch and hold to view"
+    },
+    {
+      "name": "video_secret_viewed",
+      "value": "Viewed"
+    },
+    {
+      "name": "video_speech_premium_required",
+      "value": "Transcribing video messages requires Telegram Premium subscription"
+    },
+    {
+      "name": "video_speech_too_long",
+      "value": "Video message too long to transcribe"
+    },
+    {
+      "name": "video_speech_transcribe_name",
+      "value": "Video message speech-to-text"
+    },
+    {
+      "name": "voice_opus_unsupported",
+      "value": "This device cannot play Opus audio; open with the system player from the voice menu"
+    },
+    {
+      "name": "voice_speed",
+      "value": "Playback speed"
+    },
+    {
+      "name": "voice_sysplayer_failed",
+      "value": "Failed to open system player"
+    },
+    {
+      "name": "voice_readaloud_unavailable",
+      "value": "Read aloud is unavailable"
+    },
+    {
+      "name": "voice_readaloud_stop",
+      "value": "Stop read aloud"
+    },
+    {
+      "name": "voice_readaloud_transcript",
+      "value": "Read aloud transcript"
+    },
+    {
+      "name": "voice_sysplayer_open",
+      "value": "Open in system player"
+    },
+    {
+      "name": "voice_trial_times",
+      "value": "trials left"
+    },
+    {
+      "name": "voice_trial_max_prefix",
+      "value": "(max "
+    },
+    {
+      "name": "voice_trial_max_suffix",
+      "value": " s)"
+    },
+    {
+      "name": "voice_trial_used_prefix",
+      "value": "· Weekly trials used up, resets in "
+    },
+    {
+      "name": "voice_trial_reset_suffix",
+      "value": " day(s)"
+    },
+    {
+      "name": "sticker_remove_confirm_close",
+      "value": "」?"
+    },
+    {
+      "name": "poll_recent_voters",
+      "value": "Recent voters"
+    },
+    {
+      "name": "forward_selected",
+      "value": "Forward selected"
+    },
+    {
+      "name": "copy_selected",
+      "value": "Copy selected"
+    },
+    {
+      "name": "report_selected",
+      "value": "Report selected"
+    },
+    {
+      "name": "delete_selected",
+      "value": "Delete selected"
+    },
+    {
+      "name": "clear_selection",
+      "value": "Clear selection"
+    },
+    {
+      "name": "read_time",
+      "value": "Read time"
+    },
+    {
+      "name": "replace_media",
+      "value": "Replace media"
+    },
+    {
+      "name": "edit_caption",
+      "value": "Edit caption"
+    },
+    {
+      "name": "edit_media_title",
+      "value": "Edit media"
+    },
+    {
+      "name": "edit_media_pick_failed",
+      "value": "Media file unavailable"
+    },
+    {
+      "name": "edit_media_replaced",
+      "value": "Media replaced"
+    },
+    {
+      "name": "edit_media_replaced_failed",
+      "value": "Failed to replace media"
+    },
+    {
+      "name": "poll_stats",
+      "value": "View statistics"
+    },
+    {
+      "name": "retract_vote",
+      "value": "Retract vote"
+    },
+    {
+      "name": "unit_day_s",
+      "value": "days"
+    },
+    {
+      "name": "unit_hour",
+      "value": "h"
+    },
+    {
+      "name": "poll",
+      "value": "Poll"
+    },
+    {
+      "name": "copy_link",
+      "value": "Copy link"
+    },
+    {
+      "name": "report_block_also",
+      "value": "Also block sender"
+    },
+    {
+      "name": "report_block_failed",
+      "value": "Failed to block"
+    },
+    {
+      "name": "msground_gift_claim_title",
+      "value": "🎁 You received a Telegram Premium gift"
+    },
+    {
+      "name": "msground_gift_giveaway_title",
+      "value": "🎁 Giveaway"
+    },
+    {
+      "name": "msground_gift_claim_btn",
+      "value": "Claim Premium"
+    },
+    {
+      "name": "msground_gift_open_btn",
+      "value": "View Details"
+    },
+    {
+      "name": "msground_sent_location",
+      "value": "Location sent"
+    },
+    {
+      "name": "reported",
+      "value": "Reported"
+    },
+    {
+      "name": "report_reason_title",
+      "value": "Choose reason for reporting"
+    },
+    {
+      "name": "ad_hidden",
+      "value": "Ad hidden"
+    },
+    {
+      "name": "ad_hide_premium",
+      "value": "Hiding ads requires Telegram Premium"
+    },
+    {
+      "name": "about_ad",
+      "value": "About this ad"
+    },
+    {
+      "name": "no_available_link",
+      "value": "No link available"
+    },
+    {
+      "name": "report_ad",
+      "value": "Report Ad"
+    },
+    {
+      "name": "ad",
+      "value": "Ad"
+    },
+    {
+      "name": "custom_emoji_reaction",
+      "value": "Custom emoji reaction"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "entity_find_user",
+      "value": "Find user"
+    },
+    {
+      "name": "entity_open_email",
+      "value": "Open email"
+    },
+    {
+      "name": "entity_query_card_info",
+      "value": "Query card info"
+    },
+    {
+      "name": "scheduled_empty",
+      "value": "No scheduled messages"
+    },
+    {
+      "name": "stickersearch_loading_trending",
+      "value": "Loading popular stickers…"
+    },
+    {
+      "name": "caption_more",
+      "value": "More (%1$d)"
+    },
+    {
+      "name": "inline_searching",
+      "value": "Searching…"
+    },
+    {
+      "name": "filter_file",
+      "value": "Files"
+    },
+    {
+      "name": "login_url_confirm_title",
+      "value": "Sign in via link"
+    },
+    {
+      "name": "login_url_confirm_text",
+      "value": "The website requests to sign in using your Telegram account"
+    },
+    {
+      "name": "login_url_confirm_write",
+      "value": "The service also requests permission to send messages"
+    },
+    {
+      "name": "pin_msg_title",
+      "value": "Pin message"
+    },
+    {
+      "name": "pin_msg_confirm",
+      "value": "“Pin and notify” will show the message to all members and send a notification; “Only for me” is visible just to you"
+    },
+    {
+      "name": "pin_only_self",
+      "value": "Only for me"
+    },
+    {
+      "name": "pin_notify_members",
+      "value": "Pin and notify members"
+    },
+    {
+      "name": "delete_channel_msg_confirm",
+      "value": "The message will be deleted on all devices and cannot be restored"
+    },
+    {
+      "name": "delete_channel_btn",
+      "value": "Delete"
+    },
+    {
+      "name": "delete_clear_read_hint",
+      "value": "“Delete and clear read” will remove the message for all members and clear its read status"
+    },
+    {
+      "name": "delete_remember_ask",
+      "value": "Remember my choice?"
+    },
+    {
+      "name": "delete_remember_hint",
+      "value": "Default to “%1$s” the next time you delete a message"
+    },
+    {
+      "name": "delete_remember_yes",
+      "value": "Remember"
+    },
+    {
+      "name": "delete_remember_no",
+      "value": "Just once"
+    },
+    {
+      "name": "quote_sel",
+      "value": "Quote selection"
+    },
+    {
+      "name": "actbar_add_hint",
+      "value": "This user is not in your contacts"
+    },
+    {
+      "name": "actbar_add_btn",
+      "value": "Add to contacts"
+    },
+    {
+      "name": "actbar_add_done",
+      "value": "Contact added"
+    },
+    {
+      "name": "actbar_share_hint",
+      "value": "This user has your phone number"
+    },
+    {
+      "name": "actbar_share_btn",
+      "value": "Share phone number"
+    },
+    {
+      "name": "actbar_share_confirm_title",
+      "value": "Share phone number"
+    },
+    {
+      "name": "actbar_share_confirm_msg",
+      "value": "Share your phone number with this user?"
+    },
+    {
+      "name": "actbar_share_done",
+      "value": "Phone number shared"
+    },
+    {
+      "name": "actbar_block_btn",
+      "value": "Block"
+    },
+    {
+      "name": "actbar_block_confirm_title",
+      "value": "Block user"
+    },
+    {
+      "name": "actbar_block_confirm_msg",
+      "value": "This user will not be able to contact you. Block them?"
+    },
+    {
+      "name": "actbar_blocked",
+      "value": "User blocked"
+    },
+    {
+      "name": "actbar_report_hint",
+      "value": "This chat looks like spam"
+    },
+    {
+      "name": "actbar_report_confirm_msg",
+      "value": "Report this chat?"
+    },
+    {
+      "name": "actbar_report_need_reason",
+      "value": "A report reason is required"
+    },
+    {
+      "name": "message_hint",
+      "value": "Message"
+    },
+    {
+      "name": "paste_files_sent",
+      "value": "Files pasted and sent"
+    },
+    {
+      "name": "paste_clipboard_empty",
+      "value": "Clipboard has nothing to paste"
+    },
+    {
+      "name": "paste_send_photo",
+      "value": "Send Photo"
+    },
+    {
+      "name": "paste_failed_nth",
+      "value": "Failed to send (item %1$d)"
+    },
+    {
+      "name": "paste_photos_sent_one",
+      "value": "Photo pasted and sent"
+    },
+    {
+      "name": "paste_photos_sent_many",
+      "value": "%1$d photos pasted and sent"
+    },
+    {
+      "name": "paste_failed",
+      "value": "Paste failed"
+    },
+    {
+      "name": "more_dots",
+      "value": "More…"
+    },
+    {
+      "name": "gif_favorited_count",
+      "value": "Favorited "
+    },
+    {
+      "name": "photo_placeholder",
+      "value": "[Photo]"
+    },
+    {
+      "name": "shared_locating",
+      "value": "Locating…"
+    },
+    {
+      "name": "groupcall_copy_rtmp",
+      "value": "Copy push address"
+    },
+    {
+      "name": "groupcall_rtmp_copied",
+      "value": "Push address copied"
+    },
+    {
+      "name": "groupcall_rtmp_failed",
+      "value": "Failed to get push address"
+    }
+  ]
+}

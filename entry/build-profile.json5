@@ -1,0 +1,27 @@
+{
+  "apiType": "stageMode",
+  "buildOption": {
+    // NAPI 桥与引擎均为预编译产物 (entry/libs/<abi>/, 脚本: tools_migrate/tdlib-build/),
+    // 不再走 CMake externalNativeOptions (hvigor 多 ABI configure 变量有 bug, 详见 build_napi_bridges.sh)
+    "napiLibFilterOption": {
+      "pickFirsts": []
+    }
+  },
+  "buildOptionSet": [
+    {
+      "name": "release",
+      "arkOptions": {
+        "obfuscation": {
+          "ruleOptions": {
+            "enable": false
+          }
+        }
+      }
+    }
+  ],
+  "targets": [
+    {
+      "name": "default"
+    }
+  ]
+}

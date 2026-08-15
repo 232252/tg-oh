@@ -1,0 +1,264 @@
+{
+  "string": [
+    {
+      "name": "search_hint",
+      "value": "搜索"
+    },
+    {
+      "name": "notif_enable",
+      "value": "启用通知"
+    },
+    {
+      "name": "notif_messages",
+      "value": "消息通知"
+    },
+    {
+      "name": "notif_messages_desc",
+      "value": "新消息到达时显示系统通知"
+    },
+    {
+      "name": "notif_sound",
+      "value": "声音"
+    },
+    {
+      "name": "notif_sound_desc",
+      "value": "通知到达时播放提示音"
+    },
+    {
+      "name": "notif_events",
+      "value": "事件通知"
+    },
+    {
+      "name": "notif_events_desc",
+      "value": "加群、入群等系统事件提醒"
+    },
+    {
+      "name": "notif_calls",
+      "value": "来电通知"
+    },
+    {
+      "name": "notif_calls_desc",
+      "value": "后台收到语音/视频来电时提醒"
+    },
+    {
+      "name": "notif_badge",
+      "value": "未读角标"
+    },
+    {
+      "name": "notif_badge_desc",
+      "value": "桌面图标显示未读消息数"
+    },
+    {
+      "name": "notif_exceptions",
+      "value": "例外"
+    },
+    {
+      "name": "settings_search_premium",
+      "value": "Telegram Premium 订阅 升级 高级功能 会员 特性 星标 Premium"
+    },
+    {
+      "name": "settings_search_clear_recent",
+      "value": "清空最近搜索 搜索历史 最近搜索 记录 隐私 清理 Clear Recent Searches"
+    },
+    {
+      "name": "settings_search_passcode",
+      "value": "密码锁 本地密码 锁定 解锁"
+    },
+    {
+      "name": "settings_search_downloads",
+      "value": "下载管理 下载 路径 任务"
+    },
+    {
+      "name": "settings_search_scale",
+      "value": "界面缩放 缩放 显示 字体 大小 跟随系统界面缩放 0.85x 1.3x"
+    },
+    {
+      "name": "settings_search_stickers",
+      "value": "贴纸管理 贴纸 表情包"
+    },
+    {
+      "name": "settings_search_wallpapers",
+      "value": "壁纸库 壁纸 聊天背景 背景"
+    },
+    {
+      "name": "settings_search_appearance",
+      "value": "外观 主题 深色 浅色 暗色 跟随系统"
+    },
+    {
+      "name": "settings_search_advanced",
+      "value": "高级设置 代理 实验性 优化"
+    },
+    {
+      "name": "settings_search_faq",
+      "value": "Telegram FAQ 帮助 常见问题"
+    },
+    {
+      "name": "settings_search_edit_profile",
+      "value": "编辑资料 资料 名字 头像 用户名 简介"
+    },
+    {
+      "name": "advanced_filter",
+      "value": "高级筛选"
+    },
+    {
+      "name": "clear_search",
+      "value": "清空搜索"
+    },
+    {
+      "name": "date_apply",
+      "value": "应用"
+    },
+    {
+      "name": "date_filter_local",
+      "value": "日期为本地近似过滤（TDLib 接口不支持日期参数，仅过滤已加载结果）"
+    },
+    {
+      "name": "date_from",
+      "value": "从"
+    },
+    {
+      "name": "date_to",
+      "value": "到"
+    },
+    {
+      "name": "filter_audio",
+      "value": "音频"
+    },
+    {
+      "name": "filter_file",
+      "value": "文件"
+    },
+    {
+      "name": "filter_media",
+      "value": "媒体"
+    },
+    {
+      "name": "filter_photo",
+      "value": "图片"
+    },
+    {
+      "name": "filter_video",
+      "value": "视频"
+    },
+    {
+      "name": "hashtag_empty_hint",
+      "value": "暂无最近搜索的话题，输入 #标签 开始搜索"
+    },
+    {
+      "name": "hashtag_no_match",
+      "value": "无匹配的 hashtag"
+    },
+    {
+      "name": "load_more",
+      "value": "加载更多"
+    },
+    {
+      "name": "load_more_count",
+      "value": "加载更多 (%1$d/%2$d)"
+    },
+    {
+      "name": "message_not_found",
+      "value": "未找到该消息"
+    },
+    {
+      "name": "no_results",
+      "value": "无结果"
+    },
+    {
+      "name": "no_search_results",
+      "value": "无搜索结果"
+    },
+    {
+      "name": "search_empty_more",
+      "value": "暂无匹配结果，点击加载更多"
+    },
+    {
+      "name": "posts_limit_exceeded",
+      "value": "今日免费帖子搜索次数已用完，明日将恢复"
+    },
+    {
+      "name": "posts_no_match",
+      "value": "未找到相关帖子"
+    },
+    {
+      "name": "posts_tab",
+      "value": "帖子"
+    },
+    {
+      "name": "public_channel",
+      "value": "公开频道"
+    },
+    {
+      "name": "recent_searches",
+      "value": "最近搜索"
+    },
+    {
+      "name": "search_in_chat",
+      "value": "搜索此会话…"
+    },
+    {
+      "name": "search_keyword_hint",
+      "value": "输入关键词搜索消息"
+    },
+    {
+      "name": "search_next",
+      "value": "下一条"
+    },
+    {
+      "name": "search_prev",
+      "value": "上一条"
+    },
+    {
+      "name": "sender_find",
+      "value": "查找"
+    },
+    {
+      "name": "sender_find_failed",
+      "value": "查找失败"
+    },
+    {
+      "name": "sender_label",
+      "value": "发送者"
+    },
+    {
+      "name": "sender_placeholder",
+      "value": "@username 或 user_id"
+    },
+    {
+      "name": "date_format_invalid",
+      "value": "日期格式无效，应为 yyyy-mm-dd"
+    },
+    {
+      "name": "date_range_invalid",
+      "value": "起始日期不能晚于结束日期"
+    },
+    {
+      "name": "search_show_all_fallback",
+      "value": "已显示全部 %1$d 条"
+    },
+    {
+      "name": "dbg_debugmode_on",
+      "value": "调试模式已开启"
+    },
+    {
+      "name": "dbg_debugmode_off",
+      "value": "调试模式已关闭"
+    },
+    {
+      "name": "dbg_crashplease_done",
+      "value": "已触发崩溃（测试崩溃恢复，应用将重启）"
+    },
+    {
+      "name": "dbg_unpacklog_done",
+      "value": "调试日志已保存：%1$s"
+    },
+    {
+      "name": "dbg_unpacklog_fail",
+      "value": "调试日志导出失败"
+    },
+    {
+      "name": "dbg_disabled",
+      "value": "调试功能已禁用"
+    }
+  ]
+}

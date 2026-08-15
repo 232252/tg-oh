@@ -1,0 +1,1192 @@
+{
+  "string": [
+    {
+      "name": "contacts_title",
+      "value": "联系人"
+    },
+    {
+      "name": "contacts_sort_name",
+      "value": "按名字排序"
+    },
+    {
+      "name": "contacts_sort_online",
+      "value": "按在线排序"
+    },
+    {
+      "name": "contact_require_name_phone",
+      "value": "请填写姓名"
+    },
+    {
+      "name": "contact_saved",
+      "value": "联系人已保存"
+    },
+    {
+      "name": "contact_save_failed",
+      "value": "保存联系人失败"
+    },
+    {
+      "name": "contact_edit_title",
+      "value": "编辑联系人"
+    },
+    {
+      "name": "contact_first_name",
+      "value": "名字"
+    },
+    {
+      "name": "contact_last_name",
+      "value": "姓氏"
+    },
+    {
+      "name": "contact_mutual_badge",
+      "value": "互为联系人"
+    },
+    {
+      "name": "contact_phone_hint",
+      "value": "手机号"
+    },
+    {
+      "name": "contact_saving",
+      "value": "保存中…"
+    },
+    {
+      "name": "contact_save",
+      "value": "保存"
+    },
+    {
+      "name": "contact_share_phone",
+      "value": "共享我的手机号"
+    },
+    {
+      "name": "contact_share_phone_hint",
+      "value": "保存后对方可看到你的手机号"
+    },
+    {
+      "name": "contact_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "new_channel",
+      "value": "新建频道"
+    },
+    {
+      "name": "new_group",
+      "value": "新建群组"
+    },
+    {
+      "name": "saved_messages",
+      "value": "收藏的消息"
+    },
+    {
+      "name": "notif_enable",
+      "value": "启用通知"
+    },
+    {
+      "name": "notif_messages",
+      "value": "消息通知"
+    },
+    {
+      "name": "notif_messages_desc",
+      "value": "新消息到达时显示系统通知"
+    },
+    {
+      "name": "notif_sound",
+      "value": "声音"
+    },
+    {
+      "name": "notif_sound_desc",
+      "value": "通知到达时播放提示音"
+    },
+    {
+      "name": "notif_events",
+      "value": "事件通知"
+    },
+    {
+      "name": "notif_events_desc",
+      "value": "加群、入群等系统事件提醒"
+    },
+    {
+      "name": "notif_calls",
+      "value": "来电通知"
+    },
+    {
+      "name": "notif_calls_desc",
+      "value": "后台收到语音/视频来电时提醒"
+    },
+    {
+      "name": "notif_badge",
+      "value": "未读角标"
+    },
+    {
+      "name": "notif_badge_desc",
+      "value": "桌面图标显示未读消息数"
+    },
+    {
+      "name": "notif_exceptions",
+      "value": "例外"
+    },
+    {
+      "name": "settings_search_premium",
+      "value": "Telegram Premium 订阅 升级 高级功能 会员 特性 星标 Premium"
+    },
+    {
+      "name": "settings_search_clear_recent",
+      "value": "清空最近搜索 搜索历史 最近搜索 记录 隐私 清理 Clear Recent Searches"
+    },
+    {
+      "name": "settings_search_passcode",
+      "value": "密码锁 本地密码 锁定 解锁"
+    },
+    {
+      "name": "settings_search_downloads",
+      "value": "下载管理 下载 路径 任务"
+    },
+    {
+      "name": "settings_search_scale",
+      "value": "界面缩放 缩放 显示 字体 大小 跟随系统界面缩放 0.85x 1.3x"
+    },
+    {
+      "name": "settings_search_stickers",
+      "value": "贴纸管理 贴纸 表情包"
+    },
+    {
+      "name": "settings_search_wallpapers",
+      "value": "壁纸库 壁纸 聊天背景 背景"
+    },
+    {
+      "name": "settings_search_appearance",
+      "value": "外观 主题 深色 浅色 暗色 跟随系统"
+    },
+    {
+      "name": "settings_search_advanced",
+      "value": "高级设置 代理 实验性 优化"
+    },
+    {
+      "name": "settings_search_faq",
+      "value": "Telegram FAQ 帮助 常见问题"
+    },
+    {
+      "name": "settings_search_edit_profile",
+      "value": "编辑资料 资料 名字 头像 用户名 简介"
+    },
+    {
+      "name": "about_optional",
+      "value": "简介 (可选)"
+    },
+    {
+      "name": "action_failed",
+      "value": "操作失败"
+    },
+    {
+      "name": "add",
+      "value": "添加"
+    },
+    {
+      "name": "add_by_link_hint",
+      "value": "按链接添加 (t.me/xxx 或 @xxx)"
+    },
+    {
+      "name": "add_contact",
+      "value": "添加联系人"
+    },
+    {
+      "name": "add_failed",
+      "value": "添加失败"
+    },
+    {
+      "name": "add_to_contacts",
+      "value": "添加到联系人"
+    },
+    {
+      "name": "added_chat",
+      "value": "已添加「%1$s」"
+    },
+    {
+      "name": "added_to_folder",
+      "value": "已加入文件夹"
+    },
+    {
+      "name": "all",
+      "value": "全部"
+    },
+    {
+      "name": "all_chats_header",
+      "value": "全部会话"
+    },
+    {
+      "name": "already_contact",
+      "value": "已是联系人"
+    },
+    {
+      "name": "archive",
+      "value": "归档"
+    },
+    {
+      "name": "archive_chats",
+      "value": "归档聊天"
+    },
+    {
+      "name": "archived",
+      "value": "已归档"
+    },
+    {
+      "name": "audio",
+      "value": "音频"
+    },
+    {
+      "name": "avatar_set_failed",
+      "value": "头像设置失败"
+    },
+    {
+      "name": "back",
+      "value": "返回"
+    },
+    {
+      "name": "block",
+      "value": "屏蔽"
+    },
+    {
+      "name": "block_confirm_msg",
+      "value": "确定屏蔽 %1$s？对方将无法给你发送消息。"
+    },
+    {
+      "name": "block_user",
+      "value": "屏蔽用户"
+    },
+    {
+      "name": "blocked",
+      "value": "已屏蔽"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "channel_about_hint",
+      "value": "输入频道简介"
+    },
+    {
+      "name": "channel_after_create_hint",
+      "value": "频道创建后可设置头像与简介"
+    },
+    {
+      "name": "channel_create_failed",
+      "value": "创建频道失败"
+    },
+    {
+      "name": "channel_created",
+      "value": "频道已创建"
+    },
+    {
+      "name": "channel_created_link_failed",
+      "value": "频道已创建，公开链接设置失败"
+    },
+    {
+      "name": "channel_info",
+      "value": "频道信息"
+    },
+    {
+      "name": "channel_name_hint",
+      "value": "输入频道名称"
+    },
+    {
+      "name": "channel_name_label",
+      "value": "频道名称"
+    },
+    {
+      "name": "channel_type_label",
+      "value": "频道类型"
+    },
+    {
+      "name": "chat_not_found",
+      "value": "未找到该会话"
+    },
+    {
+      "name": "chatheader_link",
+      "value": "链接"
+    },
+    {
+      "name": "chatheader_typing",
+      "value": "正在输入…"
+    },
+    {
+      "name": "clear",
+      "value": "清空"
+    },
+    {
+      "name": "clear_btn",
+      "value": "清除"
+    },
+    {
+      "name": "clear_chat_history",
+      "value": "清空聊天记录"
+    },
+    {
+      "name": "clear_history_confirm",
+      "value": "确定清空此会话的聊天记录？会话本身将保留。"
+    },
+    {
+      "name": "clear_search_history",
+      "value": "清空搜索历史"
+    },
+    {
+      "name": "clear_search_history_confirm",
+      "value": "确定清空所有最近搜索记录？"
+    },
+    {
+      "name": "close",
+      "value": "关闭"
+    },
+    {
+      "name": "collapse_archived",
+      "value": "收起已归档"
+    },
+    {
+      "name": "contact_added",
+      "value": "已添加联系人"
+    },
+    {
+      "name": "contacts_load_failed",
+      "value": "联系人加载失败"
+    },
+    {
+      "name": "contacts_load_failed_retry",
+      "value": "联系人加载失败，请重试"
+    },
+    {
+      "name": "copy_failed",
+      "value": "复制失败"
+    },
+    {
+      "name": "create",
+      "value": "创建"
+    },
+    {
+      "name": "create_channel",
+      "value": "创建频道"
+    },
+    {
+      "name": "create_failed",
+      "value": "创建失败"
+    },
+    {
+      "name": "create_group",
+      "value": "创建群组"
+    },
+    {
+      "name": "creating",
+      "value": "创建中…"
+    },
+    {
+      "name": "delete",
+      "value": "删除"
+    },
+    {
+      "name": "delete_chat_confirm",
+      "value": "确定删除此会话？聊天记录将被清除。"
+    },
+    {
+      "name": "delete_chat_menu",
+      "value": "删除会话"
+    },
+    {
+      "name": "delete_failed",
+      "value": "删除失败"
+    },
+    {
+      "name": "delete_folder",
+      "value": "删除文件夹"
+    },
+    {
+      "name": "delete_folder_confirm",
+      "value": "确定删除「%1$s」？会话不会被删除，仅移出该文件夹。"
+    },
+    {
+      "name": "deleted",
+      "value": "已删除"
+    },
+    {
+      "name": "done",
+      "value": "完成"
+    },
+    {
+      "name": "draft_prefix",
+      "value": "草稿:"
+    },
+    {
+      "name": "duration_1h",
+      "value": "1 小时"
+    },
+    {
+      "name": "duration_2d",
+      "value": "2 天"
+    },
+    {
+      "name": "duration_30m",
+      "value": "30 分钟"
+    },
+    {
+      "name": "duration_3h",
+      "value": "3 小时"
+    },
+    {
+      "name": "duration_8h",
+      "value": "8 小时"
+    },
+    {
+      "name": "exclude_archived",
+      "value": "排除归档会话"
+    },
+    {
+      "name": "exclude_list_empty",
+      "value": "排除列表不能全空: 空数组无法清空原排除规则"
+    },
+    {
+      "name": "exclude_muted",
+      "value": "排除静音会话"
+    },
+    {
+      "name": "exclude_read",
+      "value": "排除已读会话"
+    },
+    {
+      "name": "exclude_rules",
+      "value": "排除规则"
+    },
+    {
+      "name": "exit_select_mode",
+      "value": "退出多选"
+    },
+    {
+      "name": "expand_archived",
+      "value": "展开已归档"
+    },
+    {
+      "name": "file",
+      "value": "文件"
+    },
+    {
+      "name": "folder_created",
+      "value": "文件夹已创建"
+    },
+    {
+      "name": "folder_icon",
+      "value": "文件夹图标"
+    },
+    {
+      "name": "folder_icon_reset",
+      "value": "恢复默认图标"
+    },
+    {
+      "name": "folder_limit_reached",
+      "value": "文件夹数量已达上限"
+    },
+    {
+      "name": "folder_name",
+      "value": "文件夹名称"
+    },
+    {
+      "name": "folder_name_required",
+      "value": "请输入文件夹名称"
+    },
+    {
+      "name": "folder_new",
+      "value": "＋ 新建"
+    },
+    {
+      "name": "folders_empty_hint",
+      "value": "暂无文件夹，点击右上角\"新建\"创建"
+    },
+    {
+      "name": "folders_load_failed",
+      "value": "文件夹加载失败，请稍后重试"
+    },
+    {
+      "name": "forever",
+      "value": "永久"
+    },
+    {
+      "name": "gcs_countdown_dhm",
+      "value": "%1$d 天 %2$d 小时 %3$d 分"
+    },
+    {
+      "name": "gcs_countdown_hm",
+      "value": "%1$d 小时 %2$d 分"
+    },
+    {
+      "name": "gcs_countdown_ms",
+      "value": "%1$d 分 %2$d 秒"
+    },
+    {
+      "name": "gcs_countdown_preview",
+      "value": "将在 %1$s 后开始（%2$s）"
+    },
+    {
+      "name": "gcs_countdown_s",
+      "value": "%1$d 秒"
+    },
+    {
+      "name": "gcs_date_time",
+      "value": "%1$d月%2$d日 %3$s"
+    },
+    {
+      "name": "gcs_live",
+      "value": "直播"
+    },
+    {
+      "name": "gcs_notify_members",
+      "value": "将通知成员"
+    },
+    {
+      "name": "gcs_notify_members_desc",
+      "value": "成员将收到语音聊天开始的提醒"
+    },
+    {
+      "name": "gcs_notify_off",
+      "value": "未开启开始提醒"
+    },
+    {
+      "name": "gcs_notify_on",
+      "value": "已开启开始提醒"
+    },
+    {
+      "name": "gcs_retry_later",
+      "value": "请稍后重试"
+    },
+    {
+      "name": "gcs_schedule_failed",
+      "value": "定时%1$s失败：%2$s"
+    },
+    {
+      "name": "gcs_schedule_title",
+      "value": "定时%1$s"
+    },
+    {
+      "name": "gcs_scheduled",
+      "value": "%1$s已定时"
+    },
+    {
+      "name": "gcs_start_late",
+      "value": "开始时间不能超过 8 天"
+    },
+    {
+      "name": "gcs_start_soon",
+      "value": "开始时间须在 10 秒之后"
+    },
+    {
+      "name": "gcs_starts_at",
+      "value": "%1$s 开始"
+    },
+    {
+      "name": "gcs_starts_hint",
+      "value": "将在所选时间开始%1$s，群成员可在开始前加入"
+    },
+    {
+      "name": "gcs_starts_suffix",
+      "value": "后开始"
+    },
+    {
+      "name": "group_about_hint",
+      "value": "输入群简介 (选填)"
+    },
+    {
+      "name": "group_about_label",
+      "value": "群简介"
+    },
+    {
+      "name": "group_avatar_hint",
+      "value": "点击设置群头像 (选填)"
+    },
+    {
+      "name": "group_avatar_set",
+      "value": "群头像已设置"
+    },
+    {
+      "name": "group_create_failed",
+      "value": "创建群组失败"
+    },
+    {
+      "name": "group_created",
+      "value": "群组已创建"
+    },
+    {
+      "name": "group_created_desc_failed",
+      "value": "群组已创建，简介保存失败"
+    },
+    {
+      "name": "group_created_hint",
+      "value": "群组已创建，可完善头像与简介"
+    },
+    {
+      "name": "group_created_skip_hint",
+      "value": "群组已创建，可跳过资料完善直接进入聊天"
+    },
+    {
+      "name": "group_info",
+      "value": "群组信息"
+    },
+    {
+      "name": "group_name_hint",
+      "value": "输入群名称"
+    },
+    {
+      "name": "group_name_label",
+      "value": "群名称"
+    },
+    {
+      "name": "group_schedule_voice",
+      "value": "创建后定时语音聊天"
+    },
+    {
+      "name": "group_schedule_voice_desc",
+      "value": "创建群组后按所选时间自动开始语音聊天"
+    },
+    {
+      "name": "history_cleared",
+      "value": "已清空聊天记录"
+    },
+    {
+      "name": "icon_set_failed",
+      "value": "图标设置失败"
+    },
+    {
+      "name": "include_list_empty",
+      "value": "包含列表不能全空: 空数组无法清空原包含规则"
+    },
+    {
+      "name": "invalid_link_format",
+      "value": "链接格式无效"
+    },
+    {
+      "name": "invite_link_label",
+      "value": "邀请链接 (tg://join?... 或 https://t.me/...)"
+    },
+    {
+      "name": "invite_link_paste",
+      "value": "粘贴邀请链接"
+    },
+    {
+      "name": "invite_link_required",
+      "value": "请输入邀请链接"
+    },
+    {
+      "name": "join_btn",
+      "value": "加入"
+    },
+    {
+      "name": "join_by_link",
+      "value": "通过链接加入"
+    },
+    {
+      "name": "join_group",
+      "value": "加入群组"
+    },
+    {
+      "name": "leave_channel",
+      "value": "退出频道"
+    },
+    {
+      "name": "leave_channel_confirm",
+      "value": "确定退出此频道？"
+    },
+    {
+      "name": "leave_group",
+      "value": "退出群组"
+    },
+    {
+      "name": "leave_group_confirm",
+      "value": "确定退出此群组？退出后仍可重新加入。"
+    },
+    {
+      "name": "left_channel",
+      "value": "已退出频道"
+    },
+    {
+      "name": "left_group",
+      "value": "已退出群组"
+    },
+    {
+      "name": "link_invalid",
+      "value": "链接无效或已过期"
+    },
+    {
+      "name": "loading",
+      "value": "加载中…"
+    },
+    {
+      "name": "login_next",
+      "value": "下一步"
+    },
+    {
+      "name": "manage_folders",
+      "value": "管理文件夹"
+    },
+    {
+      "name": "mark_read_menu",
+      "value": "标记已读"
+    },
+    {
+      "name": "mark_unread_menu",
+      "value": "标记未读"
+    },
+    {
+      "name": "marked_read",
+      "value": "已读"
+    },
+    {
+      "name": "marked_unread",
+      "value": "已标记未读"
+    },
+    {
+      "name": "me_prefix",
+      "value": "我: "
+    },
+    {
+      "name": "menu_copy_title",
+      "value": "复制标题"
+    },
+    {
+      "name": "move_down",
+      "value": "下移"
+    },
+    {
+      "name": "move_to_folder",
+      "value": "移动到文件夹"
+    },
+    {
+      "name": "move_up",
+      "value": "上移"
+    },
+    {
+      "name": "mute_duration_title",
+      "value": "静音时长"
+    },
+    {
+      "name": "muted",
+      "value": "已静音"
+    },
+    {
+      "name": "muted_for",
+      "value": "已静音 %1$s"
+    },
+    {
+      "name": "my_stories",
+      "value": "我的故事"
+    },
+    {
+      "name": "new_chat",
+      "value": "新建"
+    },
+    {
+      "name": "no_archived_chats",
+      "value": "没有归档会话"
+    },
+    {
+      "name": "no_chats",
+      "value": "暂无会话"
+    },
+    {
+      "name": "no_chats_hint",
+      "value": "点击右上角 ✏️ 发起新会话"
+    },
+    {
+      "name": "no_chats_hint2",
+      "value": "暂无会话，请先在会话列表加载聊天"
+    },
+    {
+      "name": "no_contacts",
+      "value": "暂无联系人"
+    },
+    {
+      "name": "no_folders_hint",
+      "value": "暂无文件夹，可在文件夹管理中新建"
+    },
+    {
+      "name": "no_matching_contacts",
+      "value": "无匹配联系人"
+    },
+    {
+      "name": "notifications_enabled",
+      "value": "已开启通知"
+    },
+    {
+      "name": "offline",
+      "value": "离线"
+    },
+    {
+      "name": "ok",
+      "value": "确定"
+    },
+    {
+      "name": "online",
+      "value": "在线"
+    },
+    {
+      "name": "open_chat_failed",
+      "value": "无法打开会话"
+    },
+    {
+      "name": "open_chat_internal_failed",
+      "value": "无法在应用内打开该会话"
+    },
+    {
+      "name": "open_saved_failed",
+      "value": "打开收藏夹失败"
+    },
+    {
+      "name": "pin",
+      "value": "置顶"
+    },
+    {
+      "name": "pin_limit_unpin_hint",
+      "value": "请先取消其他置顶"
+    },
+    {
+      "name": "pinned",
+      "value": "已置顶"
+    },
+    {
+      "name": "pinned_header",
+      "value": "置顶"
+    },
+    {
+      "name": "placeholder_file",
+      "value": "[文件]"
+    },
+    {
+      "name": "placeholder_image",
+      "value": "[图]"
+    },
+    {
+      "name": "placeholder_media",
+      "value": "[媒体]"
+    },
+    {
+      "name": "private_desc",
+      "value": "仅受邀用户可见"
+    },
+    {
+      "name": "private_label",
+      "value": "私密"
+    },
+    {
+      "name": "public_desc",
+      "value": "所有人可见，可设置链接"
+    },
+    {
+      "name": "public_label",
+      "value": "公开"
+    },
+    {
+      "name": "public_link_check_failed",
+      "value": "公开链接检查失败，请重试"
+    },
+    {
+      "name": "public_link_hint",
+      "value": "5-32 位小写字母、数字或下划线"
+    },
+    {
+      "name": "public_link_invalid",
+      "value": "公开链接不合法"
+    },
+    {
+      "name": "public_link_label",
+      "value": "公开链接 (t.me/用户名)"
+    },
+    {
+      "name": "public_link_requirements",
+      "value": "公开链接需为 5-32 位小写字母、数字或下划线"
+    },
+    {
+      "name": "public_link_taken",
+      "value": "公开链接已被占用，请更换"
+    },
+    {
+      "name": "read_all",
+      "value": "全部已读"
+    },
+    {
+      "name": "rename",
+      "value": "重命名"
+    },
+    {
+      "name": "rename_failed",
+      "value": "重命名失败"
+    },
+    {
+      "name": "rename_new_name",
+      "value": "新名称"
+    },
+    {
+      "name": "restricted",
+      "value": "受限"
+    },
+    {
+      "name": "ring_custom",
+      "value": "自定义"
+    },
+    {
+      "name": "ring_off",
+      "value": "静音"
+    },
+    {
+      "name": "rule_excluded_tab",
+      "value": "排除的会话"
+    },
+    {
+      "name": "rule_included_tab",
+      "value": "包含的会话"
+    },
+    {
+      "name": "rules",
+      "value": "规则"
+    },
+    {
+      "name": "rules_min_one",
+      "value": "至少保留一项规则"
+    },
+    {
+      "name": "rules_save_failed",
+      "value": "规则保存失败"
+    },
+    {
+      "name": "rules_saved",
+      "value": "规则已保存"
+    },
+    {
+      "name": "rules_title",
+      "value": "「%1$s」规则"
+    },
+    {
+      "name": "rules_unchanged",
+      "value": "规则未修改"
+    },
+    {
+      "name": "scan_unavailable",
+      "value": "扫码暂不可用"
+    },
+    {
+      "name": "scope_channel",
+      "value": "频道"
+    },
+    {
+      "name": "scope_group",
+      "value": "群组"
+    },
+    {
+      "name": "scope_private",
+      "value": "私聊"
+    },
+    {
+      "name": "search_chats",
+      "value": "搜索会话"
+    },
+    {
+      "name": "search_contacts",
+      "value": "搜索联系人"
+    },
+    {
+      "name": "search_hint",
+      "value": "搜索"
+    },
+    {
+      "name": "searching",
+      "value": "搜索中…"
+    },
+    {
+      "name": "select_members",
+      "value": "选择成员"
+    },
+    {
+      "name": "select_multiple_chats",
+      "value": "☑ 选择多个会话"
+    },
+    {
+      "name": "secret_chat",
+      "value": "密聊会话"
+    },
+    {
+      "name": "send_message",
+      "value": "发消息"
+    },
+    {
+      "name": "settings_folders",
+      "value": "文件夹"
+    },
+    {
+      "name": "sort_failed",
+      "value": "排序失败"
+    },
+    {
+      "name": "stories_unread",
+      "value": "有未读故事"
+    },
+    {
+      "name": "story_list_empty",
+      "value": "该会话当前没有可查看的故事"
+    },
+    {
+      "name": "story_post",
+      "value": "发布"
+    },
+    {
+      "name": "story_post_desc",
+      "value": "发布故事"
+    },
+    {
+      "name": "time_day_ago",
+      "value": "%1$d 天前"
+    },
+    {
+      "name": "time_hour_ago",
+      "value": "%1$d 小时前"
+    },
+    {
+      "name": "time_just_now",
+      "value": "刚刚"
+    },
+    {
+      "name": "time_min_ago",
+      "value": "%1$d 分钟前"
+    },
+    {
+      "name": "title_copied",
+      "value": "标题已复制"
+    },
+    {
+      "name": "tomorrow",
+      "value": "明天"
+    },
+    {
+      "name": "unarchive",
+      "value": "取消归档"
+    },
+    {
+      "name": "unarchived",
+      "value": "已取消归档"
+    },
+    {
+      "name": "unit_chat",
+      "value": "会话"
+    },
+    {
+      "name": "unit_items",
+      "value": "条"
+    },
+    {
+      "name": "unmute",
+      "value": "取消静音"
+    },
+    {
+      "name": "unpin",
+      "value": "取消置顶"
+    },
+    {
+      "name": "unpinned",
+      "value": "已取消置顶"
+    },
+    {
+      "name": "user_not_found",
+      "value": "未找到该用户"
+    },
+    {
+      "name": "user_tgoh",
+      "value": "TGOH 用户"
+    },
+    {
+      "name": "verified",
+      "value": "已认证"
+    },
+    {
+      "name": "video",
+      "value": "视频"
+    },
+    {
+      "name": "view_profile",
+      "value": "查看资料"
+    },
+    {
+      "name": "voice_chat_join",
+      "value": "语音聊天"
+    },
+    {
+      "name": "gcs_schedule_btn",
+      "value": "定时启动%1$s"
+    },
+    {
+      "name": "scan_qr",
+      "value": "扫一扫"
+    },
+    {
+      "name": "call_log_title",
+      "value": "通话记录"
+    },
+    {
+      "name": "call_log_empty",
+      "value": "暂无通话记录"
+    },
+    {
+      "name": "call_log_load_failed",
+      "value": "通话记录加载失败"
+    },
+    {
+      "name": "call_back",
+      "value": "回拨"
+    },
+    {
+      "name": "message_hint",
+      "value": "消息"
+    },
+    {
+      "name": "drop_chat_to_folder",
+      "value": "拖放会话到此移入文件夹"
+    },
+    {
+      "name": "moved_to_all_chats",
+      "value": "已移至全部会话"
+    },
+    {
+      "name": "folder_manage_links",
+      "value": "管理邀请链接"
+    },
+    {
+      "name": "folder_link_manage",
+      "value": "管理"
+    },
+    {
+      "name": "folder_links_loading",
+      "value": "加载中…"
+    },
+    {
+      "name": "folder_links_load_failed",
+      "value": "邀请链接加载失败"
+    },
+    {
+      "name": "folder_links_retry",
+      "value": "点击重试"
+    },
+    {
+      "name": "folder_links_empty",
+      "value": "暂无邀请链接，可在「分享」中创建"
+    },
+    {
+      "name": "folder_links_back",
+      "value": "返回"
+    },
+    {
+      "name": "folder_links_deleting",
+      "value": "删除中…"
+    },
+    {
+      "name": "folder_link_delete",
+      "value": "删除链接"
+    },
+    {
+      "name": "folder_link_delete_confirm",
+      "value": "确定删除「%1$s」？该链接将立即失效，不可恢复。"
+    },
+    {
+      "name": "folder_link_chats_suffix",
+      "value": " 个会话"
+    }
+  ]
+}

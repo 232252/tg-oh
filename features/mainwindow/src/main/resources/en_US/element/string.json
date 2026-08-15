@@ -1,0 +1,612 @@
+{
+  "string": [
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "copy_failed",
+      "value": "Copy failed"
+    },
+    {
+      "name": "offline",
+      "value": "offline"
+    },
+    {
+      "name": "online",
+      "value": "online"
+    },
+    {
+      "name": "back",
+      "value": "Back"
+    },
+    {
+      "name": "typing",
+      "value": "typing..."
+    },
+    {
+      "name": "select_chat",
+      "value": "Select a chat"
+    },
+    {
+      "name": "mute_duration_title",
+      "value": "Mute for"
+    },
+    {
+      "name": "a11y_more",
+      "value": "More"
+    },
+    {
+      "name": "a11y_toggle_ext",
+      "value": "Toggle extension pane"
+    },
+    {
+      "name": "a11y_toggle_info",
+      "value": "Toggle info pane"
+    },
+    {
+      "name": "back_tip",
+      "value": "Back"
+    },
+    {
+      "name": "call_tip",
+      "value": "Call"
+    },
+    {
+      "name": "clear_history",
+      "value": "Clear history"
+    },
+    {
+      "name": "copy_link",
+      "value": "Copy link"
+    },
+    {
+      "name": "delete_chat_menu",
+      "value": "Delete chat"
+    },
+    {
+      "name": "last_seen_hour",
+      "value": "last seen %1$d hours ago"
+    },
+    {
+      "name": "last_seen_min",
+      "value": "last seen %1$d minutes ago"
+    },
+    {
+      "name": "link_copied",
+      "value": "Link copied"
+    },
+    {
+      "name": "mark_read",
+      "value": "Mark as read"
+    },
+    {
+      "name": "mark_unread",
+      "value": "Mark as unread"
+    },
+    {
+      "name": "members_count",
+      "value": "%1$d members"
+    },
+    {
+      "name": "menu_copy_title",
+      "value": "Copy title"
+    },
+    {
+      "name": "pin_chat",
+      "value": "Pin chat"
+    },
+    {
+      "name": "saved_topics_tip",
+      "value": "Topics"
+    },
+    {
+      "name": "search_messages",
+      "value": "Search messages"
+    },
+    {
+      "name": "search_tip",
+      "value": "Search"
+    },
+    {
+      "name": "subscribers_count",
+      "value": "%1$d subscribers"
+    },
+    {
+      "name": "title_copied",
+      "value": "Title copied"
+    },
+    {
+      "name": "typing_group",
+      "value": "%1$s and %2$d more are typing…"
+    },
+    {
+      "name": "typing_single",
+      "value": "%1$s is typing…"
+    },
+    {
+      "name": "unmute",
+      "value": "Unmute"
+    },
+    {
+      "name": "view_info",
+      "value": "View info"
+    },
+    {
+      "name": "voice_chat_join",
+      "value": "Voice chat"
+    },
+    {
+      "name": "voice_chat_start",
+      "value": "Start voice chat"
+    },
+    {
+      "name": "login_phone_title",
+      "value": "Log in by phone number"
+    },
+    {
+      "name": "login_code_sms",
+      "value": "Code sent via SMS to your phone"
+    },
+    {
+      "name": "login_code_call",
+      "value": "You will receive a call. Answer it and enter the last few digits"
+    },
+    {
+      "name": "login_code_missed_call",
+      "value": "You will receive a missed call; use the last two digits as the code"
+    },
+    {
+      "name": "login_code_telegram_device",
+      "value": "Code sent to your other Telegram devices"
+    },
+    {
+      "name": "login_code_fragment",
+      "value": "Code sent to your Fragment anonymous number"
+    },
+    {
+      "name": "login_code_sent_device",
+      "value": "Code sent to your device"
+    },
+    {
+      "name": "login_tos_agree",
+      "value": "By logging in you agree to the Telegram Terms of Service and Privacy Policy"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Privacy Policy"
+    },
+    {
+      "name": "login_phone_invalid",
+      "value": "Enter a valid phone number"
+    },
+    {
+      "name": "login_phone_country_required",
+      "value": "Select a country and enter your phone number"
+    },
+    {
+      "name": "login_code_required",
+      "value": "Enter the code"
+    },
+    {
+      "name": "login_password_required",
+      "value": "Enter your two-step verification password"
+    },
+    {
+      "name": "login_name_required",
+      "value": "Enter your first name"
+    },
+    {
+      "name": "login_timeout_hint",
+      "value": "Connection timed out\nCurrent: %1$s\nMake sure your proxy is running, or tap the TGOH logo 5 times to open connection settings"
+    },
+    {
+      "name": "login_unknown_error",
+      "value": "Unknown error"
+    },
+    {
+      "name": "login_qr_fetch_failed",
+      "value": "Failed to get the QR code: %1$s\nCheck your network/proxy and tap \"Get again\""
+    },
+    {
+      "name": "login_connecting_server",
+      "value": "Connecting to server…"
+    },
+    {
+      "name": "login_continue",
+      "value": "Continue"
+    },
+    {
+      "name": "login",
+      "value": "Log in"
+    },
+    {
+      "name": "verification_code",
+      "value": "Verification code"
+    },
+    {
+      "name": "two_step_password",
+      "value": "Two-step verification password"
+    },
+    {
+      "name": "register_new_number_hint",
+      "value": "This is a new number. Enter your name to complete registration"
+    },
+    {
+      "name": "register_last_name_optional",
+      "value": "Last name (optional)"
+    },
+    {
+      "name": "register_done",
+      "value": "Complete registration"
+    },
+    {
+      "name": "qr_scan_phone",
+      "value": "Scan the QR code with the Telegram app on your phone"
+    },
+    {
+      "name": "qr_expire_refresh",
+      "value": "The QR code refreshes automatically after it expires. Scan the latest code"
+    },
+    {
+      "name": "qr_refresh_btn",
+      "value": "Refresh QR code"
+    },
+    {
+      "name": "login_by_phone_arrow",
+      "value": "Log in by phone ›"
+    },
+    {
+      "name": "qr_fetching",
+      "value": "Getting QR code…"
+    },
+    {
+      "name": "qr_fetch_failed",
+      "value": "Failed to get the QR code. Check your network and try again"
+    },
+    {
+      "name": "qr_refetch_btn",
+      "value": "Get again"
+    },
+    {
+      "name": "conn_settings",
+      "value": "Connection settings"
+    },
+    {
+      "name": "third_party_disclaimer",
+      "value": "A third-party client, not affiliated with Telegram"
+    },
+    {
+      "name": "select_country",
+      "value": "Select country"
+    },
+    {
+      "name": "search_country_hint",
+      "value": "Search country or dial code"
+    },
+    {
+      "name": "qr_auto_refresh_30s",
+      "value": "The QR code refreshes automatically every 30 seconds. Scan the latest code"
+    },
+    {
+      "name": "proxy_hint",
+      "value": "Proxy: %1$s:%2$d (%3$s)"
+    },
+    {
+      "name": "proxy_direct",
+      "value": "Direct connection"
+    },
+    {
+      "name": "exit_failed",
+      "value": "Failed to exit"
+    },
+    {
+      "name": "conn_still_unavailable",
+      "value": "Connection is still unavailable. Check your network or proxy"
+    },
+    {
+      "name": "call_hung_up",
+      "value": "Call ended"
+    },
+    {
+      "name": "mic_permission_needed",
+      "value": "Microphone permission is required to make calls"
+    },
+    {
+      "name": "main_menu",
+      "value": "Main menu"
+    },
+    {
+      "name": "new_chat_menu",
+      "value": "New chat"
+    },
+    {
+      "name": "widen_window_shared",
+      "value": "Widen the window to show shared media"
+    },
+    {
+      "name": "saved_to_favorites",
+      "value": "Saved to Saved Messages"
+    },
+    {
+      "name": "unmuted",
+      "value": "Unmuted"
+    },
+    {
+      "name": "marked_read_toast",
+      "value": "Marked as read"
+    },
+    {
+      "name": "marked_unread_toast",
+      "value": "Marked as unread"
+    },
+    {
+      "name": "chat_no_messages",
+      "value": "No messages in this chat yet"
+    },
+    {
+      "name": "archive_empty",
+      "value": "No archived chats"
+    },
+    {
+      "name": "archive_opened",
+      "value": "Archive opened"
+    },
+    {
+      "name": "archive_open_failed",
+      "value": "Failed to open the archive"
+    },
+    {
+      "name": "clear_chat_confirm",
+      "value": "Clear \"%1$s\" chat history? This cannot be undone."
+    },
+    {
+      "name": "chat_history_cleared",
+      "value": "Chat history cleared"
+    },
+    {
+      "name": "delete_chat_menu_confirm",
+      "value": "Delete \"%1$s\"?"
+    },
+    {
+      "name": "drop_open_chat_first",
+      "value": "Open a chat first"
+    },
+    {
+      "name": "drop_type_unsupported",
+      "value": "Dropping this file type is not supported"
+    },
+    {
+      "name": "drop_failed",
+      "value": "Drop failed"
+    },
+    {
+      "name": "drop_sent",
+      "value": "Sent %1$s"
+    },
+    {
+      "name": "drop_send_failed",
+      "value": "Failed to send the file"
+    },
+    {
+      "name": "drop_release_to_send",
+      "value": "Release to send files"
+    },
+    {
+      "name": "proxy_suffix",
+      "value": " · Proxy"
+    },
+    {
+      "name": "savedtopic_from_chat",
+      "value": "From a chat"
+    },
+    {
+      "name": "savedtopic_search_need_chat",
+      "value": "Open the Saved Messages chat first to search"
+    },
+    {
+      "name": "savedtopic_no_messages",
+      "value": "No messages in this topic yet"
+    },
+    {
+      "name": "savedtopic_delete",
+      "value": "Delete topic"
+    },
+    {
+      "name": "savedtopic_clear_confirm",
+      "value": "Clear all messages in the topic \"%1$s\"? This cannot be undone."
+    },
+    {
+      "name": "savedtopic_deleted",
+      "value": "Topic deleted"
+    },
+    {
+      "name": "savedtopic_count",
+      "value": "Topics (%1$d)"
+    },
+    {
+      "name": "savedtopic_all",
+      "value": "All Saved Messages"
+    },
+    {
+      "name": "savedtopic_all_desc",
+      "value": "Show all saved messages without topic filtering"
+    },
+    {
+      "name": "saved_music",
+      "value": "Saved Music"
+    },
+    {
+      "name": "saved_music_premium_desc",
+      "value": "\"Saved Music\" is a Telegram Premium feature (music tab in Saved Messages: list/playback/search). Not available yet in this version. Learn about Telegram Premium in Settings."
+    },
+    {
+      "name": "premium_feature",
+      "value": "Telegram Premium feature"
+    },
+    {
+      "name": "got_it",
+      "value": "Got it"
+    },
+    {
+      "name": "no_topics",
+      "value": "No topics yet"
+    },
+    {
+      "name": "chats_title",
+      "value": "Chats"
+    },
+    {
+      "name": "contacts_title",
+      "value": "Contacts"
+    },
+    {
+      "name": "settings_title",
+      "value": "Settings"
+    },
+    {
+      "name": "saved_messages",
+      "value": "Saved Messages"
+    },
+    {
+      "name": "notif_enable",
+      "value": "Enable notifications"
+    },
+    {
+      "name": "notif_messages",
+      "value": "Message notifications"
+    },
+    {
+      "name": "notif_messages_desc",
+      "value": "Show a system notification when new messages arrive"
+    },
+    {
+      "name": "notif_sound",
+      "value": "Sound"
+    },
+    {
+      "name": "notif_sound_desc",
+      "value": "Play a sound when notifications arrive"
+    },
+    {
+      "name": "notif_events",
+      "value": "Event notifications"
+    },
+    {
+      "name": "notif_events_desc",
+      "value": "Notify about system events such as joining groups"
+    },
+    {
+      "name": "notif_calls",
+      "value": "Call notifications"
+    },
+    {
+      "name": "notif_calls_desc",
+      "value": "Notify about incoming voice/video calls in the background"
+    },
+    {
+      "name": "notif_badge",
+      "value": "Unread badge"
+    },
+    {
+      "name": "notif_badge_desc",
+      "value": "Show the unread message count on the app icon"
+    },
+    {
+      "name": "notif_exceptions",
+      "value": "Exceptions"
+    },
+    {
+      "name": "settings_search_premium",
+      "value": "Telegram Premium Subscribe Upgrade Advanced Features Member Perks Star"
+    },
+    {
+      "name": "settings_search_clear_recent",
+      "value": "Clear Recent Searches Search History Privacy Cleanup"
+    },
+    {
+      "name": "settings_search_passcode",
+      "value": "Passcode Local Password Lock Unlock"
+    },
+    {
+      "name": "settings_search_downloads",
+      "value": "Downloads Download Path Tasks"
+    },
+    {
+      "name": "settings_search_scale",
+      "value": "Interface Scale Zoom Display Font Size Follow System 0.85x 1.3x"
+    },
+    {
+      "name": "settings_search_stickers",
+      "value": "Stickers Sticker Packs"
+    },
+    {
+      "name": "settings_search_wallpapers",
+      "value": "Wallpapers Chat Backgrounds"
+    },
+    {
+      "name": "settings_search_appearance",
+      "value": "Appearance Theme Dark Light Follow System"
+    },
+    {
+      "name": "settings_search_advanced",
+      "value": "Advanced Settings Proxy Experimental Optimization"
+    },
+    {
+      "name": "settings_search_faq",
+      "value": "Telegram FAQ Help Common Questions"
+    },
+    {
+      "name": "settings_search_edit_profile",
+      "value": "Edit Profile Name Avatar Username Bio"
+    },
+    {
+      "name": "night_mode",
+      "value": "Night Mode"
+    },
+    {
+      "name": "waiting_network",
+      "value": "Waiting for network…"
+    },
+    {
+      "name": "shared_open_link_failed",
+      "value": "Could not open link"
+    },
+    {
+      "name": "retry",
+      "value": "Retry"
+    },
+    {
+      "name": "tos_title",
+      "value": "Terms of Service"
+    },
+    {
+      "name": "please_wait",
+      "value": "Please wait…"
+    },
+    {
+      "name": "tos_accept",
+      "value": "Agree and Continue"
+    },
+    {
+      "name": "tos_decline",
+      "value": "Decline"
+    },
+    {
+      "name": "all",
+      "value": "All"
+    },
+    {
+      "name": "settings_folders",
+      "value": "Folders"
+    },
+    {
+      "name": "manage_folders",
+      "value": "Manage folders"
+    }
+  ]
+}

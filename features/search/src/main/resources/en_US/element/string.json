@@ -1,0 +1,264 @@
+{
+  "string": [
+    {
+      "name": "search_hint",
+      "value": "Search"
+    },
+    {
+      "name": "notif_enable",
+      "value": "Enable notifications"
+    },
+    {
+      "name": "notif_messages",
+      "value": "Message notifications"
+    },
+    {
+      "name": "notif_messages_desc",
+      "value": "Show a system notification when new messages arrive"
+    },
+    {
+      "name": "notif_sound",
+      "value": "Sound"
+    },
+    {
+      "name": "notif_sound_desc",
+      "value": "Play a sound when notifications arrive"
+    },
+    {
+      "name": "notif_events",
+      "value": "Event notifications"
+    },
+    {
+      "name": "notif_events_desc",
+      "value": "Notify about system events such as joining groups"
+    },
+    {
+      "name": "notif_calls",
+      "value": "Call notifications"
+    },
+    {
+      "name": "notif_calls_desc",
+      "value": "Notify about incoming voice/video calls in the background"
+    },
+    {
+      "name": "notif_badge",
+      "value": "Unread badge"
+    },
+    {
+      "name": "notif_badge_desc",
+      "value": "Show the unread message count on the app icon"
+    },
+    {
+      "name": "notif_exceptions",
+      "value": "Exceptions"
+    },
+    {
+      "name": "settings_search_premium",
+      "value": "Telegram Premium Subscribe Upgrade Advanced Features Member Perks Star"
+    },
+    {
+      "name": "settings_search_clear_recent",
+      "value": "Clear Recent Searches Search History Privacy Cleanup"
+    },
+    {
+      "name": "settings_search_passcode",
+      "value": "Passcode Local Password Lock Unlock"
+    },
+    {
+      "name": "settings_search_downloads",
+      "value": "Downloads Download Path Tasks"
+    },
+    {
+      "name": "settings_search_scale",
+      "value": "Interface Scale Zoom Display Font Size Follow System 0.85x 1.3x"
+    },
+    {
+      "name": "settings_search_stickers",
+      "value": "Stickers Sticker Packs"
+    },
+    {
+      "name": "settings_search_wallpapers",
+      "value": "Wallpapers Chat Backgrounds"
+    },
+    {
+      "name": "settings_search_appearance",
+      "value": "Appearance Theme Dark Light Follow System"
+    },
+    {
+      "name": "settings_search_advanced",
+      "value": "Advanced Settings Proxy Experimental Optimization"
+    },
+    {
+      "name": "settings_search_faq",
+      "value": "Telegram FAQ Help Common Questions"
+    },
+    {
+      "name": "settings_search_edit_profile",
+      "value": "Edit Profile Name Avatar Username Bio"
+    },
+    {
+      "name": "advanced_filter",
+      "value": "Advanced filter"
+    },
+    {
+      "name": "clear_search",
+      "value": "Clear search"
+    },
+    {
+      "name": "date_apply",
+      "value": "Apply"
+    },
+    {
+      "name": "date_filter_local",
+      "value": "Dates are filtered locally (the TDLib API does not support date parameters; only loaded results are filtered)"
+    },
+    {
+      "name": "date_from",
+      "value": "From"
+    },
+    {
+      "name": "date_to",
+      "value": "To"
+    },
+    {
+      "name": "filter_audio",
+      "value": "Audio"
+    },
+    {
+      "name": "filter_file",
+      "value": "Files"
+    },
+    {
+      "name": "filter_media",
+      "value": "Media"
+    },
+    {
+      "name": "filter_photo",
+      "value": "Photos"
+    },
+    {
+      "name": "filter_video",
+      "value": "Videos"
+    },
+    {
+      "name": "hashtag_empty_hint",
+      "value": "No recent hashtag searches. Type #tag to start searching"
+    },
+    {
+      "name": "hashtag_no_match",
+      "value": "No matching hashtag"
+    },
+    {
+      "name": "load_more",
+      "value": "Load more"
+    },
+    {
+      "name": "load_more_count",
+      "value": "Load more (%1$d/%2$d)"
+    },
+    {
+      "name": "message_not_found",
+      "value": "Message not found"
+    },
+    {
+      "name": "no_results",
+      "value": "No results"
+    },
+    {
+      "name": "no_search_results",
+      "value": "No search results"
+    },
+    {
+      "name": "search_empty_more",
+      "value": "No matches in loaded results, tap to load more"
+    },
+    {
+      "name": "posts_limit_exceeded",
+      "value": "You have used up today's free post searches. They will reset tomorrow"
+    },
+    {
+      "name": "posts_no_match",
+      "value": "No matching posts"
+    },
+    {
+      "name": "posts_tab",
+      "value": "Posts"
+    },
+    {
+      "name": "public_channel",
+      "value": "Public channel"
+    },
+    {
+      "name": "recent_searches",
+      "value": "Recent searches"
+    },
+    {
+      "name": "search_in_chat",
+      "value": "Search in this chat…"
+    },
+    {
+      "name": "search_keyword_hint",
+      "value": "Enter keywords to search messages"
+    },
+    {
+      "name": "search_next",
+      "value": "Next"
+    },
+    {
+      "name": "search_prev",
+      "value": "Previous"
+    },
+    {
+      "name": "sender_find",
+      "value": "Find"
+    },
+    {
+      "name": "sender_find_failed",
+      "value": "Failed to find"
+    },
+    {
+      "name": "sender_label",
+      "value": "Sender"
+    },
+    {
+      "name": "sender_placeholder",
+      "value": "@username or user_id"
+    },
+    {
+      "name": "date_format_invalid",
+      "value": "Invalid date format, expected yyyy-mm-dd"
+    },
+    {
+      "name": "date_range_invalid",
+      "value": "Start date cannot be later than end date"
+    },
+    {
+      "name": "search_show_all_fallback",
+      "value": "Showing all %1$d results"
+    },
+    {
+      "name": "dbg_debugmode_on",
+      "value": "Debug mode enabled"
+    },
+    {
+      "name": "dbg_debugmode_off",
+      "value": "Debug mode disabled"
+    },
+    {
+      "name": "dbg_crashplease_done",
+      "value": "Forced crash triggered (testing crash recovery, the app will restart)"
+    },
+    {
+      "name": "dbg_unpacklog_done",
+      "value": "Debug log saved: %1$s"
+    },
+    {
+      "name": "dbg_unpacklog_fail",
+      "value": "Failed to export debug log"
+    },
+    {
+      "name": "dbg_disabled",
+      "value": "Debug features disabled"
+    }
+  ]
+}

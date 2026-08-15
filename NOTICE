@@ -1,0 +1,51 @@
+TGOH
+Copyright (C) 2026 tg-oh contributors
+
+This program is a modified version of:
+
+  - Telegram Desktop (tdesktop)
+    https://github.com/telegramdesktop/tdesktop
+    Copyright (C) 2014-2024 John Preston, Telegram FZ-LLC
+    Licensed under the GNU General Public License version 3
+    (with OpenSSL linking exception)
+
+  - Telegram for Android (TMessagesProj)
+    https://github.com/DrKLO/Telegram
+    Copyright (C) 2011-2024 Telegram FZ-LLC
+    Licensed under the GNU General Public License version 2
+
+  - TDLib (Telegram Database Library)
+    https://github.com/tdlib/td
+    Copyright (C) 2014-2024 Aliaksei Levin, Levchuk Andrey, Telegram FZ-LLC
+    Licensed under the Boost Software License, Version 1.0
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
+
+----------------------------------------------------------------------
+
+NOTICE OF NON-AFFILIATION:
+
+TGOH is an unofficial, third-party client and is NOT affiliated with,
+endorsed by, or sponsored by Telegram FZ-LLC or Telegram Messenger LLP.
+
+"Telegram" is a trademark of Telegram FZ-LLC. All trademarks, service
+marks, and registered marks referenced in this software are the property
+of their respective owners.
+
+Messages and media are transmitted through the official Telegram servers
+operated by Telegram FZ-LLC. Account data security is ensured by the
+official Telegram infrastructure.
+
+For inquiries about this project, please contact the tg-oh maintainers,
+NOT Telegram support.

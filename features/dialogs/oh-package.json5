@@ -1,0 +1,13 @@
+{
+  "name": "@tgoh/dialogs",
+  "version": "1.0.0",
+  "description": "tg-oh feature: 会话列表/联系人/建群面板",
+  "main": "Index.ets",
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@tgoh/core": "file:../../commons/core",
+    "@tgoh/utils": "file:../../commons/utils",
+    "@tgoh/uicomponents": "file:../../commons/uicomponents"
+  }
+}
