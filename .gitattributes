@@ -1,0 +1,8 @@
+# 语言统计修正 (R65 开源): GitHub Linguist 语言库尚不认识 ArkTS/.ets,
+# 511 个 ArkTS 源文件被整体排除在语言统计外, 语言条被 4 个工具脚本+2 个 cpp
+# 完全主导。ArkTS 是 TypeScript 的超集, 映射到 TypeScript 使统计与高亮回到正常。
+*.ets linguist-language=TypeScript
+
+# 预编译 native 库与三方源码不计入语言统计
+entry/libs/** linguist-vendored
+thirdparty/** linguist-vendored
