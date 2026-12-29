@@ -71,6 +71,8 @@ export class FileSaver {
 
   /** 公共 Download 根目录 (HarmonyOS 文件管理器可见; 写入需要 WRITE_DOCUMENT) */
   private static readonly DOWNLOAD_ROOT: string = '/storage/Users/currentUser/Download';
+  // 异步创建完成前，避免并发保存选中同一路径
+  private static readonly pendingCreates: Set<string> = new Set<string>();
 
   /** 系统分享发出: 优先拉起官方系统分享面板 (ShareKit systemShare, API 12+, minSdk 22 兼容)
    *  让用户选择目标应用; 面板拉起失败 (设备不支持/参数异常) → 降级 startAbility
@@ -148,6 +150,7 @@ export class FileSaver {
 
   /** 目录内文件名是否已存在 */
   private static existsPath(p: string): boolean {
+    if (FileSaver.pendingCreates.has(p)) return true;
     try {
       // 官方语义 (@kit.CoreFileKit fileIo): statSync 目标不存在时抛错 (fileIo 无 existsSync), catch 即视为不存在
       const st = fs.statSync(p);
@@ -247,10 +250,13 @@ export class FileSaver {
       // FileUri.path 转物理路径后在目录内按需创建文件 (同名冲突走 uniqueName)
       const dirPath = new fileUri.FileUri(uris[0]).path.replace(/\/+$/, '');
       const destPath = dirPath + '/' + FileSaver.uniqueName(dirPath, name);
-      // 官方语义: openSync(path, mode) 打开并返回 fd (CREATE|READ_WRITE=不存在则创建可读写);
-      // 双 fd 由 finally 统一 closeSync 防泄漏
-      destFd = fs.openSync(destPath, fs.OpenMode.CREATE | fs.OpenMode.READ_WRITE).fd;
-      srcFd = fs.openSync(srcPath, fs.OpenMode.READ_ONLY).fd;
+      FileSaver.pendingCreates.add(destPath);
+      try {
+        destFd = (await fs.open(destPath, fs.OpenMode.CREATE | fs.OpenMode.READ_WRITE)).fd;
+      } finally {
+        FileSaver.pendingCreates.delete(destPath);
+      }
+      srcFd = (await fs.open(srcPath, fs.OpenMode.READ_ONLY)).fd;
       // 异步复制 (大文件不阻塞 UI 线程)
       await fs.copyFile(srcFd, destFd);
       // v5 契约 4.4 (坑 #80): toast 必须带真实子目录 (Download/org.tgoh.app/...),
@@ -263,10 +269,10 @@ export class FileSaver {
       return '';
     } finally {
       if (srcFd >= 0) {
-        try { fs.closeSync(srcFd); } catch (e) { /* ignore */ }
+        try { await fs.close(srcFd); } catch (e) { /* ignore */ }
       }
       if (destFd >= 0) {
-        try { fs.closeSync(destFd); } catch (e) { /* ignore */ }
+        try { await fs.close(destFd); } catch (e) { /* ignore */ }
       }
     }
   }
