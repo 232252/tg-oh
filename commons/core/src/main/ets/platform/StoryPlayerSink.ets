@@ -101,7 +101,7 @@ export class StoryPlayerHandle {
       av.on('error', () => {
         if (!p._destroyed) cbs.onError();
       });
-      p.fd = fs.openSync(path, fs.OpenMode.READ_ONLY).fd;
+      p.fd = (await fs.open(path, fs.OpenMode.READ_ONLY)).fd;
       // fd 生命周期: fdSrc 不接管 fd 所有权, AVPlayer 播放全程持续读该 fd
       // AVPlayer 状态机顺序: idle 态先挂 fdSrc 进入 initialized, 再 prepare
       av.fdSrc = { fd: p.fd, offset: 0, length: -1 };
